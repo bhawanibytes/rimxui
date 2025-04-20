@@ -1,3 +1,4 @@
+import { CliTabs } from "../CliTabs/CliTab";
 import {
   List,
   ListItem,
@@ -13,7 +14,6 @@ import {
   ShowcaseGuidelines,
   ShowcaseHeader,
 } from "./common";
-import { CliTabs } from "../CliTabs/CliTab";
 
 const ListPage = () => {
   const LIST_VARIANTS: Array<ListVariants> = [
@@ -48,6 +48,17 @@ const ListPage = () => {
         description="A versatile list component for displaying items with various styles,
           supporting multiple variants and customizations."
       />
+      <section id="#installation">
+        <h1 className="text-h4 mb-6">Installation</h1>
+        <CliTabs
+          commands={{
+            pnpm: "pnpm dlx shadcn@latest add http://rimxui.vercel.app/registry/list.json",
+            npm: "npx shadcn@latest add http://rimxui.vercel.app/registry/list.json",
+            bun: "bunx shadcn@latest add http://rimxui.vercel.app/registry/list.json",
+            yarn: "yarn dlx shadcn@latest add http://rimxui.vercel.app/registry/list.json",
+          }}
+        />
+      </section>
       <PreviewWrapper
         label="Basic Usage"
         preview={
@@ -697,17 +708,6 @@ const ListPage = () => {
 
   return (
     <div className="space-y-16 py-8">
-      <section id="#installation">
-        <h1 className="text-h4 mb-6">Installation</h1>
-        <CliTabs
-          commands={{
-            pnpm: "pnpm dlx shadcn@latest add http://rimxui.vercel.app/registry/list.json",
-            npm: "npx shadcn@latest add http://rimxui.vercel.app/registry/list.json",
-            bun: "bunx shadcn@latest add http://rimxui.vercel.app/registry/list.json",
-            yarn: "yarn dlx shadcn@latest add http://rimxui.vercel.app/registry/list.json",
-          }}
-        />
-      </section>
       {renderIntroduction()}
       {renderVariants()}
       {renderSizes()}

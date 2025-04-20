@@ -9,45 +9,47 @@ import {
 import MorphingButton from "../MorphedButton/Morphed";
 import { CliTabs } from "../CliTabs/CliTab";
 import PreviewWrapper from "../PreviewWrapper";
+import {
+  ShowcaseAPIReference,
+  ShowcaseGuidelines,
+  ShowcaseHeader,
+} from "./common";
 
 export default function ExampleButtons() {
-  return (
-    <div className="min-h-screen px-2 py-4 bg-white text-black dark:bg-neutral-900 dark:text-white">
-      <div className="max-w-3xl mx-auto">
-        <section id="about-morphedButton" className="mb-12">
-          <h1 className="text-4xl font-semibold mb-4">
-            Morphing Button
-          </h1>
-          <p className="text-base text-gray-700 dark:text-gray-300 mb-4">
-            A Morphing Button dynamically changes its appearance, text, and
-            icons when clicked. It offers various customizable properties like
-            background colors, icons, and durations, providing interactive and
-            engaging user interfaces.
-          </p>
+  const renderIntroduction = () => (
+    <div className="space-y-6">
+      <ShowcaseHeader
+        title="Morphing Button"
+        description="A dynamic button component that smoothly transitions between different states, offering customizable properties for labels, icons, colors, and animations. Perfect for interactive actions like follow/unfollow, like/unlike, and subscribe/unsubscribe."
+      />
 
-          <p className="text-lg text-gray-700 dark:text-gray-300 mb-4">
-            To implement the Morphing Button in your project, you need to
-            install the required package first.
-          </p>
-        </section>
-        {/* Installation Section */}
-        <section id="installation" className="mb-12">
-          <h1 className="text-h4 mb-6  ">
-            Installation
-          </h1>
-          <CliTabs
-            commands={{
-              pnpm: "pnpm dlx shadcn@latest add http://rimxui.vercel.app/registry/morphed-button.json",
-              npm: "npx shadcn@latest add http://rimxui.vercel.app/registry/morphed-button.json",
-              bun: "bunx shadcn@latest add http://rimxui.vercel.app/registry/morphed-button.json",
-              yarn: "yarn dlx shadcn@latest add http://rimxui.vercel.app/registry/morphed-button.json",
-            }}
-          />
-        </section>
+      <section id="installation">
+        <h1 className="text-h4 mb-6">Installation</h1>
+        <CliTabs
+          commands={{
+            pnpm: "pnpm dlx shadcn@latest add http://rimxui.vercel.app/registry/morphed-button.json",
+            npm: "npx shadcn@latest add http://rimxui.vercel.app/registry/morphed-button.json",
+            bun: "bunx shadcn@latest add http://rimxui.vercel.app/registry/morphed-button.json",
+            yarn: "yarn dlx shadcn@latest add http://rimxui.vercel.app/registry/morphed-button.json",
+          }}
+        />
+      </section>
+    </div>
+  );
 
-        {/* 1. Follow / Following Button */}
+  const renderBasicExamples = () => (
+    <div className="space-y-8">
+      <div>
+        <h2 className="text-2xl font-semibold mb-4">Basic Examples</h2>
+        <p className="text-gray-700 dark:text-gray-300 mb-6">
+          These examples demonstrate the basic usage of the MorphingButton
+          component with different configurations.
+        </p>
+      </div>
+
+      <div className="space-y-6">
         <PreviewWrapper
-          label="Lucide Icon Button"
+          label="Follow Button with Icons"
           variant="centered"
           preview={
             <div className="flex justify-center items-center p-4 gap-2 dark:bg-neutral-90">
@@ -77,9 +79,8 @@ export default function ExampleButtons() {
 />`}
         />
 
-        {/* 2. Subscribe / Unsubscribe (Auto-Revert) */}
         <PreviewWrapper
-          label="Auto-Revert Button"
+          label="Subscribe Button with Auto-Revert"
           variant="centered"
           preview={
             <div className="flex justify-center items-center p-4 gap-4 dark:bg-neutral-90">
@@ -110,8 +111,21 @@ export default function ExampleButtons() {
   duration={3000}
 />`}
         />
+      </div>
+    </div>
+  );
 
-        {/* 3. Like / Liked - No Tap Effect */}
+  const renderAdvancedExamples = () => (
+    <div className="space-y-8">
+      <div>
+        <h2 className="text-2xl font-semibold mb-4">Advanced Examples</h2>
+        <p className="text-gray-700 dark:text-gray-300 mb-6">
+          These examples showcase more advanced features and customizations of
+          the MorphingButton component.
+        </p>
+      </div>
+
+      <div className="space-y-6">
         <PreviewWrapper
           label="Like Button with No Tap Effect"
           variant="centered"
@@ -143,7 +157,6 @@ export default function ExampleButtons() {
 />`}
         />
 
-        {/* 4. Emoji Style Button */}
         <PreviewWrapper
           label="Emoji Button"
           variant="centered"
@@ -173,7 +186,6 @@ export default function ExampleButtons() {
 />`}
         />
 
-        {/* 5. Custom JSX Icons */}
         <PreviewWrapper
           label="Custom JSX Button"
           variant="centered"
@@ -183,14 +195,38 @@ export default function ExampleButtons() {
                 initialLabel="Thumbs Up"
                 morphedLabel="Thumbs Down"
                 initialContent={
-                  <img src="" alt="thumbs-up" className="w-5 h-5" />
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    strokeWidth="2"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    className="w-5 h-5"
+                  >
+                    <path d="M7 10v12" />
+                    <path d="M15 5.88 14 10h5.83a2 2 0 0 1 1.92 2.56l-2.33 8A2 2 0 0 1 17.5 22H4a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2h2.76a2 2 0 0 0 1.79-1.11L12 2h0a3.13 3.13 0 0 1 3 3.88Z" />
+                  </svg>
                 }
                 morphedContent={
-                  <img
-                    src="https://media.istockphoto.com/id/1456527662/vector/thumbs-down-icon-with-reflection-on-white-background.jpg?s=612x612&w=0&k=20&c=Vg4OYR3zV5xkTG0fnPCt0H7smGKzBIq8fdgh4yLWI4Y="
-                    alt="thumbs-down"
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    strokeWidth="2"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
                     className="w-5 h-5"
-                  />
+                  >
+                    <path d="M17 14V2" />
+                    <path d="M9 18.12 10 14H4.17a2 2 0 0 1-1.92-2.56l2.33-8A2 2 0 0 1 6.5 2H20a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-2.76a2 2 0 0 0-1.79 1.11L12 22h0a3.13 3.13 0 0 1-3-3.88Z" />
+                  </svg>
                 }
                 initialBgColor="bg-yellow-400 hover:bg-yellow-500"
                 morphedBgColor="bg-blue-500 hover:bg-blue-600"
@@ -202,8 +238,40 @@ export default function ExampleButtons() {
           code={`<MorphingButton
   initialLabel="Thumbs Up"
   morphedLabel="Thumbs Down"
-  initialContent={<img src="thumbs-up-image-url" alt="thumbs-up" />}
-  morphedContent={<img src="thumbs-down-image-url" alt="thumbs-down" />}
+  initialContent={
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      width="24"
+      height="24"
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="2"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      className="w-5 h-5"
+    >
+      <path d="M7 10v12" />
+      <path d="M15 5.88 14 10h5.83a2 2 0 0 1 1.92 2.56l-2.33 8A2 2 0 0 1 17.5 22H4a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2h2.76a2 2 0 0 0 1.79-1.11L12 2h0a3.13 3.13 0 0 1 3 3.88Z" />
+    </svg>
+  }
+  morphedContent={
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      width="24"
+      height="24"
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="2"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      className="w-5 h-5"
+    >
+      <path d="M17 14V2" />
+      <path d="M9 18.12 10 14H4.17a2 2 0 0 1-1.92-2.56l2.33-8A2 2 0 0 1 6.5 2H20a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-2.76a2 2 0 0 0-1.79 1.11L12 22h0a3.13 3.13 0 0 1-3-3.88Z" />
+    </svg>
+  }
   initialBgColor="bg-yellow-400 hover:bg-yellow-500"
   morphedBgColor="bg-blue-500 hover:bg-blue-600"
   width="w-40"
@@ -211,7 +279,6 @@ export default function ExampleButtons() {
 />`}
         />
 
-        {/* 6. Always Morphed Button */}
         <PreviewWrapper
           label="Force Morph Button"
           variant="centered"
@@ -242,191 +309,228 @@ export default function ExampleButtons() {
   morphedBgColor="bg-green-600"
 />`}
         />
-        <div className="mt-12 text-sm">
-          <h2 className="text-xl font-semibold mb-4">MorphingButton Props</h2>
-          <div className="overflow-x-auto">
-            <table className="min-w-full text-left border-collapse border dark:border-zinc-700">
-              <thead>
-                <tr className="bg-gray-100 dark:bg-zinc-800">
-                  <th className="p-2 border dark:border-zinc-700 font-medium">
-                    Prop
-                  </th>
-                  <th className="p-2 border dark:border-zinc-700 font-medium">
-                    Type
-                  </th>
-                  <th className="p-2 border dark:border-zinc-700 font-medium">
-                    Default
-                  </th>
-                  <th className="p-2 border dark:border-zinc-700 font-medium">
-                    Required
-                  </th>
-                  <th className="p-2 border dark:border-zinc-700 font-medium">
-                    Description
-                  </th>
-                </tr>
-              </thead>
-              <tbody className="text-sm">
-                <tr>
-                  <td className="p-2 border dark:border-zinc-700">
-                    initialLabel
-                  </td>
-                  <td className="p-2 border dark:border-zinc-700">string</td>
-                  <td className="p-2 border dark:border-zinc-700">—</td>
-                  <td className="p-2 border dark:border-zinc-700">✅</td>
-                  <td className="p-2 border dark:border-zinc-700">
-                    Initial button label (e.g., "Follow")
-                  </td>
-                </tr>
-                <tr>
-                  <td className="p-2 border dark:border-zinc-700">
-                    morphedLabel
-                  </td>
-                  <td className="p-2 border dark:border-zinc-700">string</td>
-                  <td className="p-2 border dark:border-zinc-700">—</td>
-                  <td className="p-2 border dark:border-zinc-700">✅</td>
-                  <td className="p-2 border dark:border-zinc-700">
-                    Label after morph (e.g., "Following")
-                  </td>
-                </tr>
-                <tr>
-                  <td className="p-2 border dark:border-zinc-700">
-                    initialIcon
-                  </td>
-                  <td className="p-2 border dark:border-zinc-700">
-                    LucideIcon
-                  </td>
-                  <td className="p-2 border dark:border-zinc-700">—</td>
-                  <td className="p-2 border dark:border-zinc-700">❌</td>
-                  <td className="p-2 border dark:border-zinc-700">
-                    Icon for initial state
-                  </td>
-                </tr>
-                <tr>
-                  <td className="p-2 border dark:border-zinc-700">
-                    morphedIcon
-                  </td>
-                  <td className="p-2 border dark:border-zinc-700">
-                    LucideIcon
-                  </td>
-                  <td className="p-2 border dark:border-zinc-700">—</td>
-                  <td className="p-2 border dark:border-zinc-700">❌</td>
-                  <td className="p-2 border dark:border-zinc-700">
-                    Icon for morphed state
-                  </td>
-                </tr>
-                <tr>
-                  <td className="p-2 border dark:border-zinc-700">
-                    initialContent
-                  </td>
-                  <td className="p-2 border dark:border-zinc-700">
-                    React.ReactNode
-                  </td>
-                  <td className="p-2 border dark:border-zinc-700">—</td>
-                  <td className="p-2 border dark:border-zinc-700">❌</td>
-                  <td className="p-2 border dark:border-zinc-700">
-                    Custom JSX for initial state
-                  </td>
-                </tr>
-                <tr>
-                  <td className="p-2 border dark:border-zinc-700">
-                    morphedContent
-                  </td>
-                  <td className="p-2 border dark:border-zinc-700">
-                    React.ReactNode
-                  </td>
-                  <td className="p-2 border dark:border-zinc-700">—</td>
-                  <td className="p-2 border dark:border-zinc-700">❌</td>
-                  <td className="p-2 border dark:border-zinc-700">
-                    Custom JSX for morphed state
-                  </td>
-                </tr>
-                <tr>
-                  <td className="p-2 border dark:border-zinc-700">
-                    initialBgColor
-                  </td>
-                  <td className="p-2 border dark:border-zinc-700">string</td>
-                  <td className="p-2 border dark:border-zinc-700">
-                    bg-blue-500
-                  </td>
-                  <td className="p-2 border dark:border-zinc-700">❌</td>
-                  <td className="p-2 border dark:border-zinc-700">
-                    Tailwind class for initial background
-                  </td>
-                </tr>
-                <tr>
-                  <td className="p-2 border dark:border-zinc-700">
-                    morphedBgColor
-                  </td>
-                  <td className="p-2 border dark:border-zinc-700">string</td>
-                  <td className="p-2 border dark:border-zinc-700">
-                    bg-green-500
-                  </td>
-                  <td className="p-2 border dark:border-zinc-700">❌</td>
-                  <td className="p-2 border dark:border-zinc-700">
-                    Tailwind class for morphed background
-                  </td>
-                </tr>
-                <tr>
-                  <td className="p-2 border dark:border-zinc-700">width</td>
-                  <td className="p-2 border dark:border-zinc-700">string</td>
-                  <td className="p-2 border dark:border-zinc-700">w-32</td>
-                  <td className="p-2 border dark:border-zinc-700">❌</td>
-                  <td className="p-2 border dark:border-zinc-700">
-                    Tailwind class for width
-                  </td>
-                </tr>
-                <tr>
-                  <td className="p-2 border dark:border-zinc-700">height</td>
-                  <td className="p-2 border dark:border-zinc-700">string</td>
-                  <td className="p-2 border dark:border-zinc-700">h-10</td>
-                  <td className="p-2 border dark:border-zinc-700">❌</td>
-                  <td className="p-2 border dark:border-zinc-700">
-                    Tailwind class for height
-                  </td>
-                </tr>
-                <tr>
-                  <td className="p-2 border dark:border-zinc-700">iconSize</td>
-                  <td className="p-2 border dark:border-zinc-700">number</td>
-                  <td className="p-2 border dark:border-zinc-700">20</td>
-                  <td className="p-2 border dark:border-zinc-700">❌</td>
-                  <td className="p-2 border dark:border-zinc-700">
-                    Icon size in px
-                  </td>
-                </tr>
-                <tr>
-                  <td className="p-2 border dark:border-zinc-700">
-                    disableTapEffect
-                  </td>
-                  <td className="p-2 border dark:border-zinc-700">boolean</td>
-                  <td className="p-2 border dark:border-zinc-700">false</td>
-                  <td className="p-2 border dark:border-zinc-700">❌</td>
-                  <td className="p-2 border dark:border-zinc-700">
-                    Disable tap animation
-                  </td>
-                </tr>
-                <tr>
-                  <td className="p-2 border dark:border-zinc-700">duration</td>
-                  <td className="p-2 border dark:border-zinc-700">number</td>
-                  <td className="p-2 border dark:border-zinc-700">—</td>
-                  <td className="p-2 border dark:border-zinc-700">❌</td>
-                  <td className="p-2 border dark:border-zinc-700">
-                    Morph delay in milliseconds
-                  </td>
-                </tr>
-                <tr>
-                  <td className="p-2 border dark:border-zinc-700">className</td>
-                  <td className="p-2 border dark:border-zinc-700">string</td>
-                  <td className="p-2 border dark:border-zinc-700">""</td>
-                  <td className="p-2 border dark:border-zinc-700">❌</td>
-                  <td className="p-2 border dark:border-zinc-700">
-                    Additional Tailwind classes
-                  </td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
-        </div>
       </div>
+    </div>
+  );
+
+  const renderGuidelines = () => {
+    const bestPractices = [
+      {
+        title: "Use Clear Labels",
+        description:
+          "Choose clear and concise labels that accurately describe the action and its morphed state.",
+      },
+      {
+        title: "Consistent Iconography",
+        description:
+          "Use icons that are visually related and maintain consistent sizing and positioning.",
+      },
+      {
+        title: "Meaningful Colors",
+        description:
+          "Use colors that convey meaning and maintain good contrast in both states.",
+      },
+    ];
+
+    const thingsToAvoid = [
+      {
+        title: "Overly Complex Animations",
+        description:
+          "Avoid using too many animations or transitions that might distract from the main action.",
+      },
+      {
+        title: "Unclear State Changes",
+        description:
+          "Don't use ambiguous labels or icons that don't clearly indicate the state change.",
+      },
+      {
+        title: "Inconsistent Sizing",
+        description:
+          "Avoid significant size changes between states that might cause layout shifts.",
+      },
+    ];
+
+    return (
+      <ShowcaseGuidelines
+        title="MorphingButton Guidelines"
+        description="Following these guidelines will help create consistent and effective morphing buttons across your application."
+        bestPractices={bestPractices}
+        thingsToAvoid={thingsToAvoid}
+      />
+    );
+  };
+
+  const renderAPIDocs = () => {
+    const morphingButtonProps = [
+      {
+        name: "initialLabel",
+        type: "string",
+        defaultValue: "—",
+        description: "The label text shown in the initial state.",
+      },
+      {
+        name: "morphedLabel",
+        type: "string",
+        defaultValue: "—",
+        description: "The label text shown in the morphed state.",
+      },
+      {
+        name: "initialIcon",
+        type: "React.ElementType",
+        defaultValue: "—",
+        description: "Icon component for the initial state.",
+      },
+      {
+        name: "morphedIcon",
+        type: "React.ElementType",
+        defaultValue: "—",
+        description: "Icon component for the morphed state.",
+      },
+      {
+        name: "initialContent",
+        type: "React.ReactNode",
+        defaultValue: "—",
+        description:
+          "Custom content for the initial state (overrides initialIcon).",
+      },
+      {
+        name: "morphedContent",
+        type: "React.ReactNode",
+        defaultValue: "—",
+        description:
+          "Custom content for the morphed state (overrides morphedIcon).",
+      },
+      {
+        name: "duration",
+        type: "number",
+        defaultValue: "—",
+        description:
+          "Duration in milliseconds before auto-reverting to initial state.",
+      },
+      {
+        name: "onClick",
+        type: "() => void",
+        defaultValue: "—",
+        description: "Callback function when the button is clicked.",
+      },
+      {
+        name: "onMorphStart",
+        type: "() => void",
+        defaultValue: "—",
+        description: "Callback function when morphing starts.",
+      },
+      {
+        name: "onMorphEnd",
+        type: "() => void",
+        defaultValue: "—",
+        description: "Callback function when morphing ends.",
+      },
+      {
+        name: "className",
+        type: "string",
+        defaultValue: "''",
+        description: "Additional CSS classes to apply to the button.",
+      },
+      {
+        name: "width",
+        type: "string",
+        defaultValue: "w-40",
+        description: "Tailwind class for button width.",
+      },
+      {
+        name: "height",
+        type: "string",
+        defaultValue: "h-12",
+        description: "Tailwind class for button height.",
+      },
+      {
+        name: "padding",
+        type: "string",
+        defaultValue: "px-4 py-3",
+        description: "Tailwind class for button padding.",
+      },
+      {
+        name: "iconSize",
+        type: "number",
+        defaultValue: "18",
+        description: "Size of icons in pixels.",
+      },
+      {
+        name: "transitionDuration",
+        type: "number",
+        defaultValue: "0.3",
+        description: "Duration of the morphing animation in seconds.",
+      },
+      {
+        name: "morphOnClick",
+        type: "boolean",
+        defaultValue: "true",
+        description: "Whether to morph on click.",
+      },
+      {
+        name: "forceMorph",
+        type: "boolean",
+        defaultValue: "false",
+        description: "Force the button to stay in morphed state.",
+      },
+      {
+        name: "disabled",
+        type: "boolean",
+        defaultValue: "false",
+        description: "Whether the button is disabled.",
+      },
+      {
+        name: "initialBgColor",
+        type: "string",
+        defaultValue: "bg-blue-600 hover:bg-blue-700",
+        description: "Tailwind class for initial background color.",
+      },
+      {
+        name: "morphedBgColor",
+        type: "string",
+        defaultValue: "bg-green-500 hover:bg-green-600",
+        description: "Tailwind class for morphed background color.",
+      },
+      {
+        name: "initialTextColor",
+        type: "string",
+        defaultValue: "text-white",
+        description: "Tailwind class for initial text color.",
+      },
+      {
+        name: "morphedTextColor",
+        type: "string",
+        defaultValue: "text-white",
+        description: "Tailwind class for morphed text color.",
+      },
+      {
+        name: "disableTapEffect",
+        type: "boolean",
+        defaultValue: "false",
+        description: "Disable the tap animation effect.",
+      },
+    ];
+
+    return (
+      <ShowcaseAPIReference
+        title="API Documentation"
+        propTables={[
+          {
+            title: "MorphingButton Props",
+            props: morphingButtonProps,
+          },
+        ]}
+      />
+    );
+  };
+
+  return (
+    <div className="space-y-16 py-8">
+      {renderIntroduction()}
+      {renderBasicExamples()}
+      {renderAdvancedExamples()}
+      {renderGuidelines()}
+      {renderAPIDocs()}
     </div>
   );
 }
