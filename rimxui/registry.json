@@ -19,6 +19,197 @@
       "author": "The RimxUi Team"
     },
     {
+      "name": "morphed-button",
+      "type": "registry:component",
+      "dependencies": ["react", "framer-motion"],
+      "title": "morphed-button",
+      "description": "This is the button we used in most of the work",
+      "files": [
+        {
+          "path": "src/components/MorphedButton/Morphed.tsx",
+          "type": "registry:component",
+          "target": "src/component/ui/Morphed.tsx"
+        }
+      ],
+      "author": "The RimxUi Team"
+    },
+    {
+      "name": "countdown",
+      "type": "registry:component",
+      "dependencies": [],
+      "title": "countdown",
+      "description": "This is the button we used in most of the work",
+      "files": [
+        {
+          "path": "src/components/Counter/counter.tsx",
+          "type": "registry:component",
+          "target": "src/component/ui/counter.tsx"
+        }
+      ],
+      "author": "The RimxUI Term"
+    },
+    {
+      "name": "otp-input",
+      "type": "registry:component",
+      "dependencies": [],
+      "title": "OTP input",
+      "description": "This is the button we used in most of the work",
+      "files": [
+        {
+          "path": "src/components/Otp/otp.tsx",
+          "type": "registry:component",
+          "target": "src/component/ui/otp.tsx"
+        }
+      ],
+      "author": "The RimxUI Term"
+    },
+    {
+      "name": "layout",
+      "type": "registry:component",
+      "dependencies": ["tailwind-merge"],
+      "title": "layout",
+      "description": "This is the button we used in most of the work",
+      "files": [
+        {
+          "path": "src/components/Layout/Layout.tsx",
+          "type": "registry:component",
+          "target": "src/components/Layout.tsx"
+        }
+      ],
+      "author": "The RimxUI Term"
+    },
+    {
+      "name": "list",
+      "type": "registry:component",
+      "dependencies": ["tailwind-merge", "clsx"],
+      "title": "list",
+      "description": "This is the button we used in most of the work",
+      "files": [
+        {
+          "path": "src/components/List/List.tsx",
+          "type": "registry:component",
+          "target": "src/components/List.tsx"
+        }
+      ],
+      "author": "The RimxUI Term"
+    },
+    {
+      "name": "Modal",
+      "type": "registry:component",
+      "dependencies": [],
+      "title": "modal",
+      "description": "This is the button we used in most of the work",
+      "files": [
+        {
+          "path": "src/components/Modals/modal.tsx",
+          "type": "registry:component",
+          "target": "src/component/ui/modal.tsx"
+        }
+      ],
+      "author": "The RimxUI Team "
+    },
+    {
+      "name": "navbar",
+      "type": "registry:component",
+      "dependencies": ["lucide-react"],
+      "title": "navbar",
+      "description": "This is the button we used in most of the work",
+      "files": [
+        {
+          "path": "src/components/Navbar/Navbarone.tsx",
+          "type": "registry:component",
+          "target": "src/component/ui/Navbarone.tsx"
+        },
+
+        {
+          "path": "src/components/Navbar/NavbarCenteredLogo.tsx",
+          "type": "registry:component",
+          "target": "src/component/ui/NavbarCenteredLogo.tsx"
+        },
+        {
+          "path": "src/components/Navbar/NavbarGradient.tsx",
+          "type": "registry:component",
+          "target": "src/component/ui/NavbarGradient.tsx"
+        }
+      ],
+      "author": "The RimxUI Team"
+    },
+    {
+      "name": "radio-button",
+      "type": "registry:component",
+      "dependencies": ["class-variance-authority"],
+      "title": "radio-button",
+      "description": "This is the button we used in most of the work",
+      "files": [
+        {
+          "path": "src/components/RadioButton/RadioButton.tsx",
+          "type": "registry:component",
+          "target": "src/component/ui/RadioButton.tsx"
+        }
+      ],
+      "author": "The RimxUI Team"
+    },
+    {
+      "name": "toast",
+      "type": "registry:component",
+      "dependencies": ["framer-motion", "react-dom/client"],
+      "title": "toast",
+      "description": "This is the button we used in most of the work",
+      "files": [
+        {
+          "path": "src/components/Toasts/toast.tsx",
+          "type": "registry:component",
+          "target": "src/component/ui/toast.tsx"
+        }
+      ],
+      "author": "The RimxUI Term"
+    },
+    {
+      "name": "sidebar",
+      "type": "registry:component",
+      "dependencies": ["lucide-react"],
+      "title": "toast",
+      "description": "This is the button we used in most of the work",
+      "files": [
+        {
+          "path": "src/components/Sidebar/Sidebar.tsx",
+          "type": "registry:component",
+          "target": "src/component/ui/Sidebar.tsx"
+        }
+      ],
+      "author": "The RimxUI Term"
+    },
+    {
+      "name": "typography",
+      "type": "registry:component",
+      "dependencies": ["tailwind-merge", "clsx"],
+      "title": "typography",
+      "description": "This is the button we used in most of the work",
+      "files": [
+        {
+          "path": "src/components/Typography/Typography.tsx",
+          "type": "registry:component",
+          "target": "src/components/Typography.tsx"
+        }
+      ],
+      "author": "The RimxUI Term"
+    },
+    {
+      "name": "cli-tab",
+      "type": "registry:component",
+      "dependencies": ["lucide-react"],
+      "title": "cli-tab",
+      "description": "This is the button we used in most of the work",
+      "files": [
+        {
+          "path": "src/components/CliTabs/CliTab.tsx",
+          "type": "registry:component",
+          "target": "src/components/CliTabs/CliTab.tsx"
+        }
+      ],
+      "author": "The RimxUI Term"
+    },
+    {
       "name": "card",
       "type": "registry:component",
       "title": "card",
@@ -93,10 +284,7 @@
       "name": "notification",
       "type": "registry:component",
       "title": "Notification with sound",
-      "dependencies": [
-        "lucide-react",
-        "framer-motion"
-      ],
+      "dependencies": ["lucide-react", "framer-motion"],
       "files": [
         {
           "path": "src/components/ChatNotification/ChatNotification.tsx",
@@ -122,7 +310,6 @@
       "dependencies": [],
       "files": [
         {
-          
           "path": "src/components/Breadcrump/BreadcrumpsBasic.tsx",
           "type": "registry:component",
           "target": "src/components/ui/BreadcrumpsBasic.tsx"
@@ -131,13 +318,14 @@
           "path": "src/components/Breadcrump/BreadcrumpsGhost.tsx",
           "type": "registry:component",
           "target": "src/components/ui/BreadcrumpsGhost.tsx"
-        }, 
+        },
         {
           "path": "src/components/Breadcrump/BreadcrumpsOutlined.tsx",
           "type": "registry:component",
           "target": "src/components/ui/BreadcrumpsOutlined.tsx"
         }
-      ]
+      ],
+      "author": "The RimxUi Team"
     },
     {
       "name": "pagination",
@@ -145,12 +333,90 @@
       "dependencies": [],
       "files": [
         {
-
           "path": "src/components/Pagination/Pagination.tsx",
           "type": "registry:component",
           "target": "src/components/ui/Pagination.tsx"
         }
-      ]
+      ],
+      "author": "The RimxUi Team"
+    },
+    {
+      "name": "label",
+      "type": "registry:component",
+      "dependencies": ["class-variance-authority"],
+      "files": [
+        {
+          "path": "src/components/Label/Label.tsx",
+          "type": "registry:component",
+          "target": "src/components/ui/Label.tsx"
+        }
+      ],
+      "author": "The RimxUi Team"
+    },
+    {
+      "name": "input",
+      "type": "registry:component",
+      "dependencies": ["class-variance-authority"],
+      "files": [
+        {
+          "path": "src/components/Input/Input.tsx",
+          "type": "registry:component",
+          "target": "src/components/ui/Input.tsx"
+        }
+      ],
+      "author": "The RimxUi Team"
+    },
+    {
+      "name": "textarea",
+      "type": "registry:component",
+      "dependencies": ["class-variance-authority"],
+      "files": [
+        {
+          "path": "src/components/TextArea/TextArea.tsx",
+          "type": "registry:component",
+          "target": "src/components/ui/TextArea.tsx"
+        }
+      ],
+      "author": "The RimxUi Team"
+    },
+    {
+      "name": "checkbox",
+      "type": "registry:component",
+      "dependencies": ["class-variance-authority"],
+      "files": [
+        {
+          "path": "src/components/Checkbox/Checkbox.tsx",
+          "type": "registry:component",
+          "target": "src/components/ui/Checkbox.tsx"
+        }
+      ],
+      "author": "The RimxUi Team"
+    },
+    {
+      "name": "toggle",
+      "type": "registry:component",
+      "dependencies": ["class-variance-authority"],
+      "files": [
+        {
+          "path": "src/components/Toggle/Toggle.tsx",
+          "type": "registry:component",
+          "target": "src/components/ui/Toggle.tsx"
+        }
+      ],
+      "author": "The RimxUi Team"
+    },
+    {
+      "name": "select",
+      "type": "registry:component",
+      "dependencies": ["class-variance-authority"],
+      "files": [
+        {
+          "path": "src/components/Select/Select.tsx",
+          "type": "registry:component",
+          "target": "src/components/ui/Select.tsx"
+        }
+      ],
+      "author": "The RimxUi Team"
     }
   ]
 }
