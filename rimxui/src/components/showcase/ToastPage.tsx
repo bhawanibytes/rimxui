@@ -23,10 +23,10 @@ export const ToastPage = () => {
           <h1 className="text-h4 mb-6">Installation</h1>
           <CliTabs
             commands={{
-              pnpm: "pnpm dlx shadcn@latest add http://rimxui.vercel.app/registry/toasts.json",
-              npm: "npx shadcn@latest add http://rimxui.vercel.app/registry/toasts.json",
-              bun: "bunx shadcn@latest add http://rimxui.vercel.app/registry/toasts.json",
-              yarn: "yarn dlx shadcn@latest add http://rimxui.vercel.app/registry/toasts.json",
+              pnpm: "pnpm dlx shadcn@latest add http://rimxui.vercel.app/registry/toast.json",
+              npm: "npx shadcn@latest add http://rimxui.vercel.app/registry/toast.json",
+              bun: "bunx shadcn@latest add http://rimxui.vercel.app/registry/toast.json",
+              yarn: "yarn dlx shadcn@latest add http://rimxui.vercel.app/registry/toast.json",
             }}
           />
         </section>

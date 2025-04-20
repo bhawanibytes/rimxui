@@ -22,10 +22,10 @@ const SelectPage = () => {
           <h1 className="text-h4 mb-6">Installation</h1>
           <CliTabs
             commands={{
-              pnpm: "pnpm dlx shadcn@latest add http://rimxui.vercel.app/registry/selects.json",
-              npm: "npx shadcn@latest add http://rimxui.vercel.app/registry/selects.json",
-              bun: "bunx shadcn@latest add http://rimxui.vercel.app/registry/selects.json",
-              yarn: "yarn dlx shadcn@latest add http://rimxui.vercel.app/registry/selects.json",
+              pnpm: "pnpm dlx shadcn@latest add http://rimxui.vercel.app/registry/select.json",
+              npm: "npx shadcn@latest add http://rimxui.vercel.app/registry/select.json",
+              bun: "bunx shadcn@latest add http://rimxui.vercel.app/registry/select.json",
+              yarn: "yarn dlx shadcn@latest add http://rimxui.vercel.app/registry/select.json",
             }}
           />
         </section>

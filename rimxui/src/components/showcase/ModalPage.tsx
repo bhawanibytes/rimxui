@@ -35,10 +35,10 @@ export const ModalPage = () => {
         <h1 className="text-h4 mb-6">Installation</h1>
         <CliTabs
           commands={{
-            pnpm: "pnpm dlx shadcn@latest add http://rimxui.vercel.app/registry/modals.json",
-            npm: "npx shadcn@latest add http://rimxui.vercel.app/registry/modals.json",
-            bun: "bunx shadcn@latest add http://rimxui.vercel.app/registry/modals.json",
-            yarn: "yarn dlx shadcn@latest add http://rimxui.vercel.app/registry/modals.json",
+            pnpm: "pnpm dlx shadcn@latest add http://rimxui.vercel.app/registry/modal.json",
+            npm: "npx shadcn@latest add http://rimxui.vercel.app/registry/modal.json",
+            bun: "bunx shadcn@latest add http://rimxui.vercel.app/registry/modal.json",
+            yarn: "yarn dlx shadcn@latest add http://rimxui.vercel.app/registry/modal.json",
           }}
         />
       </section>

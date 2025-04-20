@@ -1,3 +1,4 @@
+import { CliTabs } from "../CliTabs/CliTab";
 import PreviewWrapper from "../PreviewWrapper";
 import {
   Typography,
@@ -1555,15 +1556,28 @@ export const TypographyPreview = () => {
   };
 
   return (
-    <div className="space-y-16 py-8">
-      {renderIntroduction()}
-      {renderHeadingSection()}
-      {renderTextSection()}
-      {renderLinkSection()}
-      {renderInlineSection()}
-      {renderCombinedExamples()}
-      {renderGuidelines()}
-      {renderAPIDocs()}
-    </div>
+    <>
+      <div className="space-y-16 py-8">
+        <section id="#installation">
+          <h1 className="text-h4 mb-6">Installation</h1>
+          <CliTabs
+            commands={{
+              pnpm: "pnpm dlx shadcn@latest add http://rimxui.vercel.app/registry/typography.json",
+              npm: "npx shadcn@latest add http://rimxui.vercel.app/registry/typography.json",
+              bun: "bunx shadcn@latest add http://rimxui.vercel.app/registry/typography.json",
+              yarn: "yarn dlx shadcn@latest add http://rimxui.vercel.app/registry/typography.json",
+            }}
+          />
+        </section>
+        {renderIntroduction()}
+        {renderHeadingSection()}
+        {renderTextSection()}
+        {renderLinkSection()}
+        {renderInlineSection()}
+        {renderCombinedExamples()}
+        {renderGuidelines()}
+        {renderAPIDocs()}
+      </div>
+    </>
   );
 };
