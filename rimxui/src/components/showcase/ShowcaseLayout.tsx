@@ -103,7 +103,9 @@ export const ShowcaseLayout: React.FC = () => {
           <div className="flex items-center">
             <Link to="/" className="flex items-center">
               <span className="text-xl font-semibold text-neutral-900 dark:text-white">
-                R<span className="text-red-500">i</span>MX UI
+                <span className="bg-gradient-to-b from-zinc-900 to-zinc-500 dark:from-zinc-200 dark:to-zinc-900 bg-clip-text text-transparent font-bold">
+                  R<span className="text-red-500 drop-shadow-md">i</span>MX UI
+                </span>
               </span>
               <span className="ml-2 rounded-full bg-neutral-900 px-2 py-1 text-xs text-white dark:bg-white dark:text-neutral-900">
                 version 1.0.0 🔥
