@@ -18,10 +18,10 @@ function PaginationPage() {
         <h1 className="text-h4 mb-6">Installation</h1>
         <CliTabs
           commands={{
-            pnpm: "pnpm dlx shadcn@latest add http://rimxui.vercel.app/registry/paginations.json",
-            npm: "npx shadcn@latest add http://rimxui.vercel.app/registry/paginations.json",
-            bun: "bunx shadcn@latest add http://rimxui.vercel.app/registry/paginations.json",
-            yarn: "yarn dlx shadcn@latest add http://rimxui.vercel.app/registry/paginations.json",
+            pnpm: "pnpm dlx shadcn@latest add http://rimxui.vercel.app/registry/pagination.json",
+            npm: "npx shadcn@latest add http://rimxui.vercel.app/registry/pagination.json",
+            bun: "bunx shadcn@latest add http://rimxui.vercel.app/registry/pagination.json",
+            yarn: "yarn dlx shadcn@latest add http://rimxui.vercel.app/registry/pagination.json",
           }}
         />
       </section>

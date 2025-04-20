@@ -18,7 +18,6 @@ export default function ExampleButtons() {
           <h1 className="text-4xl font-semibold mb-4">
             Morphing Button
           </h1>
-
           <p className="text-base text-gray-700 dark:text-gray-300 mb-4">
             A Morphing Button dynamically changes its appearance, text, and
             icons when clicked. It offers various customizable properties like

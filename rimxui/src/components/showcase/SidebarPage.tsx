@@ -14,10 +14,10 @@ export const SidebarPage = () => {
         <h1 className="text-h4 mb-6">Installation</h1>
         <CliTabs
           commands={{
-            pnpm: "pnpm dlx shadcn@latest add http://rimxui.vercel.app/registry/sidebars.json",
-            npm: "npx shadcn@latest add http://rimxui.vercel.app/registry/sidebars.json",
-            bun: "bunx shadcn@latest add http://rimxui.vercel.app/registry/sidebars.json",
-            yarn: "yarn dlx shadcn@latest add http://rimxui.vercel.app/registry/sidebars.json",
+            pnpm: "pnpm dlx shadcn@latest add http://rimxui.vercel.app/registry/sidebar.json",
+            npm: "npx shadcn@latest add http://rimxui.vercel.app/registry/sidebar.json",
+            bun: "bunx shadcn@latest add http://rimxui.vercel.app/registry/sidebar.json",
+            yarn: "yarn dlx shadcn@latest add http://rimxui.vercel.app/registry/sidebar.json",
           }}
         />
       </section>

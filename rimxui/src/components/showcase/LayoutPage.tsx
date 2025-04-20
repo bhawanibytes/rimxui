@@ -1,3 +1,4 @@
+import { CliTabs } from "../CliTabs/CliTab";
 import { Box, Flex, Grid, Stack } from "../Layout/Layout";
 import PreviewWrapper from "../PreviewWrapper";
 import { Typography } from "../Typography/Typography";
@@ -10,6 +11,17 @@ import {
 export const LayoutPreview = () => {
   const renderIntroduction = () => (
     <div className="space-y-6">
+      <section id="#installation">
+        <h1 className="text-h4 mb-6">Installation</h1>
+        <CliTabs
+          commands={{
+            pnpm: "pnpm dlx shadcn@latest add http://rimxui.vercel.app/registry/layout.json",
+            npm: "npx shadcn@latest add http://rimxui.vercel.app/registry/layout.json",
+            bun: "bunx shadcn@latest add http://rimxui.vercel.app/registry/layout.json",
+            yarn: "yarn dlx shadcn@latest add http://rimxui.vercel.app/registry/layout.json",
+          }}
+        />
+      </section>
       <ShowcaseHeader
         title="Layout"
         description="Our Layout system provides a flexible and responsive way to structure your UI. Built on top of Tailwind CSS, these components offer a type-safe way to create layouts with consistent spacing and alignment."

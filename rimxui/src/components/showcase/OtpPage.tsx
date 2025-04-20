@@ -13,7 +13,6 @@ export default function OTPPage() {
       <div className="max-w-3xl mx-auto">
         <section id="about-otp" className="mb-12">
           <h1 className="text-4xl font-semibold mb-4">OTP Input Component</h1>
-
           <p className="text-base text-gray-700 dark:text-gray-300 mb-4">
             OTP Input is a compact and interactive component designed for
             securely collecting one-time passwords (OTPs) from users. It is
@@ -32,10 +31,10 @@ export default function OTPPage() {
           <h1 className="text-h4 mb-6">Installation</h1>
           <CliTabs
             commands={{
-              pnpm: "pnpm dlx shadcn@latest add http://rimxui.vercel.app/registry/otpinputs.json",
-              npm: "npx shadcn@latest add http://rimxui.vercel.app/registry/otpinputs.json",
-              bun: "bunx shadcn@latest add http://rimxui.vercel.app/registry/otpinputs.json",
-              yarn: "yarn dlx shadcn@latest add http://rimxui.vercel.app/registry/otpinputs.json",
+              pnpm: "pnpm dlx shadcn@latest add http://rimxui.vercel.app/registry/otp-input.json",
+              npm: "npx shadcn@latest add http://rimxui.vercel.app/registry/otp-input.json",
+              bun: "bunx shadcn@latest add http://rimxui.vercel.app/registry/otp-input.json",
+              yarn: "yarn dlx shadcn@latest add http://rimxui.vercel.app/registry/otp-input.json",
             }}
           />
         </section>

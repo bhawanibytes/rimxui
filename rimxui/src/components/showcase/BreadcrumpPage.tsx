@@ -56,10 +56,10 @@ function BreadcrumbsPage() {
           <h1 className="text-h4 mb-6">Installation</h1>
           <CliTabs
             commands={{
-              pnpm: "pnpm dlx shadcn@latest add http://rimxui.vercel.app/registry/breadcrump.json",
-              npm: "npx shadcn@latest add http://rimxui.vercel.app/registry/breadcrump.json",
-              bun: "bunx shadcn@latest add http://rimxui.vercel.app/registry/breadcrump.json",
-              yarn: "yarn dlx shadcn@latest add http://rimxui.vercel.app/registry/breadcrump.json",
+              pnpm: "pnpm dlx shadcn@latest add http://rimxui.vercel.app/registry/breadcrumps.json",
+              npm: "npx shadcn@latest add http://rimxui.vercel.app/registry/breadcrumps.json",
+              bun: "bunx shadcn@latest add http://rimxui.vercel.app/registry/breadcrumps.json",
+              yarn: "yarn dlx shadcn@latest add http://rimxui.vercel.app/registry/breadcrumps.json",
             }}
           />
         </section>
@@ -67,6 +67,7 @@ function BreadcrumbsPage() {
           label="Basic Breadcrumbs"
           preview={<BreadcrumbsBasic items={breadcrumbItems} />}
           code={`import { BreadcrumbsBasic } from "@/components/ui/breadcrumbs"
+
 function breadcrumb(){
 return(
 <BreadcrumbsBasic items={${JSON.stringify(breadcrumbItems, null, 2)}} />
