@@ -4,6 +4,7 @@ import { CliTabs } from "../CliTabs/CliTab";
 import PreviewWrapper from "../PreviewWrapper";
 import { Typography } from "../Typography/Typography";
 import {
+  PreviewPageContainer,
   ShowcaseAPIReference,
   ShowcaseGuidelines,
   ShowcaseHeader,
@@ -48,7 +49,8 @@ export default function FullChipExample() {
           Basic Examples
         </Typography>
         <Typography>
-          Chips can be used in various ways to display tags, categories, or other small pieces of information.
+          Chips can be used in various ways to display tags, categories, or
+          other small pieces of information.
         </Typography>
       </div>
 
@@ -108,7 +110,8 @@ function selectedChips() {
           Color Variants
         </Typography>
         <Typography>
-          Chips come in different color variants to match your application's design system.
+          Chips come in different color variants to match your application's
+          design system.
         </Typography>
       </div>
 
@@ -471,13 +474,11 @@ function nonDismissibleChips() {
   };
 
   return (
-    <div className="min-h-screen px-2 py-4 bg-white text-black dark:bg-neutral-900 dark:text-white">
-      <div className="max-w-3xl mx-auto space-y-16">
-        {renderIntroduction()}
-        {renderExamples()}
-        {renderGuidelines()}
-        {renderAPIDocs()}
-      </div>
-    </div>
+    <PreviewPageContainer>
+      {renderIntroduction()}
+      {renderExamples()}
+      {renderGuidelines()}
+      {renderAPIDocs()}
+    </PreviewPageContainer>
   );
 }

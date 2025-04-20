@@ -1,5 +1,6 @@
 import { Link } from "react-router-dom";
 import { ROUTES } from "../../routes/routes";
+import { PreviewPageContainer, ShowcaseHeader } from "./common";
 
 interface ComponentCard {
   name: string;
@@ -170,15 +171,11 @@ const components: ComponentCard[] = [
 
 const ComponentsPage = () => {
   return (
-    <div className="space-y-8">
-      <section>
-        <h1 className="text-4xl font-bold mb-4">Components</h1>
-        <p className="text-lg text-neutral-600 dark:text-neutral-300 mb-8">
-          Explore our comprehensive collection of React components, designed to
-          help you build beautiful and functional user interfaces.
-        </p>
-      </section>
-
+    <PreviewPageContainer>
+      <ShowcaseHeader
+        title="Components"
+        description="Explore our comprehensive collection of React components, designed to help you build beautiful and functional user interfaces."
+      />
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
         {components.map((component) => (
           <Link
@@ -193,7 +190,7 @@ const ComponentsPage = () => {
           </Link>
         ))}
       </div>
-    </div>
+    </PreviewPageContainer>
   );
 };
 

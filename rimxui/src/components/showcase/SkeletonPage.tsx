@@ -3,6 +3,7 @@ import PreviewWrapper from "../PreviewWrapper";
 import { CliTabs } from "../CliTabs/CliTab";
 import { Typography } from "../Typography/Typography";
 import {
+  PreviewPageContainer,
   ShowcaseAPIReference,
   ShowcaseGuidelines,
   ShowcaseHeader,
@@ -37,7 +38,8 @@ const SkeletonPage = () => {
           Variants
         </Typography>
         <Typography>
-          The Skeleton component comes with several variants to suit different use cases.
+          The Skeleton component comes with several variants to suit different
+          use cases.
         </Typography>
       </div>
 
@@ -127,30 +129,36 @@ const SkeletonPage = () => {
     const bestPractices = [
       {
         title: "Use Appropriate Sizes",
-        description: "Match the skeleton dimensions to the actual content that will be loaded to prevent layout shifts.",
+        description:
+          "Match the skeleton dimensions to the actual content that will be loaded to prevent layout shifts.",
       },
       {
         title: "Group Related Elements",
-        description: "Group related skeleton elements together to create a cohesive loading state that matches your content structure.",
+        description:
+          "Group related skeleton elements together to create a cohesive loading state that matches your content structure.",
       },
       {
         title: "Use Varied Widths",
-        description: "Use different widths for text elements to create a more natural and realistic loading state.",
+        description:
+          "Use different widths for text elements to create a more natural and realistic loading state.",
       },
     ];
 
     const thingsToAvoid = [
       {
         title: "Overuse of Skeletons",
-        description: "Don't use skeletons for every piece of content. Focus on the main content areas that users are most interested in.",
+        description:
+          "Don't use skeletons for every piece of content. Focus on the main content areas that users are most interested in.",
       },
       {
         title: "Inconsistent Sizing",
-        description: "Avoid using inconsistent sizes that don't match the actual content dimensions.",
+        description:
+          "Avoid using inconsistent sizes that don't match the actual content dimensions.",
       },
       {
         title: "Long Loading Times",
-        description: "Don't keep skeletons visible for too long. Consider implementing a timeout or error state.",
+        description:
+          "Don't keep skeletons visible for too long. Consider implementing a timeout or error state.",
       },
     ];
 
@@ -170,19 +178,22 @@ const SkeletonPage = () => {
         name: "width",
         type: "string | number",
         defaultValue: "'100%'",
-        description: "The width of the skeleton block. Can be a percentage or a fixed value like px, rem, etc.",
+        description:
+          "The width of the skeleton block. Can be a percentage or a fixed value like px, rem, etc.",
       },
       {
         name: "height",
         type: "string | number",
         defaultValue: "'20px'",
-        description: "The height of the skeleton block. Can be a fixed value like px or rem.",
+        description:
+          "The height of the skeleton block. Can be a fixed value like px or rem.",
       },
       {
         name: "circle",
         type: "boolean",
         defaultValue: "false",
-        description: "If true, the skeleton block will be displayed as a circle (width and height will be equal).",
+        description:
+          "If true, the skeleton block will be displayed as a circle (width and height will be equal).",
       },
       {
         name: "className",
@@ -206,14 +217,12 @@ const SkeletonPage = () => {
   };
 
   return (
-    <div className="min-h-screen px-2 py-4 bg-white text-black dark:bg-neutral-900 dark:text-white">
-      <div className="max-w-3xl mx-auto space-y-16">
-        {renderIntroduction()}
-        {renderVariants()}
-        {renderGuidelines()}
-        {renderAPIDocs()}
-      </div>
-    </div>
+    <PreviewPageContainer>
+      {renderIntroduction()}
+      {renderVariants()}
+      {renderGuidelines()}
+      {renderAPIDocs()}
+    </PreviewPageContainer>
   );
 };
 

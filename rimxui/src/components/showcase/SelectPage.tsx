@@ -5,9 +5,14 @@ import {
   SelectTrigger,
   SelectValue,
 } from "@/components/Select/Select";
-import PreviewWrapper from "../PreviewWrapper";
 import { CliTabs } from "../CliTabs/CliTab";
-import { ShowcaseAPIReference, ShowcaseGuidelines, ShowcaseHeader } from "./common";
+import PreviewWrapper from "../PreviewWrapper";
+import {
+  PreviewPageContainer,
+  ShowcaseAPIReference,
+  ShowcaseGuidelines,
+  ShowcaseHeader,
+} from "./common";
 
 const SelectPage = () => {
   const renderIntroduction = () => (
@@ -74,7 +79,10 @@ const SelectPage = () => {
           variant="centered"
           preview={
             <div className="max-w-2xl flex flex-col gap-3 mx-auto">
-              <Select value="dark" onValueChange={(value) => console.log(value)}>
+              <Select
+                value="dark"
+                onValueChange={(value) => console.log(value)}
+              >
                 <SelectTrigger className="w-[180px]">
                   <SelectValue placeholder="Select a theme" />
                 </SelectTrigger>
@@ -107,30 +115,36 @@ const SelectPage = () => {
     const bestPractices = [
       {
         title: "Use Clear Labels",
-        description: "Always provide clear and descriptive labels for the select component and its options.",
+        description:
+          "Always provide clear and descriptive labels for the select component and its options.",
       },
       {
         title: "Group Related Options",
-        description: "When dealing with many options, consider grouping related items together for better organization.",
+        description:
+          "When dealing with many options, consider grouping related items together for better organization.",
       },
       {
         title: "Provide Default Value",
-        description: "Set a default value when there's a most common or recommended option.",
+        description:
+          "Set a default value when there's a most common or recommended option.",
       },
     ];
 
     const thingsToAvoid = [
       {
         title: "Too Many Options",
-        description: "Avoid having too many options in a single select dropdown. Consider using a searchable select or breaking options into groups.",
+        description:
+          "Avoid having too many options in a single select dropdown. Consider using a searchable select or breaking options into groups.",
       },
       {
         title: "Unclear Placeholders",
-        description: "Don't use ambiguous placeholder text. Make it clear what the user should select.",
+        description:
+          "Don't use ambiguous placeholder text. Make it clear what the user should select.",
       },
       {
         title: "Missing Keyboard Support",
-        description: "Don't forget to test keyboard navigation and accessibility features.",
+        description:
+          "Don't forget to test keyboard navigation and accessibility features.",
       },
     ];
 
@@ -168,7 +182,8 @@ const SelectPage = () => {
         name: "name",
         type: "string",
         defaultValue: "undefined",
-        description: "The name of the select. Submitted with its owning form as part of a name/value pair.",
+        description:
+          "The name of the select. Submitted with its owning form as part of a name/value pair.",
       },
     ];
 
@@ -201,7 +216,8 @@ const SelectPage = () => {
         name: "className",
         type: "string",
         defaultValue: "undefined",
-        description: "Additional CSS classes to apply to the content container.",
+        description:
+          "Additional CSS classes to apply to the content container.",
       },
     ];
 
@@ -250,14 +266,12 @@ const SelectPage = () => {
   };
 
   return (
-    <div className="min-h-screen px-4 py-8 bg-white dark:bg-neutral-900 text-gray-800 dark:text-gray-200 transition-colors duration-300">
-      <div className="max-w-3xl mx-auto space-y-16">
-        {renderIntroduction()}
-        {renderExamples()}
-        {renderGuidelines()}
-        {renderAPIDocs()}
-      </div>
-    </div>
+    <PreviewPageContainer>
+      {renderIntroduction()}
+      {renderExamples()}
+      {renderGuidelines()}
+      {renderAPIDocs()}
+    </PreviewPageContainer>
   );
 };
 

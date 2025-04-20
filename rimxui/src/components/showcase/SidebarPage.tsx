@@ -1,12 +1,13 @@
-import {
-  SidebarBasic,
-  SidebarPro,
-  SidebarCompact,
-  SidebarWithSections,
-} from "../Sidebar/Sidebar.tsx";
 import { CliTabs } from "../CliTabs/CliTab.tsx";
 import PreviewWrapper from "../PreviewWrapper";
 import {
+  SidebarBasic,
+  SidebarCompact,
+  SidebarPro,
+  SidebarWithSections,
+} from "../Sidebar/Sidebar.tsx";
+import {
+  PreviewPageContainer,
   ShowcaseAPIReference,
   ShowcaseGuidelines,
   ShowcaseHeader,
@@ -158,12 +159,12 @@ export const SidebarPage = () => {
   );
 
   return (
-    <div className="space-y-10 p-6">
+    <PreviewPageContainer>
       {renderIntroduction()}
       {renderVariants()}
       {renderGuidelines()}
       {renderAPIDocs()}
-    </div>
+    </PreviewPageContainer>
   );
 };
 

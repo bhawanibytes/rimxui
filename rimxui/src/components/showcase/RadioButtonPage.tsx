@@ -1,11 +1,12 @@
+import { Label } from "@/components/Label/Label";
 import {
   RadioGroup,
   RadioGroupItem,
 } from "@/components/RadioButton/RadioButton";
-import { Label } from "@/components/Label/Label";
-import PreviewWrapper from "../PreviewWrapper";
 import { CliTabs } from "../CliTabs/CliTab";
+import PreviewWrapper from "../PreviewWrapper";
 import {
+  PreviewPageContainer,
   ShowcaseAPIReference,
   ShowcaseGuidelines,
   ShowcaseHeader,
@@ -289,15 +290,13 @@ const RadioButtonPage = () => {
   };
 
   return (
-    <div className="min-h-screen px-4 py-8 bg-white dark:bg-neutral-900 text-gray-800 dark:text-gray-200 transition-colors duration-300">
-      <div className="max-w-2xl flex flex-col gap-3 mx-auto">
-        {renderIntroduction()}
-        {renderBasicExample()}
-        {renderVariants()}
-        {renderGuidelines()}
-        {renderAPIDocs()}
-      </div>
-    </div>
+    <PreviewPageContainer>
+      {renderIntroduction()}
+      {renderBasicExample()}
+      {renderVariants()}
+      {renderGuidelines()}
+      {renderAPIDocs()}
+    </PreviewPageContainer>
   );
 };
 

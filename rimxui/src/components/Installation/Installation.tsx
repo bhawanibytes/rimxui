@@ -1,9 +1,10 @@
 import { Check, Copy } from "lucide-react";
+import { useState } from "react";
 import { Link } from "react-router-dom";
 import { Prism as SyntaxHighlighter } from "react-syntax-highlighter";
 import { oneDark } from "react-syntax-highlighter/dist/esm/styles/prism";
 import { CliTabs } from "../CliTabs/CliTab";
-import { useState } from "react";
+import { ShowcaseHeader } from "../showcase/common";
 
 const Installation = () => {
   const [tailwindConfigCopied, setTailwindConfigCopied] = useState(false);
@@ -371,12 +372,10 @@ export const mc = (...inputs: ClassValue[]) => {
 
   return (
     <>
-      <div>
-        <h1 className="font-bold text-4xl">Installation</h1>
-        <p className="text-zinc-400 mt-1">
-          Seamlessly Integrate RiMX UI into Your Project
-        </p>
-      </div>
+      <ShowcaseHeader
+        title="Installation"
+        description="Seamlessly Integrate RiMX UI into Your Project"
+      />
 
       <main className="mt-16">
         {/* Step 1 */}

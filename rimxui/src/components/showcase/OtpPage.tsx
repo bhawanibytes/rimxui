@@ -3,6 +3,7 @@ import OtpInput from "../Otp/otp";
 import PreviewWrapper from "../PreviewWrapper";
 import { Typography } from "../Typography/Typography";
 import {
+  PreviewPageContainer,
   ShowcaseAPIReference,
   ShowcaseGuidelines,
   ShowcaseHeader,
@@ -42,7 +43,8 @@ export default function OTPPage() {
           Basic Usage
         </Typography>
         <Typography>
-          The OTP Input component is simple to use and highly customizable. Here's a basic example of how to implement it in your application.
+          The OTP Input component is simple to use and highly customizable.
+          Here's a basic example of how to implement it in your application.
         </Typography>
       </div>
 
@@ -74,7 +76,8 @@ export default function OTPPage() {
           Variants
         </Typography>
         <Typography>
-          The OTP Input component comes with multiple visual variants to match your application's design system.
+          The OTP Input component comes with multiple visual variants to match
+          your application's design system.
         </Typography>
       </div>
 
@@ -164,33 +167,40 @@ export default function OTPPage() {
       bestPractices={[
         {
           title: "Length Considerations",
-          description: "Choose an appropriate OTP length based on your security requirements. Common lengths are 4-6 digits, but you can customize this based on your needs.",
+          description:
+            "Choose an appropriate OTP length based on your security requirements. Common lengths are 4-6 digits, but you can customize this based on your needs.",
         },
         {
           title: "Variant Selection",
-          description: "Select a variant that matches your application's design language. Consider using the 'glass' or 'animated' variants for a more modern look.",
+          description:
+            "Select a variant that matches your application's design language. Consider using the 'glass' or 'animated' variants for a more modern look.",
         },
         {
           title: "Error Handling",
-          description: "Implement proper error handling for invalid OTPs. Consider adding visual feedback when the user enters an incorrect code.",
+          description:
+            "Implement proper error handling for invalid OTPs. Consider adding visual feedback when the user enters an incorrect code.",
         },
         {
           title: "Accessibility",
-          description: "Ensure your OTP input is accessible by providing clear instructions and error messages. The component supports keyboard navigation by default.",
+          description:
+            "Ensure your OTP input is accessible by providing clear instructions and error messages. The component supports keyboard navigation by default.",
         },
       ]}
       thingsToAvoid={[
         {
           title: "Using Short OTP Lengths",
-          description: "Avoid using OTP lengths shorter than 4 digits as they may compromise security.",
+          description:
+            "Avoid using OTP lengths shorter than 4 digits as they may compromise security.",
         },
         {
           title: "Missing Error States",
-          description: "Don't forget to handle error states and provide clear feedback to users when they enter incorrect codes.",
+          description:
+            "Don't forget to handle error states and provide clear feedback to users when they enter incorrect codes.",
         },
         {
           title: "Poor Mobile Experience",
-          description: "Avoid using variants that don't work well on mobile devices or have poor touch targets.",
+          description:
+            "Avoid using variants that don't work well on mobile devices or have poor touch targets.",
         },
       ]}
     />
@@ -219,7 +229,8 @@ export default function OTPPage() {
               name: "onOTPComplete",
               type: "(otp: string) => void",
               defaultValue: "-",
-              description: "Callback function that is called when the OTP input is completed with the entered value.",
+              description:
+                "Callback function that is called when the OTP input is completed with the entered value.",
             },
           ],
         },
@@ -228,14 +239,12 @@ export default function OTPPage() {
   );
 
   return (
-    <div className="min-h-screen px-2 py-4 bg-white text-black dark:bg-neutral-900 dark:text-white">
-      <div className="max-w-3xl mx-auto space-y-16">
-        {renderIntroduction()}
-        {renderBasicUsage()}
-        {renderVariants()}
-        {renderGuidelines()}
-        {renderAPIDocs()}
-      </div>
-    </div>
+    <PreviewPageContainer>
+      {renderIntroduction()}
+      {renderBasicUsage()}
+      {renderVariants()}
+      {renderGuidelines()}
+      {renderAPIDocs()}
+    </PreviewPageContainer>
   );
 }
