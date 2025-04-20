@@ -15,10 +15,10 @@ const TogglePage = () => {
           <h1 className="text-h4 mb-6">Installation</h1>
           <CliTabs
             commands={{
-              pnpm: "pnpm dlx shadcn@latest add http://rimxui.vercel.app/registry/toggles.json",
-              npm: "npx shadcn@latest add http://rimxui.vercel.app/registry/toggles.json",
-              bun: "bunx shadcn@latest add http://rimxui.vercel.app/registry/toggles.json",
-              yarn: "yarn dlx shadcn@latest add http://rimxui.vercel.app/registry/toggles.json",
+              pnpm: "pnpm dlx shadcn@latest add http://rimxui.vercel.app/registry/toggle.json",
+              npm: "npx shadcn@latest add http://rimxui.vercel.app/registry/toggle.json",
+              bun: "bunx shadcn@latest add http://rimxui.vercel.app/registry/toggle.json",
+              yarn: "yarn dlx shadcn@latest add http://rimxui.vercel.app/registry/toggle.json",
             }}
           />
         </section>

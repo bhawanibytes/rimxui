@@ -9,10 +9,10 @@ function DarkMode() {
         <h1 className="text-h4 mb-6">Installation</h1>
         <CliTabs
           commands={{
-            pnpm: "pnpm dlx shadcn@latest add http://rimxui.vercel.app/registry/darkmode.json",
-            npm: "npx shadcn@latest add http://rimxui.vercel.app/registry/darkmode.json",
-            bun: "bunx shadcn@latest add http://rimxui.vercel.app/registry/darkmode.json",
-            yarn: "yarn dlx shadcn@latest add http://rimxui.vercel.app/registry/darkmode.json",
+            pnpm: "pnpm dlx shadcn@latest add http://rimxui.vercel.app/registry/dark-mode.json",
+            npm: "npx shadcn@latest add http://rimxui.vercel.app/registry/dark-mode.json",
+            bun: "bunx shadcn@latest add http://rimxui.vercel.app/registry/dark-mode.json",
+            yarn: "yarn dlx shadcn@latest add http://rimxui.vercel.app/registry/dark-mode.json",
           }}
         />
       </section>

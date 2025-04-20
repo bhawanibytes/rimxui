@@ -14,10 +14,10 @@ export default function OTPPage() {
         <h1 className="text-h4 mb-6">Installation</h1>
         <CliTabs
           commands={{
-            pnpm: "pnpm dlx shadcn@latest add http://rimxui.vercel.app/registry/otpinputs.json",
-            npm: "npx shadcn@latest add http://rimxui.vercel.app/registry/otpinputs.json",
-            bun: "bunx shadcn@latest add http://rimxui.vercel.app/registry/otpinputs.json",
-            yarn: "yarn dlx shadcn@latest add http://rimxui.vercel.app/registry/otpinputs.json",
+            pnpm: "pnpm dlx shadcn@latest add http://rimxui.vercel.app/registry/otp-input.json",
+            npm: "npx shadcn@latest add http://rimxui.vercel.app/registry/otp-input.json",
+            bun: "bunx shadcn@latest add http://rimxui.vercel.app/registry/otp-input.json",
+            yarn: "yarn dlx shadcn@latest add http://rimxui.vercel.app/registry/otp-input.json",
           }}
         />
       </section>

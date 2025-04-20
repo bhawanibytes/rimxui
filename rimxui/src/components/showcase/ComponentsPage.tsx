@@ -31,12 +31,12 @@ const components: ComponentCard[] = [
     description: "Animated buttons that transform between different states.",
     route: ROUTES.morphedDocs,
   },
-  {
-    name: "Colors",
-    description:
-      "Color system and palette for consistent theming across your application.",
-    route: ROUTES.designSystemDocs,
-  },
+  // {
+  //   name: "Colors",
+  //   description:
+  //     "Color system and palette for consistent theming across your application.",
+  //   route: ROUTES.designSystemDocs,
+  // },
   {
     name: "Chips",
     description: "Compact elements representing input, attributes, or actions.",

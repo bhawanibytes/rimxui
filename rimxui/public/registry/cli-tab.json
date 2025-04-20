@@ -1,0 +1,19 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "cli-tab",
+  "type": "registry:component",
+  "title": "cli-tab",
+  "author": "The RimxUI Term",
+  "description": "This is the button we used in most of the work",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "files": [
+    {
+      "path": "src/components/CliTabs/CliTab.tsx",
+      "content": "import { useState } from \"react\";\nimport { Check, Copy } from \"lucide-react\";\n\nexport  function CliTabs({ commands } : { commands: { [key: string]: string } }) {\n  const tabList = Object.keys(commands);\n  const [activeTab, setActiveTab] = useState(tabList[1]);\n  const [copied, setCopied] = useState(false);\n\n  const handleCopy = async () => {\n    await navigator.clipboard.writeText(commands[activeTab] as string);\n    setCopied(true);\n    setTimeout(() => setCopied(false), 1500);\n  };\n\n  return (\n    <div className=\"w-full max-w-3xl rounded-xl bg-white text-black dark:bg-neutral-900 dark:text-white shadow-md overflow-hidden border border-gray-200 dark:border-[#2a2a2a]\">\n      {/* Tabs */}\n      <div className=\"flex space-x-4 px-4 pt-4\">\n        {tabList.map((tab) => (\n          <button\n            key={tab}\n            onClick={() => setActiveTab(tab)}\n            className={`pb-2 text-sm font-medium transition-colors ${\n              tab === activeTab\n                ? \"text-black border-b-2 border-black dark:text-white dark:border-white\"\n                : \"text-gray-500 hover:text-black dark:hover:text-white\"\n            }`}\n          >\n            {tab}\n          </button>\n        ))}\n      </div>\n\n      {/* Command */}\n      <div className=\"relative px-4 py-4 font-mono text-sm text-white dark:text-white\">\n        <span className=\"break-all text-black dark:text-white\">{commands[activeTab]}</span>\n        <button\n          onClick={handleCopy}\n          className=\"absolute top-4 right-4 p-1 rounded hover:bg-white/10 transition\"\n          title=\"Copy to clipboard\"\n        >\n          {copied ? (\n            <Check size={16} className=\"text-green-400\" />\n          ) : (\n            <Copy size={16} className=\"dark:text-white text-black\" />\n          )}\n        </button>\n      </div>\n    </div>\n  );\n}\n",
+      "type": "registry:component",
+      "target": "src/components/CliTabs/CliTab.tsx"
+    }
+  ]
+}

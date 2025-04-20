@@ -17,10 +17,10 @@ const RadioButtonPage = () => {
           <h1 className="text-h4 mb-6">Installation</h1>
           <CliTabs
             commands={{
-              pnpm: "pnpm dlx shadcn@latest add http://rimxui.vercel.app/registry/radiogroups.json",
-              npm: "npx shadcn@latest add http://rimxui.vercel.app/registry/radiogroups.json",
-              bun: "bunx shadcn@latest add http://rimxui.vercel.app/registry/radiogroups.json",
-              yarn: "yarn dlx shadcn@latest add http://rimxui.vercel.app/registry/radiogroups.json",
+              pnpm: "pnpm dlx shadcn@latest add http://rimxui.vercel.app/registry/radio-button.json",
+              npm: "npx shadcn@latest add http://rimxui.vercel.app/registry/radio-button.json",
+              bun: "bunx shadcn@latest add http://rimxui.vercel.app/registry/radio-button.json",
+              yarn: "yarn dlx shadcn@latest add http://rimxui.vercel.app/registry/radio-button.json",
             }}
           />
         </section>

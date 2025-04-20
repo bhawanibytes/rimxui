@@ -17,10 +17,10 @@ export default function ExampleButtons() {
         <h1 className="text-h4 mb-6">Installation</h1>
         <CliTabs
           commands={{
-            pnpm: "pnpm dlx shadcn@latest add http://rimxui.vercel.app/registry/morphedbutton.json",
-            npm: "npx shadcn@latest add http://rimxui.vercel.app/registry/morphedbutton.json",
-            bun: "bunx shadcn@latest add http://rimxui.vercel.app/registry/morphedbutton.json",
-            yarn: "yarn dlx shadcn@latest add http://rimxui.vercel.app/registry/morphedbutton.json",
+            pnpm: "pnpm dlx shadcn@latest add http://rimxui.vercel.app/registry/morphed-button.json",
+            npm: "npx shadcn@latest add http://rimxui.vercel.app/registry/morphed-button.json",
+            bun: "bunx shadcn@latest add http://rimxui.vercel.app/registry/morphed-button.json",
+            yarn: "yarn dlx shadcn@latest add http://rimxui.vercel.app/registry/morphed-button.json",
           }}
         />
       </section>

@@ -103,10 +103,10 @@ function NavbarPage() {
         <h1 className="text-h4 mb-6">Installation</h1>
         <CliTabs
           commands={{
-            pnpm: "pnpm dlx shadcn@latest add http://rimxui.vercel.app/registry/navbars.json",
-            npm: "npx shadcn@latest add http://rimxui.vercel.app/registry/navbars.json",
-            bun: "bunx shadcn@latest add http://rimxui.vercel.app/registry/navbars.json",
-            yarn: "yarn dlx shadcn@latest add http://rimxui.vercel.app/registry/navbars.json",
+            pnpm: "pnpm dlx shadcn@latest add http://rimxui.vercel.app/registry/navbar.json",
+            npm: "npx shadcn@latest add http://rimxui.vercel.app/registry/navbar.json",
+            bun: "bunx shadcn@latest add http://rimxui.vercel.app/registry/navbar.json",
+            yarn: "yarn dlx shadcn@latest add http://rimxui.vercel.app/registry/navbar.json",
           }}
         />
       </section>
