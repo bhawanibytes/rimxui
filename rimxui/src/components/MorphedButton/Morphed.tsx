@@ -71,8 +71,17 @@ const MorphingButton: React.FC<MorphingButtonProps> = ({
 
     if (!morphOnClick) return;
 
-    setMorphed(true);
-    onMorphStart?.();
+    setMorphed((prev) => {
+      const nextState = !prev;
+
+      if (nextState) {
+        onMorphStart?.();
+      } else {
+        onMorphEnd?.();
+      }
+
+      return nextState;
+    });
 
     if (duration) {
       setTimeout(() => {
@@ -105,14 +114,22 @@ const MorphingButton: React.FC<MorphingButtonProps> = ({
         >
           {morphed ? (
             <>
-              {morphedContent && <span style={{ fontSize: iconSize }}>{morphedContent}</span>}
-              {!morphedContent && MorphedIcon && <MorphedIcon size={iconSize} />}
+              {morphedContent && (
+                <span style={{ fontSize: iconSize }}>{morphedContent}</span>
+              )}
+              {!morphedContent && MorphedIcon && (
+                <MorphedIcon size={iconSize} />
+              )}
               {morphedLabel}
             </>
           ) : (
             <>
-              {initialContent && <span style={{ fontSize: iconSize }}>{initialContent}</span>}
-              {!initialContent && InitialIcon && <InitialIcon size={iconSize} />}
+              {initialContent && (
+                <span style={{ fontSize: iconSize }}>{initialContent}</span>
+              )}
+              {!initialContent && InitialIcon && (
+                <InitialIcon size={iconSize} />
+              )}
               {initialLabel}
             </>
           )}

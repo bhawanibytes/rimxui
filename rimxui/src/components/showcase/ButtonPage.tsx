@@ -4,14 +4,46 @@ import { CliTabs } from "../CliTabs/CliTab";
 
 const ButtonPage = () => {
   return (
-    <div className="container max-w-4xl py-10">
-      <div className="space-y-6">
-        <div className="space-y-0.5">
-          <h2 className="text-2xl font-bold tracking-tight">Button</h2>
-          <p className="text-muted-foreground">
-            Displays a button or a component that looks like a button.
+    <div className="min-h-screen px-2 py-4 bg-white text-black dark:bg-neutral-900 dark:text-white">
+      <div className="max-w-3xl mx-auto">
+        <section id="about-breadcrumbs" className="mb-12">
+          <h1 className="text-4xl font-semibold mb-4">Breadcrumbs Component</h1>
+          <p className="text-base text-gray-700 dark:text-gray-300 mb-4">
+            The{" "}
+            <code className="bg-gray-100 dark:bg-zinc-800 px-1 py-0.5 rounded">
+              Breadcrumbs
+            </code>{" "}
+            component provides a visual representation of the user's current
+            location within the site's hierarchy. It's commonly used in
+            navigation systems to help users understand and traverse back
+            through the structure of a website.
           </p>
-        </div>
+          <p className="text-base text-gray-700 dark:text-gray-300">
+            Each breadcrumb item accepts a{" "}
+            <code className="bg-gray-100 dark:bg-zinc-800 px-1 py-0.5 rounded">
+              label
+            </code>{" "}
+            and an optional{" "}
+            <code className="bg-gray-100 dark:bg-zinc-800 px-1 py-0.5 rounded">
+              href
+            </code>
+            . You can fully customize the appearance using Tailwind utility
+            classes passed via props such as{" "}
+            <code className="bg-gray-100 dark:bg-zinc-800 px-1 py-0.5 rounded">
+              separator
+            </code>
+            ,{" "}
+            <code className="bg-gray-100 dark:bg-zinc-800 px-1 py-0.5 rounded">
+              itemClass
+            </code>
+            , and{" "}
+            <code className="bg-gray-100 dark:bg-zinc-800 px-1 py-0.5 rounded">
+              activeClass
+            </code>
+            .
+          </p>
+        </section>
+
         <section id="#installation">
           <h1 className="text-h4 mb-6">Installation</h1>
           <CliTabs
@@ -142,7 +174,7 @@ return (
   )
 }
 `}
-/>
+          />
 
           <PreviewWrapper
             label="Loading State"
@@ -182,6 +214,94 @@ export function ButtonExample() {
   )
 }`}
           />
+        </div>
+        <div className="mt-12 text-sm">
+          <h2 className="text-xl font-semibold mb-4">Button Props</h2>
+          <div className="overflow-x-auto">
+            <table className="min-w-full text-left border-collapse border dark:border-zinc-700">
+              <thead>
+                <tr className="bg-gray-100 dark:bg-zinc-800">
+                  <th className="p-2 border dark:border-zinc-700 font-medium">
+                    Prop
+                  </th>
+                  <th className="p-2 border dark:border-zinc-700 font-medium">
+                    Type
+                  </th>
+                  <th className="p-2 border dark:border-zinc-700 font-medium">
+                    Default
+                  </th>
+                  <th className="p-2 border dark:border-zinc-700 font-medium">
+                    Required
+                  </th>
+                  <th className="p-2 border dark:border-zinc-700 font-medium">
+                    Description
+                  </th>
+                </tr>
+              </thead>
+              <tbody className="text-sm">
+                <tr>
+                  <td className="p-2 border dark:border-zinc-700">label</td>
+                  <td className="p-2 border dark:border-zinc-700">string</td>
+                  <td className="p-2 border dark:border-zinc-700">""</td>
+                  <td className="p-2 border dark:border-zinc-700">❌</td>
+                  <td className="p-2 border dark:border-zinc-700">
+                    Text to display inside the button.
+                  </td>
+                </tr>
+                <tr>
+                  <td className="p-2 border dark:border-zinc-700">variant</td>
+                  <td className="p-2 border dark:border-zinc-700">
+                    "default" | "secondary" | "outline" | "destructive" |
+                    "withIcon" | "icon"
+                  </td>
+                  <td className="p-2 border dark:border-zinc-700">"default"</td>
+                  <td className="p-2 border dark:border-zinc-700">❌</td>
+                  <td className="p-2 border dark:border-zinc-700">
+                    Defines the visual style of the button.
+                  </td>
+                </tr>
+                <tr>
+                  <td className="p-2 border dark:border-zinc-700">size</td>
+                  <td className="p-2 border dark:border-zinc-700">
+                    "sm" | "md" | "lg"
+                  </td>
+                  <td className="p-2 border dark:border-zinc-700">"md"</td>
+                  <td className="p-2 border dark:border-zinc-700">❌</td>
+                  <td className="p-2 border dark:border-zinc-700">
+                    Controls the size of the button.
+                  </td>
+                </tr>
+                <tr>
+                  <td className="p-2 border dark:border-zinc-700">icon</td>
+                  <td className="p-2 border dark:border-zinc-700">string</td>
+                  <td className="p-2 border dark:border-zinc-700">—</td>
+                  <td className="p-2 border dark:border-zinc-700">❌</td>
+                  <td className="p-2 border dark:border-zinc-700">
+                    Name of the icon to display (used with `withIcon` or `icon`
+                    variant).
+                  </td>
+                </tr>
+                <tr>
+                  <td className="p-2 border dark:border-zinc-700">disabled</td>
+                  <td className="p-2 border dark:border-zinc-700">boolean</td>
+                  <td className="p-2 border dark:border-zinc-700">false</td>
+                  <td className="p-2 border dark:border-zinc-700">❌</td>
+                  <td className="p-2 border dark:border-zinc-700">
+                    Disables the button and shows loading or inactive state.
+                  </td>
+                </tr>
+                <tr>
+                  <td className="p-2 border dark:border-zinc-700">onClick</td>
+                  <td className="p-2 border dark:border-zinc-700">{`() => void`}</td>
+                  <td className="p-2 border dark:border-zinc-700">—</td>
+                  <td className="p-2 border dark:border-zinc-700">❌</td>
+                  <td className="p-2 border dark:border-zinc-700">
+                    Function to call when the button is clicked.
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
         </div>
       </div>
     </div>
