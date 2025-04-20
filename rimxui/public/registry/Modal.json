@@ -1,6 +1,6 @@
 {
   "$schema": "https://ui.shadcn.com/schema/registry-item.json",
-  "name": "Modal",
+  "name": "modal",
   "type": "registry:component",
   "title": "modal",
   "author": "The RimxUI Team ",

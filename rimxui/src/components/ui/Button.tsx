@@ -1,9 +1,30 @@
-import { FC } from "react";
-import { mc } from "@utils";
-import { DynamicIcon } from "lucide-react/dynamic";
-import { ButtonProps, ButtonSizes, ButtonVariants } from "@types";
+import clsx, { ClassValue } from "clsx";
+import { DynamicIcon, IconName } from "lucide-react/dynamic";
+import { twMerge } from "tailwind-merge";
 
-const Button: FC<ButtonProps> = ({
+export const mc = (...inputs: ClassValue[]) => twMerge(clsx(inputs));
+
+export type ButtonVariants =
+  | "default"
+  | "secondary"
+  | "destructive"
+  | "outline"
+  | "icon"
+  | "withIcon";
+
+export type ButtonSizes = "sm" | "md" | "lg";
+
+type BaseButtonProps = {
+  variant?: ButtonVariants;
+  size?: ButtonSizes;
+  className?: string;
+  label?: string;
+  icon?: IconName;
+};
+
+export type ButtonProps = BaseButtonProps;
+
+const Button: React.FC<ButtonProps> = ({
   variant = "default",
   size = "md",
   label = "Button",

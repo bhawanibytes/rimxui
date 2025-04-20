@@ -7,22 +7,21 @@ import {
 } from "../Cards/Card";
 import { CliTabs } from "../CliTabs/CliTab";
 import PreviewWrapper from "../PreviewWrapper";
+import { Typography } from "../Typography/Typography";
+import {
+  ShowcaseAPIReference,
+  ShowcaseGuidelines,
+  ShowcaseHeader,
+} from "./common";
 
 export const CardPage = () => {
-  return (
-    <div className="space-y-12 max-w-4xl">
-      <div className="space-y-4">
-        <div className="inline-flex items-center rounded-lg bg-neutral-100 dark:bg-neutral-800 px-3 py-1 text-sm font-medium">
-          <span>Components</span>
-          <span className="mx-2 text-neutral-400 dark:text-neutral-500">/</span>
-          <span>Card</span>
-        </div>
-        <h1 className="text-h1 text-neutral-900 dark:text-neutral-100">Card</h1>
-        <p className="text-body-lg text-neutral-500 dark:text-neutral-400">
-          A versatile card component for displaying content in a contained
-          format with various styles and customizations.
-        </p>
-      </div>
+  const renderIntroduction = () => (
+    <div className="space-y-6">
+      <ShowcaseHeader
+        title="Card"
+        description="A versatile card component for displaying content in a contained format with various styles and customizations. Cards are perfect for organizing and presenting information in a clean, structured way."
+      />
+
       <section id="#installation">
         <h1 className="text-h4 mb-6">Installation</h1>
         <CliTabs
@@ -34,6 +33,20 @@ export const CardPage = () => {
           }}
         />
       </section>
+    </div>
+  );
+
+  const renderBasicExamples = () => (
+    <div className="space-y-8">
+      <div>
+        <Typography type="heading" level={2}>
+          Basic Examples
+        </Typography>
+        <Typography>
+          Cards can be used in various ways to display different types of
+          content. Here are some common examples:
+        </Typography>
+      </div>
 
       <PreviewWrapper
         label="Basic Card"
@@ -172,6 +185,139 @@ export const CardPage = () => {
   </CardFooter>
 </Card>`}
       />
+    </div>
+  );
+
+  const renderGuidelines = () => {
+    const bestPractices = [
+      {
+        title: "Consistent Structure",
+        description:
+          "Maintain a consistent structure in your cards (title → description → content → footer) for better user experience.",
+      },
+      {
+        title: "Clear Hierarchy",
+        description:
+          "Use appropriate typography and spacing to establish clear visual hierarchy within cards.",
+      },
+      {
+        title: "Responsive Design",
+        description:
+          "Ensure cards are responsive and adapt well to different screen sizes.",
+      },
+    ];
+
+    const thingsToAvoid = [
+      {
+        title: "Overcrowding",
+        description:
+          "Avoid putting too much content in a single card. Break complex information into multiple cards if needed.",
+      },
+      {
+        title: "Inconsistent Styling",
+        description:
+          "Don't mix different card styles within the same section or page.",
+      },
+      {
+        title: "Poor Contrast",
+        description:
+          "Avoid using colors or text that don't provide sufficient contrast for readability.",
+      },
+    ];
+
+    return (
+      <ShowcaseGuidelines
+        title="Card Guidelines"
+        description="Following these guidelines will help maintain consistency and accessibility across your application."
+        bestPractices={bestPractices}
+        thingsToAvoid={thingsToAvoid}
+      />
+    );
+  };
+
+  const renderAPIDocs = () => {
+    const cardProps = [
+      {
+        name: "className",
+        type: "string",
+        defaultValue: "undefined",
+        description: "Additional CSS classes to apply to the card container.",
+      },
+    ];
+
+    const cardTitleProps = [
+      {
+        name: "className",
+        type: "string",
+        defaultValue: "undefined",
+        description: "Additional CSS classes to apply to the card title.",
+      },
+    ];
+
+    const cardDescriptionProps = [
+      {
+        name: "className",
+        type: "string",
+        defaultValue: "undefined",
+        description: "Additional CSS classes to apply to the card description.",
+      },
+    ];
+
+    const cardContentProps = [
+      {
+        name: "className",
+        type: "string",
+        defaultValue: "undefined",
+        description: "Additional CSS classes to apply to the card content.",
+      },
+    ];
+
+    const cardFooterProps = [
+      {
+        name: "className",
+        type: "string",
+        defaultValue: "undefined",
+        description: "Additional CSS classes to apply to the card footer.",
+      },
+    ];
+
+    return (
+      <ShowcaseAPIReference
+        title="API Documentation"
+        propTables={[
+          {
+            title: "Card Props",
+            props: cardProps,
+          },
+          {
+            title: "CardTitle Props",
+            props: cardTitleProps,
+          },
+          {
+            title: "CardDescription Props",
+            props: cardDescriptionProps,
+          },
+          {
+            title: "CardContent Props",
+            props: cardContentProps,
+          },
+          {
+            title: "CardFooter Props",
+            props: cardFooterProps,
+          },
+        ]}
+      />
+    );
+  };
+
+  return (
+    <div className="min-h-screen px-4 py-8 bg-white dark:bg-neutral-900 text-gray-800 dark:text-gray-200 transition-colors duration-300">
+      <div className="max-w-4xl mx-auto space-y-16">
+        {renderIntroduction()}
+        {renderBasicExamples()}
+        {renderGuidelines()}
+        {renderAPIDocs()}
+      </div>
     </div>
   );
 };

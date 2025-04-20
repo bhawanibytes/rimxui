@@ -1,5 +1,10 @@
 import { CliTabs } from "../CliTabs/CliTab";
 import PreviewWrapper from "../PreviewWrapper";
+import {
+  ShowcaseAPIReference,
+  ShowcaseGuidelines,
+  ShowcaseHeader,
+} from "./common";
 
 const shadowVariants = [
   {
@@ -72,15 +77,13 @@ const shadowCode = `// Example usage of shadows
 <div className="shadow-shadow-6">Shadow 6</div>`;
 
 export const ShadowShowcase = () => {
-  return (
-    <div className="space-y-8">
-      <div>
-        <h1 className="text-3xl font-bold mb-2">Shadows</h1>
-        <p className="text-neutral-600 dark:text-neutral-400">
-          A collection of shadow utilities for adding depth and elevation to
-          elements.
-        </p>
-      </div>
+  const renderIntroduction = () => (
+    <div className="space-y-6">
+      <ShowcaseHeader
+        title="Shadows"
+        description="Our shadow system provides a consistent way to add depth and elevation to your UI elements. Built on top of Tailwind CSS, these shadow utilities help create visual hierarchy and improve the overall user experience."
+      />
+
       <section id="#installation">
         <h1 className="text-h4 mb-6">Installation</h1>
         <CliTabs
@@ -99,6 +102,119 @@ export const ShadowShowcase = () => {
         code={shadowCode}
         variant="default"
       />
+    </div>
+  );
+
+  const renderGuidelines = () => {
+    const bestPractices = [
+      {
+        title: "Use Appropriate Elevation",
+        description:
+          "Choose shadow levels that match the importance and interaction state of elements. Higher elevation should be used for more important or interactive elements.",
+      },
+      {
+        title: "Maintain Consistency",
+        description:
+          "Use the same shadow level for similar types of elements across your application to maintain visual consistency.",
+      },
+      {
+        title: "Consider Context",
+        description:
+          "Adjust shadow intensity based on the background color and surrounding elements to ensure proper contrast and visibility.",
+      },
+    ];
+
+    const thingsToAvoid = [
+      {
+        title: "Overuse of Shadows",
+        description:
+          "Avoid using too many different shadow levels in a single view as it can create visual noise and confusion.",
+      },
+      {
+        title: "Inconsistent Application",
+        description:
+          "Don't use different shadow levels for similar elements as it can break visual hierarchy and consistency.",
+      },
+      {
+        title: "Excessive Elevation",
+        description:
+          "Avoid using the highest shadow levels (Shadow 5-6) for small or unimportant elements as it can create visual imbalance.",
+      },
+    ];
+
+    return (
+      <ShowcaseGuidelines
+        title="Shadow Guidelines"
+        description="Following these guidelines will help maintain a consistent and effective use of shadows in your application."
+        bestPractices={bestPractices}
+        thingsToAvoid={thingsToAvoid}
+      />
+    );
+  };
+
+  const renderAPIDocs = () => {
+    const shadowProps = [
+      {
+        name: "shadow-shadow-1",
+        type: "string",
+        defaultValue: "undefined",
+        description: "Subtle shadow for small elements like cards and buttons.",
+      },
+      {
+        name: "shadow-shadow-2",
+        type: "string",
+        defaultValue: "undefined",
+        description:
+          "Medium shadow for interactive elements like dropdowns and tooltips.",
+      },
+      {
+        name: "shadow-shadow-3",
+        type: "string",
+        defaultValue: "undefined",
+        description:
+          "Prominent shadow for floating elements like modals and popovers.",
+      },
+      {
+        name: "shadow-shadow-4",
+        type: "string",
+        defaultValue: "undefined",
+        description:
+          "Strong shadow for elevated content like sidebars and navigation.",
+      },
+      {
+        name: "shadow-shadow-5",
+        type: "string",
+        defaultValue: "undefined",
+        description:
+          "Extra strong shadow for highly elevated content like dialogs.",
+      },
+      {
+        name: "shadow-shadow-6",
+        type: "string",
+        defaultValue: "undefined",
+        description:
+          "Maximum elevation shadow for the most prominent elements.",
+      },
+    ];
+
+    return (
+      <ShowcaseAPIReference
+        title="API Documentation"
+        propTables={[
+          {
+            title: "Shadow Classes",
+            props: shadowProps,
+          },
+        ]}
+      />
+    );
+  };
+
+  return (
+    <div className="space-y-16 py-8">
+      {renderIntroduction()}
+      {renderGuidelines()}
+      {renderAPIDocs()}
     </div>
   );
 };

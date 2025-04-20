@@ -94,7 +94,7 @@
       "author": "The RimxUI Term"
     },
     {
-      "name": "Modal",
+      "name": "modal",
       "type": "registry:component",
       "dependencies": [],
       "title": "modal",
