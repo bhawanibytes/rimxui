@@ -1,75 +1,50 @@
 import PreviewWrapper from "../PreviewWrapper";
 import Button from "../ui/Button";
 import { CliTabs } from "../CliTabs/CliTab";
+import {
+  ShowcaseAPIReference,
+  ShowcaseGuidelines,
+  ShowcaseHeader,
+} from "./common";
 
 const ButtonPage = () => {
-  return (
-    <div className="min-h-screen px-2 py-4 bg-white text-black dark:bg-neutral-900 dark:text-white">
-      <div className="max-w-3xl mx-auto">
-        <section id="about-breadcrumbs" className="mb-12">
-          <h1 className="text-4xl font-semibold mb-4">Breadcrumbs Component</h1>
-          <p className="text-base text-gray-700 dark:text-gray-300 mb-4">
-            The{" "}
-            <code className="bg-gray-100 dark:bg-zinc-800 px-1 py-0.5 rounded">
-              Breadcrumbs
-            </code>{" "}
-            component provides a visual representation of the user's current
-            location within the site's hierarchy. It's commonly used in
-            navigation systems to help users understand and traverse back
-            through the structure of a website.
-          </p>
-          <p className="text-base text-gray-700 dark:text-gray-300">
-            Each breadcrumb item accepts a{" "}
-            <code className="bg-gray-100 dark:bg-zinc-800 px-1 py-0.5 rounded">
-              label
-            </code>{" "}
-            and an optional{" "}
-            <code className="bg-gray-100 dark:bg-zinc-800 px-1 py-0.5 rounded">
-              href
-            </code>
-            . You can fully customize the appearance using Tailwind utility
-            classes passed via props such as{" "}
-            <code className="bg-gray-100 dark:bg-zinc-800 px-1 py-0.5 rounded">
-              separator
-            </code>
-            ,{" "}
-            <code className="bg-gray-100 dark:bg-zinc-800 px-1 py-0.5 rounded">
-              itemClass
-            </code>
-            , and{" "}
-            <code className="bg-gray-100 dark:bg-zinc-800 px-1 py-0.5 rounded">
-              activeClass
-            </code>
-            .
-          </p>
-        </section>
+  const renderIntroduction = () => (
+    <div className="space-y-6">
+      <ShowcaseHeader
+        title="Button"
+        description="The Button component is a fundamental UI element that triggers actions or events. It comes in various styles, sizes, and states to accommodate different use cases and user interactions."
+      />
 
-        <section id="#installation">
-          <h1 className="text-h4 mb-6">Installation</h1>
-          <CliTabs
-            commands={{
-              pnpm: "pnpm dlx shadcn@latest add http://rimxui.vercel.app/registry/button.json",
-              npm: "npx shadcn@latest add http://rimxui.vercel.app/registry/button.json",
-              bun: "bunx shadcn@latest add http://rimxui.vercel.app/registry/button.json",
-              yarn: "yarn dlx shadcn@latest add http://rimxui.vercel.app/registry/button.json",
-            }}
-          />
-        </section>
-        <div className="grid gap-6">
-          <PreviewWrapper
-            label="Button Variants"
-            variant="centered"
-            preview={
-              <div className="flex flex-wrap items-center gap-4">
-                <Button label="Default" />
-                <Button variant="secondary" label="Secondary" />
-                <Button variant="outline" label="Outline" />
-                <Button variant="destructive" label="Destructive" />
-                <Button variant="withIcon" icon="settings" label="Settings" />
-                <Button variant="icon" icon="settings" />
-              </div>
-            }
-            code={`
+      <section id="#installation">
+        <h1 className="text-h4 mb-6">Installation</h1>
+        <CliTabs
+          commands={{
+            pnpm: "pnpm dlx shadcn@latest add http://rimxui.vercel.app/registry/button.json",
+            npm: "npx shadcn@latest add http://rimxui.vercel.app/registry/button.json",
+            bun: "bunx shadcn@latest add http://rimxui.vercel.app/registry/button.json",
+            yarn: "yarn dlx shadcn@latest add http://rimxui.vercel.app/registry/button.json",
+          }}
+        />
+      </section>
+    </div>
+  );
+
+  const renderExamples = () => (
+    <div className="grid gap-6">
+      <PreviewWrapper
+        label="Button Variants"
+        variant="centered"
+        preview={
+          <div className="flex flex-wrap items-center gap-4">
+            <Button label="Default" />
+            <Button variant="secondary" label="Secondary" />
+            <Button variant="outline" label="Outline" />
+            <Button variant="destructive" label="Destructive" />
+            <Button variant="withIcon" icon="settings" label="Settings" />
+            <Button variant="icon" icon="settings" />
+          </div>
+        }
+        code={`
 import { Button } from "@/components/ui/button"
 
 function buttons () {
@@ -85,19 +60,19 @@ return (
   )
 }
 `}
-          />
+      />
 
-          <PreviewWrapper
-            label="Button Sizes"
-            variant="centered"
-            preview={
-              <div className="flex flex-wrap items-center gap-4">
-                <Button size="sm" label="Small" />
-                <Button size="md" label="Default" />
-                <Button size="lg" label="Large" />
-              </div>
-            }
-            code={`
+      <PreviewWrapper
+        label="Button Sizes"
+        variant="centered"
+        preview={
+          <div className="flex flex-wrap items-center gap-4">
+            <Button size="sm" label="Small" />
+            <Button size="md" label="Default" />
+            <Button size="lg" label="Large" />
+          </div>
+        }
+        code={`
 import { Button } from "@/components/ui/button"
 
 function buttons () {
@@ -109,27 +84,23 @@ return (
   </div>
   )
 `}
-          />
+      />
 
-          <PreviewWrapper
-            label="With Icons"
-            variant="centered"
-            preview={
-              <div className="flex flex-wrap items-center gap-4">
-                <Button
-                  variant="withIcon"
-                  icon="mail"
-                  label="Login with Email"
-                />
-                <Button
-                  variant="withIcon"
-                  icon="github"
-                  label="Login with Github"
-                />
-                <Button variant="withIcon" icon="settings" label="Settings" />
-              </div>
-            }
-            code={`
+      <PreviewWrapper
+        label="With Icons"
+        variant="centered"
+        preview={
+          <div className="flex flex-wrap items-center gap-4">
+            <Button variant="withIcon" icon="mail" label="Login with Email" />
+            <Button
+              variant="withIcon"
+              icon="github"
+              label="Login with Github"
+            />
+            <Button variant="withIcon" icon="settings" label="Settings" />
+          </div>
+        }
+        code={`
 import { Button } from "@/components/ui/button"
 function buttons () {
 return (
@@ -149,19 +120,19 @@ return (
     )
   }
 `}
-          />
+      />
 
-          <PreviewWrapper
-            label="Icon Buttons"
-            variant="centered"
-            preview={
-              <div className="flex flex-wrap items-center gap-4">
-                <Button variant="icon" icon="settings" />
-                <Button variant="icon" icon="bell" />
-                <Button variant="destructive" />
-              </div>
-            }
-            code={`
+      <PreviewWrapper
+        label="Icon Buttons"
+        variant="centered"
+        preview={
+          <div className="flex flex-wrap items-center gap-4">
+            <Button variant="icon" icon="settings" />
+            <Button variant="icon" icon="bell" />
+            <Button variant="destructive" />
+          </div>
+        }
+        code={`
 import { Button } from "@/components/ui/button"
 
 function buttons () {
@@ -174,19 +145,19 @@ return (
   )
 }
 `}
-          />
+      />
 
-          <PreviewWrapper
-            label="Loading State"
-            variant="centered"
-            preview={
-              <div className="flex flex-wrap items-center gap-4">
-                <Button label="Disabled" />
-                <Button variant="withIcon" icon="loader" label="Please wait" />
-                <Button variant="outline" label="Outline disabled" />
-              </div>
-            }
-            code={`
+      <PreviewWrapper
+        label="Loading State"
+        variant="centered"
+        preview={
+          <div className="flex flex-wrap items-center gap-4">
+            <Button label="Disabled" />
+            <Button variant="withIcon" icon="loader" label="Please wait" />
+            <Button variant="outline" label="Outline disabled" />
+          </div>
+        }
+        code={`
 import { Button } from "@/components/ui/button"
 function buttons () {
 return (
@@ -197,112 +168,118 @@ return (
   </div>
   )
 `}
-          />
-        </div>
+      />
+    </div>
+  );
 
-        <div className="space-y-4">
-          <h3 className="text-lg font-medium">Usage</h3>
-          <PreviewWrapper
-            label="Example"
-            preview={<Button variant="default" size="md" label="Click me" />}
-            code={`
-import { Button } from "@/components/ui/button"
+  const renderGuidelines = () => {
+    const bestPractices = [
+      {
+        title: "Use Appropriate Variants",
+        description:
+          "Choose button variants that match the action's importance and context. Use primary for main actions, secondary for supporting actions, and destructive for dangerous operations.",
+      },
+      {
+        title: "Consistent Sizing",
+        description:
+          "Maintain consistent button sizes across your application. Use larger buttons for primary actions and smaller ones for secondary actions.",
+      },
+      {
+        title: "Clear Labels",
+        description:
+          "Use clear, action-oriented labels that describe what happens when the button is clicked.",
+      },
+    ];
 
-export function ButtonExample() {
+    const thingsToAvoid = [
+      {
+        title: "Overusing Icons",
+        description:
+          "Don't use icons without labels unless the icon is universally recognized and the action is clear.",
+      },
+      {
+        title: "Inconsistent States",
+        description:
+          "Avoid inconsistent disabled and loading states. Ensure buttons clearly indicate their current state.",
+      },
+      {
+        title: "Too Many Variants",
+        description:
+          "Don't create too many button variants as it can confuse users and make the UI inconsistent.",
+      },
+    ];
+
+    return (
+      <ShowcaseGuidelines
+        title="Button Guidelines"
+        description="Following these guidelines will help maintain consistency and usability across your application."
+        bestPractices={bestPractices}
+        thingsToAvoid={thingsToAvoid}
+      />
+    );
+  };
+
+  const renderAPIDocs = () => {
+    const buttonProps = [
+      {
+        name: "label",
+        type: "string",
+        defaultValue: '""',
+        description: "Text to display inside the button.",
+      },
+      {
+        name: "variant",
+        type: '"default" | "secondary" | "outline" | "destructive" | "withIcon" | "icon"',
+        defaultValue: '"default"',
+        description: "Defines the visual style of the button.",
+      },
+      {
+        name: "size",
+        type: '"sm" | "md" | "lg"',
+        defaultValue: '"md"',
+        description: "Controls the size of the button.",
+      },
+      {
+        name: "icon",
+        type: "string",
+        defaultValue: "—",
+        description:
+          "Name of the icon to display (used with `withIcon` or `icon` variant).",
+      },
+      {
+        name: "disabled",
+        type: "boolean",
+        defaultValue: "false",
+        description: "Disables the button and shows loading or inactive state.",
+      },
+      {
+        name: "onClick",
+        type: "() => void",
+        defaultValue: "—",
+        description: "Function to call when the button is clicked.",
+      },
+    ];
+
+    return (
+      <ShowcaseAPIReference
+        title="API Documentation"
+        propTables={[
+          {
+            title: "Button Props",
+            props: buttonProps,
+          },
+        ]}
+      />
+    );
+  };
+
   return (
-    <Button variant="default" size="md" label="Click me" />
-  )
-}`}
-          />
-        </div>
-        <div className="mt-12 text-sm">
-          <h2 className="text-xl font-semibold mb-4">Button Props</h2>
-          <div className="overflow-x-auto">
-            <table className="min-w-full text-left border-collapse border dark:border-zinc-700">
-              <thead>
-                <tr className="bg-gray-100 dark:bg-zinc-800">
-                  <th className="p-2 border dark:border-zinc-700 font-medium">
-                    Prop
-                  </th>
-                  <th className="p-2 border dark:border-zinc-700 font-medium">
-                    Type
-                  </th>
-                  <th className="p-2 border dark:border-zinc-700 font-medium">
-                    Default
-                  </th>
-                  <th className="p-2 border dark:border-zinc-700 font-medium">
-                    Required
-                  </th>
-                  <th className="p-2 border dark:border-zinc-700 font-medium">
-                    Description
-                  </th>
-                </tr>
-              </thead>
-              <tbody className="text-sm">
-                <tr>
-                  <td className="p-2 border dark:border-zinc-700">label</td>
-                  <td className="p-2 border dark:border-zinc-700">string</td>
-                  <td className="p-2 border dark:border-zinc-700">""</td>
-                  <td className="p-2 border dark:border-zinc-700">❌</td>
-                  <td className="p-2 border dark:border-zinc-700">
-                    Text to display inside the button.
-                  </td>
-                </tr>
-                <tr>
-                  <td className="p-2 border dark:border-zinc-700">variant</td>
-                  <td className="p-2 border dark:border-zinc-700">
-                    "default" | "secondary" | "outline" | "destructive" |
-                    "withIcon" | "icon"
-                  </td>
-                  <td className="p-2 border dark:border-zinc-700">"default"</td>
-                  <td className="p-2 border dark:border-zinc-700">❌</td>
-                  <td className="p-2 border dark:border-zinc-700">
-                    Defines the visual style of the button.
-                  </td>
-                </tr>
-                <tr>
-                  <td className="p-2 border dark:border-zinc-700">size</td>
-                  <td className="p-2 border dark:border-zinc-700">
-                    "sm" | "md" | "lg"
-                  </td>
-                  <td className="p-2 border dark:border-zinc-700">"md"</td>
-                  <td className="p-2 border dark:border-zinc-700">❌</td>
-                  <td className="p-2 border dark:border-zinc-700">
-                    Controls the size of the button.
-                  </td>
-                </tr>
-                <tr>
-                  <td className="p-2 border dark:border-zinc-700">icon</td>
-                  <td className="p-2 border dark:border-zinc-700">string</td>
-                  <td className="p-2 border dark:border-zinc-700">—</td>
-                  <td className="p-2 border dark:border-zinc-700">❌</td>
-                  <td className="p-2 border dark:border-zinc-700">
-                    Name of the icon to display (used with `withIcon` or `icon`
-                    variant).
-                  </td>
-                </tr>
-                <tr>
-                  <td className="p-2 border dark:border-zinc-700">disabled</td>
-                  <td className="p-2 border dark:border-zinc-700">boolean</td>
-                  <td className="p-2 border dark:border-zinc-700">false</td>
-                  <td className="p-2 border dark:border-zinc-700">❌</td>
-                  <td className="p-2 border dark:border-zinc-700">
-                    Disables the button and shows loading or inactive state.
-                  </td>
-                </tr>
-                <tr>
-                  <td className="p-2 border dark:border-zinc-700">onClick</td>
-                  <td className="p-2 border dark:border-zinc-700">{`() => void`}</td>
-                  <td className="p-2 border dark:border-zinc-700">—</td>
-                  <td className="p-2 border dark:border-zinc-700">❌</td>
-                  <td className="p-2 border dark:border-zinc-700">
-                    Function to call when the button is clicked.
-                  </td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
-        </div>
+    <div className="min-h-screen px-2 py-4 bg-white text-black dark:bg-neutral-900 dark:text-white">
+      <div className="max-w-3xl mx-auto space-y-16">
+        {renderIntroduction()}
+        {renderExamples()}
+        {renderGuidelines()}
+        {renderAPIDocs()}
       </div>
     </div>
   );

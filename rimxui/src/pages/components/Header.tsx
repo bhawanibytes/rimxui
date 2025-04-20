@@ -5,6 +5,7 @@ import Chip from "@/components/Chips/chips";
 import { Link, useLocation } from "react-router-dom";
 
 import DarkModeToggle from "@/components/DarkMode/dark";
+import { ROUTES } from "@/routes";
 
 const Header: React.FC = () => {
   // const { theme, toggleTheme } = useTheme();
@@ -37,8 +38,8 @@ const Header: React.FC = () => {
 
   const navLinks = [
     { name: "Features", href: "#features" },
-    { name: "Components", href: "/docs" },
-    { name: "Documentation", href: "/docs" },
+    { name: "Components", href: ROUTES.componentsOverview },
+    { name: "Documentation", href: ROUTES.docs },
     { name: "Reviews", href: "#reviews" },
   ];
 
