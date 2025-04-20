@@ -1,6 +1,7 @@
 import { CliTabs } from "../CliTabs/CliTab";
 import PreviewWrapper from "../PreviewWrapper";
 import {
+  PreviewPageContainer,
   ShowcaseAPIReference,
   ShowcaseGuidelines,
   ShowcaseHeader,
@@ -211,11 +212,11 @@ export const ShadowShowcase = () => {
   };
 
   return (
-    <div className="space-y-16 py-8">
+    <PreviewPageContainer>
       {renderIntroduction()}
       {renderGuidelines()}
       {renderAPIDocs()}
-    </div>
+    </PreviewPageContainer>
   );
 };
 

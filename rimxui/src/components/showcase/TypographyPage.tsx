@@ -8,6 +8,7 @@ import {
   TypographyWeight,
 } from "../Typography/Typography";
 import {
+  PreviewPageContainer,
   ShowcaseAPIReference,
   ShowcaseGuidelines,
   ShowcaseHeader,
@@ -1567,17 +1568,15 @@ export const TypographyPreview = () => {
   };
 
   return (
-    <>
-      <div className="space-y-16 py-8">
-        {renderIntroduction()}
-        {renderHeadingSection()}
-        {renderTextSection()}
-        {renderLinkSection()}
-        {renderInlineSection()}
-        {renderCombinedExamples()}
-        {renderGuidelines()}
-        {renderAPIDocs()}
-      </div>
-    </>
+    <PreviewPageContainer>
+      {renderIntroduction()}
+      {renderHeadingSection()}
+      {renderTextSection()}
+      {renderLinkSection()}
+      {renderInlineSection()}
+      {renderCombinedExamples()}
+      {renderGuidelines()}
+      {renderAPIDocs()}
+    </PreviewPageContainer>
   );
 };

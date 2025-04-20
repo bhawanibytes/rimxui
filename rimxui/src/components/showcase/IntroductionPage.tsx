@@ -11,6 +11,7 @@ import { Card, CardContent } from "../../components/Cards/Card";
 import { Typography } from "../../components/Typography/Typography";
 import Button from "../../components/ui/Button";
 import { ROUTES } from "../../routes/routes";
+import { PreviewPageContainer } from "./common";
 
 const features = [
   {
@@ -47,7 +48,7 @@ const features = [
 
 const IntroductionPage = () => {
   return (
-    <div className="max-w-4xl mx-auto px-6 py-8">
+    <PreviewPageContainer>
       {/* Introduction */}
       <section className="mb-12">
         <Typography
@@ -176,7 +177,7 @@ const IntroductionPage = () => {
           </Link>
         </div>
       </section>
-    </div>
+    </PreviewPageContainer>
   );
 };
 

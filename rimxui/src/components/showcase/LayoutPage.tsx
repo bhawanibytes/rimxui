@@ -3,6 +3,7 @@ import { Box, Flex, Grid, Stack } from "../Layout/Layout";
 import PreviewWrapper from "../PreviewWrapper";
 import { Typography } from "../Typography/Typography";
 import {
+  PreviewPageContainer,
   ShowcaseAPIReference,
   ShowcaseGuidelines,
   ShowcaseHeader,
@@ -960,7 +961,7 @@ export const LayoutPreview = () => {
   };
 
   return (
-    <div className="space-y-16 py-8">
+    <PreviewPageContainer>
       {renderIntroduction()}
       {renderBoxSection()}
       {renderFlexSection()}
@@ -969,6 +970,6 @@ export const LayoutPreview = () => {
       {renderCombinedExamples()}
       {renderGuidelines()}
       {renderAPIDocs()}
-    </div>
+    </PreviewPageContainer>
   );
 };

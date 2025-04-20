@@ -4,6 +4,7 @@ import NavbarGradient from "../Navbar/NavbarGradient";
 import PreviewWrapper from "../PreviewWrapper";
 import { CliTabs } from "../CliTabs/CliTab";
 import {
+  PreviewPageContainer,
   ShowcaseAPIReference,
   ShowcaseGuidelines,
   ShowcaseHeader,
@@ -150,30 +151,36 @@ function NavbarPage() {
     const bestPractices = [
       {
         title: "Responsive Design",
-        description: "Always implement mobile-friendly navigation with a hamburger menu for smaller screens.",
+        description:
+          "Always implement mobile-friendly navigation with a hamburger menu for smaller screens.",
       },
       {
         title: "Clear Navigation",
-        description: "Use descriptive labels for navigation items and maintain a logical hierarchy.",
+        description:
+          "Use descriptive labels for navigation items and maintain a logical hierarchy.",
       },
       {
         title: "Consistent Styling",
-        description: "Maintain consistent spacing, colors, and typography across all navigation elements.",
+        description:
+          "Maintain consistent spacing, colors, and typography across all navigation elements.",
       },
     ];
 
     const thingsToAvoid = [
       {
         title: "Overcrowding",
-        description: "Avoid adding too many navigation items that could overwhelm users.",
+        description:
+          "Avoid adding too many navigation items that could overwhelm users.",
       },
       {
         title: "Inconsistent Behavior",
-        description: "Don't mix different navigation patterns or behaviors within the same navbar.",
+        description:
+          "Don't mix different navigation patterns or behaviors within the same navbar.",
       },
       {
         title: "Poor Mobile Experience",
-        description: "Avoid using desktop-only navigation patterns that don't work well on mobile devices.",
+        description:
+          "Avoid using desktop-only navigation patterns that don't work well on mobile devices.",
       },
     ];
 
@@ -241,14 +248,12 @@ function NavbarPage() {
   };
 
   return (
-    <div className="min-h-screen px-4 py-8 bg-white dark:bg-neutral-900 text-gray-800 dark:text-gray-200 transition-colors duration-300">
-      <div className="max-w-3xl mx-auto space-y-16">
-        {renderIntroduction()}
-        {renderExamples()}
-        {renderGuidelines()}
-        {renderAPIDocs()}
-      </div>
-    </div>
+    <PreviewPageContainer>
+      {renderIntroduction()}
+      {renderExamples()}
+      {renderGuidelines()}
+      {renderAPIDocs()}
+    </PreviewPageContainer>
   );
 }
 

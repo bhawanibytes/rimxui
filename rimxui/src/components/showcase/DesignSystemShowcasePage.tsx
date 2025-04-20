@@ -1,5 +1,6 @@
 import { useState } from "react";
 import PreviewWrapper from "../PreviewWrapper";
+import { PreviewPageContainer, ShowcaseHeader } from "./common";
 
 const COLOR_ACCENTS = [50, 100, 200, 300, 400, 500, 600, 700, 800, 900];
 const SPACING_SCALE = [
@@ -354,21 +355,18 @@ const designSystemCode = `// Example usage of design system elements
 
 export const DesignSystemShowcase = () => {
   return (
-    <div className="space-y-8">
-      <div>
-        <h1 className="text-3xl font-bold mb-2">Design System</h1>
-        <p className="text-neutral-600 dark:text-neutral-400">
-          A comprehensive design system with consistent colors, typography,
-          spacing, and other design tokens for building beautiful interfaces.
-        </p>
-      </div>
-
+    <PreviewPageContainer>
+      <ShowcaseHeader
+        title="Design System"
+        description="A comprehensive design system with consistent colors, typography,
+spacing, and other design tokens for building beautiful interfaces."
+      />
       <PreviewWrapper
         label="Design System Examples"
         preview={<DesignSystemPreview />}
         code={designSystemCode}
         variant="default"
       />
-    </div>
+    </PreviewPageContainer>
   );
 };

@@ -3,6 +3,7 @@ import CountdownTimer from "../Counter/counter";
 import PreviewWrapper from "../PreviewWrapper";
 import { Typography } from "../Typography/Typography";
 import {
+  PreviewPageContainer,
   ShowcaseAPIReference,
   ShowcaseGuidelines,
   ShowcaseHeader,
@@ -20,10 +21,10 @@ export default function CounterPage() {
         <h1 className="text-h4 mb-6">Installation</h1>
         <CliTabs
           commands={{
-            pnpm: "pnpm dlx shadcn@latest add http://rimxui.vercel.app/registry/coutdown.json",
-            npm: "npx shadcn@latest add http://rimxui.vercel.app/registry/coutdown.json",
-            bun: "bunx shadcn@latest add http://rimxui.vercel.app/registry/coutdown.json",
-            yarn: "yarn dlx shadcn@latest add http://rimxui.vercel.app/registry/coutdown.json",
+            pnpm: "pnpm dlx rimxui@latest add http://rimxui.vercel.app/registry/countdown.json",
+            npm: "npx rimxui@latest add http://rimxui.vercel.app/registry/countdown.json",
+            bun: "bunx rimxui@latest add http://rimxui.vercel.app/registry/countdown.json",
+            yarn: "yarn dlx rimxui@latest add http://rimxui.vercel.app/registry/countdown.json",
           }}
         />
       </section>
@@ -79,7 +80,8 @@ function dateCountdown() {
           Basic Examples
         </Typography>
         <Typography>
-          Countdown timers can be used in various ways to display time remaining for different purposes.
+          Countdown timers can be used in various ways to display time remaining
+          for different purposes.
         </Typography>
       </div>
 
@@ -142,7 +144,8 @@ function countdown() {
           Styled Examples
         </Typography>
         <Typography>
-          Countdown timers can be styled to match your application's design system and context.
+          Countdown timers can be styled to match your application's design
+          system and context.
         </Typography>
       </div>
 
@@ -310,31 +313,36 @@ function eventCountdown() {
         name: "endTime",
         type: "number | string",
         defaultValue: "required",
-        description: "The target time for the countdown. Can be either:\n- A number representing seconds from now\n- A string in ISO 8601 format (e.g., '2024-12-31T23:59:59Z')",
+        description:
+          "The target time for the countdown. Can be either:\n- A number representing seconds from now\n- A string in ISO 8601 format (e.g., '2024-12-31T23:59:59Z')",
       },
       {
         name: "format",
         type: "string",
         defaultValue: '"hh:mm:ss"',
-        description: "The format in which the countdown is displayed. Available options:\n- 'hh:mm:ss' for hours, minutes, seconds\n- 'dd:hh:mm:ss' for days, hours, minutes, seconds\n- 'mm:ss' for minutes and seconds only",
+        description:
+          "The format in which the countdown is displayed. Available options:\n- 'hh:mm:ss' for hours, minutes, seconds\n- 'dd:hh:mm:ss' for days, hours, minutes, seconds\n- 'mm:ss' for minutes and seconds only",
       },
       {
         name: "onEnd",
         type: "() => void",
         defaultValue: "undefined",
-        description: "Callback function called when the countdown reaches zero. Useful for triggering actions like showing a message or redirecting.",
+        description:
+          "Callback function called when the countdown reaches zero. Useful for triggering actions like showing a message or redirecting.",
       },
       {
         name: "className",
         type: "string",
         defaultValue: "undefined",
-        description: "Additional CSS classes to apply to the countdown timer. Useful for custom styling and theming.",
+        description:
+          "Additional CSS classes to apply to the countdown timer. Useful for custom styling and theming.",
       },
       {
         name: "children",
         type: "ReactNode",
         defaultValue: "undefined",
-        description: "Additional content to display alongside the countdown timer. Useful for adding labels or supplementary information.",
+        description:
+          "Additional content to display alongside the countdown timer. Useful for adding labels or supplementary information.",
       },
     ];
 
@@ -352,12 +360,12 @@ function eventCountdown() {
   };
 
   return (
-    <div className="space-y-12">
+    <PreviewPageContainer>
       {renderIntroduction()}
       {renderBasicExamples()}
       {renderStyledExamples()}
       {renderGuidelines()}
       {renderAPIDocs()}
-    </div>
+    </PreviewPageContainer>
   );
 }
