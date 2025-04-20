@@ -12,7 +12,12 @@ import {
 } from "../Modals/modal";
 import PreviewWrapper from "../PreviewWrapper";
 import { Trash2 } from "lucide-react";
-import { ShowcaseAPIReference, ShowcaseGuidelines, ShowcaseHeader } from "./common";
+import {
+  PreviewPageContainer,
+  ShowcaseAPIReference,
+  ShowcaseGuidelines,
+  ShowcaseHeader,
+} from "./common";
 
 export const ModalPage = () => {
   const renderIntroduction = () => (
@@ -257,30 +262,36 @@ function ShareModal() {
     const bestPractices = [
       {
         title: "Clear Purpose",
-        description: "Ensure the modal has a clear purpose and the content is focused and concise.",
+        description:
+          "Ensure the modal has a clear purpose and the content is focused and concise.",
       },
       {
         title: "Accessible Labels",
-        description: "Always provide clear labels and descriptions for better accessibility.",
+        description:
+          "Always provide clear labels and descriptions for better accessibility.",
       },
       {
         title: "Keyboard Navigation",
-        description: "Ensure the modal can be closed with the Escape key and supports keyboard navigation.",
+        description:
+          "Ensure the modal can be closed with the Escape key and supports keyboard navigation.",
       },
     ];
 
     const thingsToAvoid = [
       {
         title: "Nested Modals",
-        description: "Avoid opening modals within modals as it can create a confusing user experience.",
+        description:
+          "Avoid opening modals within modals as it can create a confusing user experience.",
       },
       {
         title: "Long Content",
-        description: "Avoid putting long content in modals. Consider using a full page or drawer instead.",
+        description:
+          "Avoid putting long content in modals. Consider using a full page or drawer instead.",
       },
       {
         title: "Missing Close Button",
-        description: "Always provide a clear way to close the modal, either through a close button or clicking outside.",
+        description:
+          "Always provide a clear way to close the modal, either through a close button or clicking outside.",
       },
     ];
 
@@ -327,7 +338,8 @@ function ShareModal() {
         name: "onCloseAutoFocus",
         type: "(event: Event) => void",
         defaultValue: "undefined",
-        description: "Callback fired when the modal closes and focus is returned to the trigger.",
+        description:
+          "Callback fired when the modal closes and focus is returned to the trigger.",
       },
     ];
 
@@ -362,11 +374,11 @@ function ShareModal() {
   };
 
   return (
-    <div className="space-y-16 py-8">
+    <PreviewPageContainer>
       {renderIntroduction()}
       {renderExamples()}
       {renderGuidelines()}
       {renderAPIDocs()}
-    </div>
+    </PreviewPageContainer>
   );
 };

@@ -3,6 +3,7 @@ import { Label } from "../Label/Label.tsx";
 import PreviewWrapper from "../PreviewWrapper.tsx";
 import { Typography } from "../Typography/Typography.tsx";
 import {
+  PreviewPageContainer,
   ShowcaseAPIReference,
   ShowcaseGuidelines,
   ShowcaseHeader,
@@ -233,12 +234,12 @@ function LabelExample() {
   };
 
   return (
-    <div className="space-y-16 py-8">
+    <PreviewPageContainer>
       {renderIntroduction()}
       {renderVariants()}
       {renderGuidelines()}
       {renderAPIDocs()}
-    </div>
+    </PreviewPageContainer>
   );
 };
 

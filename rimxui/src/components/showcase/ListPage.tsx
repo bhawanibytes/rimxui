@@ -10,6 +10,7 @@ import {
 import PreviewWrapper from "../PreviewWrapper";
 import { Typography } from "../Typography/Typography";
 import {
+  PreviewPageContainer,
   ShowcaseAPIReference,
   ShowcaseGuidelines,
   ShowcaseHeader,
@@ -707,7 +708,7 @@ const ListPage = () => {
   };
 
   return (
-    <div className="space-y-16 py-8">
+    <PreviewPageContainer>
       {renderIntroduction()}
       {renderVariants()}
       {renderSizes()}
@@ -718,7 +719,7 @@ const ListPage = () => {
       {renderUseCases()}
       {renderGuidelines()}
       {renderAPIReference()}
-    </div>
+    </PreviewPageContainer>
   );
 };
 

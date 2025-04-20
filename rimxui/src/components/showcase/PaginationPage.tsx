@@ -8,6 +8,7 @@ import PreviewWrapper from "../PreviewWrapper";
 import { CliTabs } from "../CliTabs/CliTab";
 import { Typography } from "../Typography/Typography";
 import {
+  PreviewPageContainer,
   ShowcaseAPIReference,
   ShowcaseGuidelines,
   ShowcaseHeader,
@@ -46,7 +47,8 @@ function PaginationPage() {
           Variants
         </Typography>
         <Typography>
-          Choose from three distinct pagination styles to match your application's design language.
+          Choose from three distinct pagination styles to match your
+          application's design language.
         </Typography>
       </div>
 
@@ -173,12 +175,12 @@ function PaginationPage() {
   };
 
   return (
-    <div className="space-y-16 py-8">
+    <PreviewPageContainer>
       {renderIntroduction()}
       {renderVariants()}
       {renderGuidelines()}
       {renderAPIDocs()}
-    </div>
+    </PreviewPageContainer>
   );
 }
 

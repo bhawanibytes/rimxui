@@ -1,10 +1,11 @@
-import PreviewWrapper from "../PreviewWrapper";
 import { BreadcrumbsBasic } from "../Breadcrump/BreadcrumpsBasic";
-import { BreadcrumbsGhost } from "../Breadcrump/BreadcrumpsOutlined";
 import { BreadcrumbsOutlined } from "../Breadcrump/BreadcrumpsGhost";
+import { BreadcrumbsGhost } from "../Breadcrump/BreadcrumpsOutlined";
 import { CliTabs } from "../CliTabs/CliTab";
+import PreviewWrapper from "../PreviewWrapper";
 import { Typography } from "../Typography/Typography";
 import {
+  PreviewPageContainer,
   ShowcaseAPIReference,
   ShowcaseGuidelines,
   ShowcaseHeader,
@@ -195,14 +196,12 @@ return(
   };
 
   return (
-    <div className="min-h-screen px-2 py-4 bg-white text-black dark:bg-neutral-900 dark:text-white">
-      <div className="max-w-3xl mx-auto space-y-16">
-        {renderIntroduction()}
-        {renderVariants()}
-        {renderGuidelines()}
-        {renderAPIDocs()}
-      </div>
-    </div>
+    <PreviewPageContainer>
+      {renderIntroduction()}
+      {renderVariants()}
+      {renderGuidelines()}
+      {renderAPIDocs()}
+    </PreviewPageContainer>
   );
 }
 

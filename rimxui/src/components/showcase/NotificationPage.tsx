@@ -2,7 +2,12 @@ import { NotificationContainer } from "../ChatNotification/NotificationContainer
 import { notify } from "../ChatNotification/NotificationManager";
 import { CliTabs } from "../CliTabs/CliTab";
 import PreviewWrapper from "../PreviewWrapper";
-import { ShowcaseAPIReference, ShowcaseGuidelines, ShowcaseHeader } from "./common";
+import {
+  PreviewPageContainer,
+  ShowcaseAPIReference,
+  ShowcaseGuidelines,
+  ShowcaseHeader,
+} from "./common";
 
 function NotificationPage() {
   const renderIntroduction = () => (
@@ -31,7 +36,8 @@ function NotificationPage() {
       <div>
         <h2 className="text-2xl font-semibold mb-4">Basic Examples</h2>
         <p className="text-gray-700 dark:text-gray-300 mb-6">
-          Here are some basic examples of how to use the Notification component in different scenarios.
+          Here are some basic examples of how to use the Notification component
+          in different scenarios.
         </p>
       </div>
 
@@ -159,7 +165,8 @@ function NotificationPage() {
       <div>
         <h2 className="text-2xl font-semibold mb-4">Advanced Examples</h2>
         <p className="text-gray-700 dark:text-gray-300 mb-6">
-          These examples demonstrate more complex use cases and customization options.
+          These examples demonstrate more complex use cases and customization
+          options.
         </p>
       </div>
 
@@ -316,13 +323,15 @@ function NotificationPage() {
         name: "duration",
         type: "number",
         defaultValue: "4000",
-        description: "The duration for which the notification will stay visible (in milliseconds).",
+        description:
+          "The duration for which the notification will stay visible (in milliseconds).",
       },
       {
         name: "onClose",
         type: "() => void",
         defaultValue: "undefined",
-        description: "A callback function that is triggered when the notification is dismissed.",
+        description:
+          "A callback function that is triggered when the notification is dismissed.",
       },
       {
         name: "className",
@@ -346,15 +355,13 @@ function NotificationPage() {
   };
 
   return (
-    <div className="min-h-screen px-2 py-4 bg-white text-black dark:bg-neutral-900 dark:text-white">
-      <div className="max-w-3xl mx-auto space-y-16">
-        {renderIntroduction()}
-        {renderBasicExamples()}
-        {renderAdvancedExamples()}
-        {renderGuidelines()}
-        {renderAPIDocs()}
-      </div>
-    </div>
+    <PreviewPageContainer>
+      {renderIntroduction()}
+      {renderBasicExamples()}
+      {renderAdvancedExamples()}
+      {renderGuidelines()}
+      {renderAPIDocs()}
+    </PreviewPageContainer>
   );
 }
 
