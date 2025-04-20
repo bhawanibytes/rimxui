@@ -6,6 +6,7 @@ import {
   SelectValue,
 } from "@/components/Select/Select";
 import { CliTabs } from "../CliTabs/CliTab";
+import { useTheme } from "../DarkMode/ThemeProvider";
 import PreviewWrapper from "../PreviewWrapper";
 import {
   PreviewPageContainer,
@@ -15,6 +16,8 @@ import {
 } from "./common";
 
 const SelectPage = () => {
+  const { setIsDark, isDark } = useTheme();
+
   const renderIntroduction = () => (
     <div className="space-y-6">
       <ShowcaseHeader
@@ -45,14 +48,23 @@ const SelectPage = () => {
           variant="centered"
           preview={
             <div className="max-w-2xl flex flex-col gap-3 mx-auto">
-              <Select>
+              <Select
+                onValueChange={(value) => {
+                  if (value.toLowerCase() === "dark") {
+                    setIsDark(true);
+                  }
+
+                  if (value.toLowerCase() === "light") {
+                    setIsDark(false);
+                  }
+                }}
+              >
                 <SelectTrigger className="w-[180px]">
                   <SelectValue placeholder="Select a theme" />
                 </SelectTrigger>
                 <SelectContent>
                   <SelectItem value="light">Light</SelectItem>
                   <SelectItem value="dark">Dark</SelectItem>
-                  <SelectItem value="system">System</SelectItem>
                 </SelectContent>
               </Select>
             </div>
@@ -80,8 +92,16 @@ const SelectPage = () => {
           preview={
             <div className="max-w-2xl flex flex-col gap-3 mx-auto">
               <Select
-                value="dark"
-                onValueChange={(value) => console.log(value)}
+                value={isDark ? "dark" : "light"}
+                onValueChange={(value) => {
+                  if (value.toLowerCase() === "dark") {
+                    setIsDark(true);
+                  }
+
+                  if (value.toLowerCase() === "light") {
+                    setIsDark(false);
+                  }
+                }}
               >
                 <SelectTrigger className="w-[180px]">
                   <SelectValue placeholder="Select a theme" />
@@ -89,7 +109,6 @@ const SelectPage = () => {
                 <SelectContent>
                   <SelectItem value="light">Light</SelectItem>
                   <SelectItem value="dark">Dark</SelectItem>
-                  <SelectItem value="system">System</SelectItem>
                 </SelectContent>
               </Select>
             </div>
