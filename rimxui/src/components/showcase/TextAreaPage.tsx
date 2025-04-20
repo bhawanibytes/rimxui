@@ -21,10 +21,10 @@ const TextAreaPage = () => {
         <h1 className="text-h4 mb-6">Installation</h1>
         <CliTabs
           commands={{
-            pnpm: "pnpm dlx shadcn@latest add http://rimxui.vercel.app/registry/inputform.json",
-            npm: "npx shadcn@latest add http://rimxui.vercel.app/registry/inputform.json",
-            bun: "bunx shadcn@latest add http://rimxui.vercel.app/registry/inputform.json",
-            yarn: "yarn dlx shadcn@latest add http://rimxui.vercel.app/registry/inputform.json",
+            pnpm: "pnpm dlx shadcn@latest add http://rimxui.vercel.app/registry/textarea.json",
+            npm: "npx shadcn@latest add http://rimxui.vercel.app/registry/textarea.json",
+            bun: "bunx shadcn@latest add http://rimxui.vercel.app/registry/textarea.json",
+            yarn: "yarn dlx shadcn@latest add http://rimxui.vercel.app/registry/textarea.json",
           }}
         />
       </section>
