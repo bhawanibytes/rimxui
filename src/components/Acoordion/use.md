@@ -23,6 +23,7 @@ content: "Shipping typically takes 3-5 business days.",
 
 export default function App() {
 return (
+
 <div className="p-4">
 <Accordion
         items={faqItems}
