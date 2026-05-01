@@ -7,7 +7,7 @@
   "description": "This is the button we used in most of the work",
   "dependencies": [
     "framer-motion",
-    "react-dom/client"
+    "lucide-react"
   ],
   "files": [
     {

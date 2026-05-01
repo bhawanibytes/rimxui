@@ -96,7 +96,7 @@
     {
       "name": "modal",
       "type": "registry:component",
-      "dependencies": [],
+      "dependencies": ["framer-motion", "lucide-react"],
       "title": "modal",
       "description": "This is the button we used in most of the work",
       "files": [
@@ -152,7 +152,7 @@
     {
       "name": "toast",
       "type": "registry:component",
-      "dependencies": ["framer-motion", "react-dom/client"],
+      "dependencies": ["framer-motion", "lucide-react"],
       "title": "toast",
       "description": "This is the button we used in most of the work",
       "files": [
@@ -276,6 +276,11 @@
           "path": "src/components/DarkMode/dark.tsx",
           "type": "registry:component",
           "target": "src/component/ui/dark.tsx"
+        },
+        {
+          "path": "src/components/DarkMode/ThemeProvider.tsx",
+          "type": "registry:component",
+          "target": "src/component/ui/ThemeProvider.tsx"
         }
       ],
       "author": "The RimxUi Team"

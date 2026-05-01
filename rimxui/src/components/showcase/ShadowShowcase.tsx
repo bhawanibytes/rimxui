@@ -1,4 +1,3 @@
-import { CliTabs } from "../CliTabs/CliTab";
 import PreviewWrapper from "../PreviewWrapper";
 import {
   PreviewPageContainer,
@@ -84,18 +83,6 @@ export const ShadowShowcase = () => {
         title="Shadows"
         description="Our shadow system provides a consistent way to add depth and elevation to your UI elements. Built on top of Tailwind CSS, these shadow utilities help create visual hierarchy and improve the overall user experience."
       />
-
-      <section id="#installation">
-        <h1 className="text-h4 mb-6">Installation</h1>
-        <CliTabs
-          commands={{
-            pnpm: "pnpm dlx shadcn@latest add http://rimxui.vercel.app/registry/shadows.json",
-            npm: "npx shadcn@latest add http://rimxui.vercel.app/registry/shadows.json",
-            bun: "bunx shadcn@latest add http://rimxui.vercel.app/registry/shadows.json",
-            yarn: "yarn dlx shadcn@latest add http://rimxui.vercel.app/registry/shadows.json",
-          }}
-        />
-      </section>
 
       <PreviewWrapper
         label="Shadow Examples"

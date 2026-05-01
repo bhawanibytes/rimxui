@@ -5,7 +5,10 @@
   "title": "modal",
   "author": "The RimxUI Team ",
   "description": "This is the button we used in most of the work",
-  "dependencies": [],
+  "dependencies": [
+    "framer-motion",
+    "lucide-react"
+  ],
   "files": [
     {
       "path": "src/components/Modals/modal.tsx",
