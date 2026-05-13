@@ -47,7 +47,7 @@ export default function CounterPage() {
           </div>
         }
         code={`
-import { CountdownTimer } from "@/components/ui/countdowns"
+import CountdownTimer from "@/components/ui/counter"
 
 function countdown() {
   return (
@@ -94,7 +94,7 @@ function dateCountdown() {
           </div>
         }
         code={`
-import { CountdownTimer } from "@/components/ui/countdowns"
+import CountdownTimer from "@/components/ui/counter"
 
 function countdown() {
   return (
@@ -119,7 +119,7 @@ function countdown() {
           </div>
         }
         code={`
-import { CountdownTimer } from "@/components/ui/countdowns"
+import CountdownTimer from "@/components/ui/counter"
 
 function countdown() {
   return (
@@ -161,7 +161,7 @@ function countdown() {
           </div>
         }
         code={`
-import { CountdownTimer } from "@/components/ui/countdowns"
+import CountdownTimer from "@/components/ui/counter"
 
 function salesCountdown() {
   return (
@@ -190,7 +190,7 @@ function salesCountdown() {
           </div>
         }
         code={`
-import { CountdownTimer } from "@/components/ui/countdowns"
+import CountdownTimer from "@/components/ui/counter"
 
 function paymentCountdown() {
   return (
@@ -221,7 +221,7 @@ function paymentCountdown() {
           </div>
         }
         code={`
-import { CountdownTimer } from "@/components/ui/countdowns"
+import CountdownTimer from "@/components/ui/counter"
 
 function eventCountdown() {
   return (

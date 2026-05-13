@@ -79,7 +79,7 @@ export const ModalPage = () => {
           </Modal>
         }
         code={`
-import { Modal, ModalTrigger, ModalContent, ModalHeader, ModalTitle, ModalDescription, ModalBody, ModalFooter, ModalClose } from "@/components/Modals/modal"
+import { Modal, ModalTrigger, ModalContent, ModalHeader, ModalTitle, ModalDescription, ModalBody, ModalFooter, ModalClose } from "@/components/ui/modal"
 
 function Modals() {
   return (
@@ -153,7 +153,7 @@ function Modals() {
           </Modal>
         }
         code={`
-import { Modal, ModalTrigger, ModalContent, ModalTitle, ModalDescription, ModalBody, ModalFooter, ModalClose } from "@/components/Modals/modal"
+import { Modal, ModalTrigger, ModalContent, ModalTitle, ModalDescription, ModalBody, ModalFooter, ModalClose } from "@/components/ui/modal"
 import { Trash2 } from "lucide-react";
 
 function DeleteModal() {
@@ -225,7 +225,7 @@ function DeleteModal() {
           </Modal>
         }
         code={`
-import { Modal, ModalTrigger, ModalContent, ModalHeader, ModalTitle, ModalBody, ModalFooter, ModalClose } from "@/components/Modals/modal"
+import { Modal, ModalTrigger, ModalContent, ModalHeader, ModalTitle, ModalBody, ModalFooter, ModalClose } from "@/components/ui/modal"
 
 function ShareModal() {
   return (

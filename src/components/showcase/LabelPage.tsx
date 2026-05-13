@@ -56,7 +56,7 @@ const LabelPage = () => {
           </div>
         }
         code={`
-import { Label } from "@/components/label"
+import { Label } from "@/components/ui/Label"
 
 function LabelExample() {
   return (

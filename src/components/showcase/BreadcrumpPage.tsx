@@ -40,7 +40,7 @@ function BreadcrumbsPage() {
       <PreviewWrapper
         label="Basic Usage"
         preview={<BreadcrumbsBasic items={breadcrumbItems} />}
-        code={`import { BreadcrumbsBasic } from "@/components/ui/breadcrumbs"
+        code={`import { BreadcrumbsBasic } from "@/components/ui/BreadcrumpsBasic"
 
 function breadcrumb(){
 return(
@@ -68,7 +68,7 @@ return(
         <PreviewWrapper
           label="Basic Breadcrumbs"
           preview={<BreadcrumbsBasic items={breadcrumbItems} />}
-          code={`import { BreadcrumbsBasic } from "@/components/ui/breadcrumbs"
+          code={`import { BreadcrumbsBasic } from "@/components/ui/BreadcrumpsBasic"
 
 function breadcrumb(){
 return(
@@ -80,7 +80,7 @@ return(
         <PreviewWrapper
           label="Outlined Breadcrumbs"
           preview={<BreadcrumbsOutlined items={breadcrumbItems} />}
-          code={`import { BreadcrumbsOutlined } from "@/components/ui/breadcrumbs"
+          code={`import { BreadcrumbsOutlined } from "@/components/ui/BreadcrumpsGhost"
 
 function breadcrumb(){
 return(
@@ -92,7 +92,7 @@ return(
         <PreviewWrapper
           label="Ghost Breadcrumbs"
           preview={<BreadcrumbsGhost items={breadcrumbItems} />}
-          code={`import { BreadcrumbsGhost } from "@/components/ui/breadcrumbs"
+          code={`import { BreadcrumbsGhost } from "@/components/ui/BreadcrumpsOutlined"
 
 function breadcrumb(){
 return(

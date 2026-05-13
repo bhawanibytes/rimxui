@@ -46,7 +46,7 @@ const ButtonPage = () => {
           </div>
         }
         code={`
-import { Button } from "@/components/ui/button"
+import Button from "@/components/ui/Button"
 
 function buttons () {
 return (
@@ -74,7 +74,7 @@ return (
           </div>
         }
         code={`
-import { Button } from "@/components/ui/button"
+import Button from "@/components/ui/Button"
 
 function buttons () {
 return (
@@ -102,7 +102,7 @@ return (
           </div>
         }
         code={`
-import { Button } from "@/components/ui/button"
+import Button from "@/components/ui/Button"
 function buttons () {
 return (
   <div className="flex flex-wrap items-center gap-4">
@@ -134,7 +134,7 @@ return (
           </div>
         }
         code={`
-import { Button } from "@/components/ui/button"
+import Button from "@/components/ui/Button"
 
 function buttons () {
 return (
@@ -159,7 +159,7 @@ return (
           </div>
         }
         code={`
-import { Button } from "@/components/ui/button"
+import Button from "@/components/ui/Button"
 function buttons () {
 return (
   <div className="flex flex-wrap items-center gap-4">

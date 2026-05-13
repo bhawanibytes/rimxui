@@ -73,7 +73,7 @@ export default function FullChipExample() {
           </div>
         }
         code={`
-import { Chip } from "@/components/ui/chips"
+import Chip from "@/components/ui/chips"
 
 const [selectedTags, setSelectedTags] = useState([
   "React",
@@ -150,7 +150,7 @@ function selectedChips() {
           </div>
         }
         code={`
-import { Chip } from "@/components/ui/chips"
+import Chip from "@/components/ui/chips"
 
 function primaryChips() {
   return (
@@ -223,7 +223,7 @@ function primaryChips() {
           </div>
         }
         code={`
-import { Chip } from "@/components/ui/chips"
+import Chip from "@/components/ui/chips"
 
 function secondaryChips() {
   return (
@@ -296,7 +296,7 @@ function secondaryChips() {
           </div>
         }
         code={`
-import { Chip } from "@/components/ui/chips"
+import Chip from "@/components/ui/chips"
 
 function dangerChips() {
   return (
@@ -351,7 +351,7 @@ function dangerChips() {
           </div>
         }
         code={`
-import { Chip } from "@/components/ui/chips"
+import Chip from "@/components/ui/chips"
 
 function nonDismissibleChips() {
   return (

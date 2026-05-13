@@ -21,7 +21,7 @@ const Cards = () => {
   };
 
   const cardCode = `  
-        import { Card, CardContent, CardDescription, CardTitle } from "../ui/Card";
+        import { Card, CardContent, CardDescription, CardTitle } from "@/components/ui/Card";
         
         const Card = () => {  
             return (

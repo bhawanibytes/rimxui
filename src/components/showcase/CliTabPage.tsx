@@ -58,7 +58,7 @@ const CliTabPage = () => {
             />
           }
           code={`
-import { CliTabs } from "@/components/ui/clitabs"
+import { CliTabs } from "@/components/CliTabs/CliTab"
   
 function clitab () {
   return (

@@ -13,7 +13,7 @@
         {
           "path": "src/components/ui/Button.tsx",
           "type": "registry:component",
-          "target": "src/component/ui/Button.tsx"
+          "target": "src/components/ui/Button.tsx"
         }
       ],
       "author": "The RimxUi Team"
@@ -28,7 +28,7 @@
         {
           "path": "src/components/MorphedButton/Morphed.tsx",
           "type": "registry:component",
-          "target": "src/component/ui/Morphed.tsx"
+          "target": "src/components/ui/Morphed.tsx"
         }
       ],
       "author": "The RimxUi Team"
@@ -43,7 +43,7 @@
         {
           "path": "src/components/Counter/counter.tsx",
           "type": "registry:component",
-          "target": "src/component/ui/counter.tsx"
+          "target": "src/components/ui/counter.tsx"
         }
       ],
       "author": "The RimxUI Term"
@@ -58,7 +58,7 @@
         {
           "path": "src/components/Otp/otp.tsx",
           "type": "registry:component",
-          "target": "src/component/ui/otp.tsx"
+          "target": "src/components/ui/otp.tsx"
         }
       ],
       "author": "The RimxUI Term"
@@ -103,7 +103,7 @@
         {
           "path": "src/components/Modals/modal.tsx",
           "type": "registry:component",
-          "target": "src/component/ui/modal.tsx"
+          "target": "src/components/ui/modal.tsx"
         }
       ],
       "author": "The RimxUI Team "
@@ -118,18 +118,18 @@
         {
           "path": "src/components/Navbar/Navbarone.tsx",
           "type": "registry:component",
-          "target": "src/component/ui/Navbarone.tsx"
+          "target": "src/components/ui/Navbarone.tsx"
         },
 
         {
           "path": "src/components/Navbar/NavbarCenteredLogo.tsx",
           "type": "registry:component",
-          "target": "src/component/ui/NavbarCenteredLogo.tsx"
+          "target": "src/components/ui/NavbarCenteredLogo.tsx"
         },
         {
           "path": "src/components/Navbar/NavbarGradient.tsx",
           "type": "registry:component",
-          "target": "src/component/ui/NavbarGradient.tsx"
+          "target": "src/components/ui/NavbarGradient.tsx"
         }
       ],
       "author": "The RimxUI Team"
@@ -144,7 +144,7 @@
         {
           "path": "src/components/RadioButton/RadioButton.tsx",
           "type": "registry:component",
-          "target": "src/component/ui/RadioButton.tsx"
+          "target": "src/components/ui/RadioButton.tsx"
         }
       ],
       "author": "The RimxUI Team"
@@ -159,7 +159,7 @@
         {
           "path": "src/components/Toasts/toast.tsx",
           "type": "registry:component",
-          "target": "src/component/ui/toast.tsx"
+          "target": "src/components/ui/toast.tsx"
         }
       ],
       "author": "The RimxUI Term"
@@ -174,7 +174,7 @@
         {
           "path": "src/components/Sidebar/Sidebar.tsx",
           "type": "registry:component",
-          "target": "src/component/ui/Sidebar.tsx"
+          "target": "src/components/ui/Sidebar.tsx"
         }
       ],
       "author": "The RimxUI Term"
@@ -218,7 +218,7 @@
         {
           "path": "src/components/Cards/Card.tsx",
           "type": "registry:component",
-          "target": "src/component/ui/Card.tsx"
+          "target": "src/components/ui/Card.tsx"
         }
       ],
       "author": "The RimxUi Team"
@@ -233,7 +233,7 @@
         {
           "path": "src/components/Acoordion/accordion.tsx",
           "type": "registry:component",
-          "target": "src/component/ui/accordion.tsx"
+          "target": "src/components/ui/accordion.tsx"
         }
       ],
       "author": "The RimxUi Team"
@@ -247,7 +247,7 @@
         {
           "path": "src/components/skeleton/skeleton.tsx",
           "type": "registry:component",
-          "target": "src/component/ui/skeleton.tsx"
+          "target": "src/components/ui/skeleton.tsx"
         }
       ],
       "author": "The RimxUi Team"
@@ -262,7 +262,7 @@
         {
           "path": "src/components/Chips/chips.tsx",
           "type": "registry:component",
-          "target": "src/component/ui/chips.tsx"
+          "target": "src/components/ui/chips.tsx"
         }
       ],
       "author": "The RimxUi Team"
@@ -275,12 +275,12 @@
         {
           "path": "src/components/DarkMode/dark.tsx",
           "type": "registry:component",
-          "target": "src/component/ui/dark.tsx"
+          "target": "src/components/ui/dark.tsx"
         },
         {
           "path": "src/components/DarkMode/ThemeProvider.tsx",
           "type": "registry:component",
-          "target": "src/component/ui/ThemeProvider.tsx"
+          "target": "src/components/ui/ThemeProvider.tsx"
         }
       ],
       "author": "The RimxUi Team"
@@ -294,17 +294,17 @@
         {
           "path": "src/components/ChatNotification/ChatNotification.tsx",
           "type": "registry:component",
-          "target": "src/component/ui/ChatNotification/ChatNotification.tsx"
+          "target": "src/components/ui/ChatNotification/ChatNotification.tsx"
         },
         {
           "path": "src/components/ChatNotification/NotificationContainer.tsx",
           "type": "registry:component",
-          "target": "src/component/ui/ChatNotification/NotificationContainer.tsx"
+          "target": "src/components/ui/ChatNotification/NotificationContainer.tsx"
         },
         {
           "path": "src/components/ChatNotification/NotificationManager.tsx",
           "type": "registry:component",
-          "target": "src/component/ui/ChatNotification/NotificationManager.tsx"
+          "target": "src/components/ui/ChatNotification/NotificationManager.tsx"
         }
       ],
       "author": "The RimxUi Team"

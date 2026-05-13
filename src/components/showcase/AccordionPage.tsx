@@ -104,7 +104,7 @@ export default function AccordionPage() {
           />
         }
         code={`
-import { Accordion } from "@/components/ui/accordion";
+import Accordion from "@/components/ui/accordion";
 
 const faqItems = [
   {
