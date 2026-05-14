@@ -1,23 +1,17 @@
 import React from "react";
 import { motion } from "framer-motion";
 import { FileCode } from "lucide-react";
+import { Link } from "react-router-dom";
 import SyntaxHighlighter from "react-syntax-highlighter";
 import { atomOneDark } from "react-syntax-highlighter/dist/esm/styles/hljs";
 import Spotlight from "./Spotlight";
 import { AnimationBalls } from "./AnimationBalls";
+import { CliTabs } from "../../components/CliTabs/CliTab";
 
-const usageCode = `import { Button, Card, Input } from 'rimx-ui';
-
+const usageCode = `import Button from "@/components/ui/Button";
 
 function App() {
-  return (
-    <Card>
-      <h2>Login</h2>
-      <Input placeholder="Email" type="email" />
-      <Input placeholder="Password" type="password" />
-      <Button variant="primary">Sign In</Button>
-    </Card>
-  );
+  return <Button label="Sign in" />;
 }`;
 
 const GetStartedSection: React.FC = () => {
@@ -72,7 +66,24 @@ const GetStartedSection: React.FC = () => {
               </div>
 
               <p className="text-gray-600 dark:text-gray-400 mb-6">
-                Import the components you need and start building your UI:
+                Set up your project with the{" "}
+                <Link to="/docs/installation" className="underline">
+                  installation guide
+                </Link>
+                , then add a component:
+              </p>
+
+              <CliTabs
+                commands={{
+                  pnpm: "pnpm dlx shadcn@latest add https://rimxui.vercel.app/registry/button.json",
+                  npm: "npx shadcn@latest add https://rimxui.vercel.app/registry/button.json",
+                  bun: "bunx shadcn@latest add https://rimxui.vercel.app/registry/button.json",
+                  yarn: "yarn dlx shadcn@latest add https://rimxui.vercel.app/registry/button.json",
+                }}
+              />
+
+              <p className="text-gray-600 dark:text-gray-400 my-6">
+                Then import it and use it:
               </p>
 
               <div className="rounded-lg overflow-hidden">

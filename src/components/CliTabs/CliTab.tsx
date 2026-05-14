@@ -32,7 +32,7 @@ export  function CliTabs({ commands } : { commands: { [key: string]: string } })
       </div>
 
       {/* Command */}
-      <div className="relative px-4 py-4 font-mono text-sm text-white dark:text-white">
+      <div className="relative py-4 pl-4 pr-12 font-mono text-sm text-white dark:text-white">
         <span className="break-all text-black dark:text-white">{commands[activeTab]}</span>
         <button
           onClick={handleCopy}
