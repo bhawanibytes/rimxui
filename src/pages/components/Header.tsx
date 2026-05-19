@@ -17,9 +17,6 @@ const Header: React.FC = () => {
     if (location.hash === "#features") {
       const el = document.getElementById("features");
       if (el) el.scrollIntoView({ behavior: "smooth" });
-    } else if (location.hash === "#reviews") {
-      const el = document.getElementById("reviews");
-      if (el) el.scrollIntoView({ behavior: "smooth" });
     }
   }, [location]);
 
@@ -40,7 +37,6 @@ const Header: React.FC = () => {
     { name: "Features", href: "#features" },
     { name: "Components", href: ROUTES.componentsOverview },
     { name: "Documentation", href: ROUTES.docs },
-    { name: "Reviews", href: "#reviews" },
   ];
 
   return (

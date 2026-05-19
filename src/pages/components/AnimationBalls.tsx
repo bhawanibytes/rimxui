@@ -62,25 +62,6 @@ const AnimationBalls = () => {
   );
 };
 
-const PurpleBalls = () => {
-  return (
-    <motion.div
-      initial={{ x: 0, y: 0 }}
-      animate={{
-        x: [0, 100, -100, 150, 0],
-        y: [0, -100, 100, -10, 0],
-      }}
-      transition={{
-        duration: 20,
-        repeat: Infinity,
-        repeatType: "loop",
-        ease: "easeInOut",
-      }}
-      className="absolute w-96 h-96 bg-purple-500/20 rounded-full blur-2xl"
-    ></motion.div>
-  );
-};
-
 const WhiteBalls = () => {
   return (
     <motion.div
@@ -99,4 +80,4 @@ const WhiteBalls = () => {
   );
 };
 
-export { AnimationBalls, PurpleBalls, WhiteBalls };
+export { AnimationBalls, WhiteBalls };

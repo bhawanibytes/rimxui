@@ -405,7 +405,7 @@ export const mc = (...inputs: ClassValue[]) => {
             </div>
             <p className="my-2 text-zinc-400">
               To get started with styling, make sure Tailwind CSS is installed
-              and properly configuorange in your project.
+              and properly configured in your project.
             </p>
             <Link
               to={"https://v3.tailwindcss.com/docs/installation"}

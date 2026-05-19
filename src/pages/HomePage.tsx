@@ -6,7 +6,6 @@ import DisplayComponents from "./components/DisplayComponents";
 import Features from "./components/Features";
 import GetStartedSection from "./components/GetStarted";
 import { AnimationBalls } from "./components/AnimationBalls";
-import Testimonials from "./components/Testimonials";
 const HomePage = () => {
   return (
     <>
@@ -27,9 +26,6 @@ const HomePage = () => {
 
         {/* Get Started */}
         <GetStartedSection />
-
-        {/* Testimonials */}
-        <Testimonials />
 
         <Footer />
       </main>

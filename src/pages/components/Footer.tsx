@@ -1,5 +1,5 @@
 import React from "react";
-import { Github, Twitter, Linkedin } from "lucide-react";
+import { Github } from "lucide-react";
 import { Link } from "react-router-dom";
 import Chip from "@/components/Chips/chips";
 
@@ -28,23 +28,13 @@ const Footer: React.FC = () => {
           </h3>
           <ul className="text-sm space-y-1">
             <li>
-              <Link to="/docs" className="hover:underline">
+              <Link to="/docs/components" className="hover:underline">
                 Components
               </Link>
             </li>
             <li>
               <Link to="/docs" className="hover:underline">
                 Documentation
-              </Link>
-            </li>
-            <li>
-              <Link to="#testimonials" className="hover:underline">
-                Testimonials
-              </Link>
-            </li>
-            <li>
-              <Link to="#contact" className="hover:underline">
-                Contact
               </Link>
             </li>
           </ul>
@@ -62,20 +52,6 @@ const Footer: React.FC = () => {
               rel="noopener noreferrer"
             >
               <Github className="h-5 w-5 hover:text-purple-500 transition" />
-            </Link>
-            <Link
-              to="https://twitter.com"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              <Twitter className="h-5 w-5 hover:text-purple-500 transition" />
-            </Link>
-            <Link
-              to="https://linkedin.com"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              <Linkedin className="h-5 w-5 hover:text-purple-500 transition" />
             </Link>
           </div>
         </div>
