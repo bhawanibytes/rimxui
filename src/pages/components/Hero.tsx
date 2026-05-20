@@ -32,7 +32,7 @@ const Hero = () => {
   return (
     <motion.div
       ref={ref}
-      className="min-h-screen flex items-center justify-center relative overflow-hidden pt-20 dark:bg-black"
+      className="min-h-screen flex items-center justify-center relative overflow-hidden pt-32 pb-12 lg:pt-20 lg:pb-0 dark:bg-black"
       style={{ opacity, scale }}
     >
       <AnimationBalls />
@@ -144,7 +144,7 @@ const Hero = () => {
             transition={{ delay: 0.2, duration: 0.8 }}
           >
             <motion.div
-              className="w-full aspect-video bg-white/20 dark:bg-slate-800/20 backdrop-blur-xl rounded-2xl p-8 border border-white/20 dark:border-slate-700/20 shadow-xl overflow-hidden"
+              className="w-full lg:aspect-video bg-white/20 dark:bg-slate-800/20 backdrop-blur-xl rounded-2xl p-8 border border-white/20 dark:border-slate-700/20 shadow-xl overflow-hidden"
               whileHover={{ scale: 1.02 }}
               transition={{ type: "spring", stiffness: 400, damping: 10 }}
             >
@@ -201,7 +201,7 @@ const Hero = () => {
         </div>
 
         <motion.div
-          className="absolute bottom-12 left-1/2 transform -translate-x-1/2"
+          className="hidden lg:block absolute bottom-12 left-1/2 transform -translate-x-1/2"
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 1.2, duration: 0.8 }}

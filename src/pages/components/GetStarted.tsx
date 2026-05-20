@@ -47,7 +47,7 @@ const GetStartedSection: React.FC = () => {
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true, margin: "-100px" }}
             transition={{ duration: 0.5 }}
-            className="md:w-1/2 w-96"
+            className="w-full md:w-1/2"
           >
             <motion.div
               className="mt-8 bg-white/80 dark:bg-slate-800/80 backdrop-blur-lg rounded-xl p-6 shadow-xl border border-gray-100 dark:border-slate-700 "

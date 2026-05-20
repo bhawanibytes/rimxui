@@ -13,7 +13,7 @@ const HomePage = () => {
       {/* This is the Navbar */}
       <Spotlight />
 
-      <main className="  mx-auto  h-screen ">
+      <main className="relative mx-auto h-screen overflow-x-clip">
         <AnimationBalls />
         {/* hero  */}
         <Hero />
