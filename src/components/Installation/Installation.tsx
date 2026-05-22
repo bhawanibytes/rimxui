@@ -383,7 +383,7 @@ export const mc = (...inputs: ClassValue[]) => {
           <span className="p-1 bg-[#1c2841] rounded-full px-3 text-white">
             1
           </span>
-          <div className="flex flex-col gap-2 w-full">
+          <div className="flex flex-col gap-2 w-full min-w-0">
             <p className="font-bold">Create your react project</p>
             <div className="border border-orange-500/40 bg-orange-500/5 bg-tranparent text-orange-500 p-4 rounded-md font-normal">
               RiMX UI supports React version 18 and above, but is not compatible
@@ -397,7 +397,7 @@ export const mc = (...inputs: ClassValue[]) => {
           <span className="p-1 bg-[#1c2841] rounded-full px-3 text-white">
             2
           </span>
-          <div className="flex flex-col gap-2 w-full">
+          <div className="flex flex-col gap-2 w-full min-w-0">
             <p className="font-bold">Setup your tailwind CSS</p>
             <div className="border border-orange-500/40 bg-orange-500/5 bg-tranparent text-orange-500 p-4 rounded-md font-normal">
               RiMX UI supports Tailwind CSS version 3 and above, but is not
@@ -421,7 +421,7 @@ export const mc = (...inputs: ClassValue[]) => {
           <span className="p-1 bg-[#1c2841] rounded-full px-3 text-white">
             3
           </span>
-          <div className="flex flex-col gap-2 w-full">
+          <div className="flex flex-col gap-2 w-full min-w-0">
             <p className="font-bold">Configure tailwind.config.js</p>
             <p className="my-2 text-zinc-400">
               Make sure to configure your tailwind.config.js file to include
@@ -453,7 +453,7 @@ export const mc = (...inputs: ClassValue[]) => {
           <span className="p-1 bg-[#1c2841] rounded-full px-3 text-white">
             4
           </span>
-          <div className="flex flex-col gap-2 w-full">
+          <div className="flex flex-col gap-2 w-full min-w-0">
             <p className="font-bold">Configure tsconfig.app.json</p>
             <p className="my-2 text-zinc-400">
               Make sure your tsconfig.app.json is properly configured to include
@@ -485,7 +485,7 @@ export const mc = (...inputs: ClassValue[]) => {
           <span className="p-1 bg-[#1c2841] rounded-full px-3 text-white">
             5
           </span>
-          <div className="flex flex-col gap-2 w-full">
+          <div className="flex flex-col gap-2 w-full min-w-0">
             <p className="font-bold">Add common dependencies</p>
             <p className="my-2 text-zinc-400">
               Install the required peer dependencies to ensure RiMX UI works as
@@ -504,7 +504,7 @@ export const mc = (...inputs: ClassValue[]) => {
           <span className="p-1 bg-[#1c2841] rounded-full px-3 text-white">
             6
           </span>
-          <div className="flex flex-col gap-2 w-full">
+          <div className="flex flex-col gap-2 w-full min-w-0">
             <p className="font-bold">Add utils</p>
             <p className="my-2 text-zinc-400">
               Don't forget to include the necessary utility files.
@@ -537,7 +537,7 @@ export const mc = (...inputs: ClassValue[]) => {
           <span className="p-1 bg-[#1c2841] rounded-full px-3 text-white">
             7
           </span>
-          <div className="flex flex-col gap-2 w-full">
+          <div className="flex flex-col gap-2 w-full min-w-0">
             <p className="font-bold">That’s it! </p>
             <p className="my-2 text-zinc-400">
               You’re all set to start building beautiful and responsive

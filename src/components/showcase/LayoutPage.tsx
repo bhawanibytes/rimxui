@@ -664,11 +664,11 @@ export const LayoutPreview = () => {
           label="Navigation Bar"
           preview={
             <Box as="nav" bg="bg-gray-800 dark:bg-gray-900" p="4">
-              <Flex justify="between" align="center">
+              <Flex justify="between" align="center" wrap="wrap">
                 <Typography type="heading" level={4} className="text-white">
                   Logo
                 </Typography>
-                <Flex gap="6">
+                <Flex gap="1">
                   <button className="px-4 py-2 text-white hover:bg-gray-700 dark:hover:bg-gray-800 rounded-md">
                     Home
                   </button>
@@ -684,9 +684,9 @@ export const LayoutPreview = () => {
           }
           code={`
 <Box as="nav" bg="bg-gray-800 dark:bg-gray-900" p="4">
-  <Flex justify="between" align="center">
+  <Flex justify="between" align="center" wrap="wrap">
     <Typography type="heading" level={4} className="text-white">Logo</Typography>
-    <Flex gap="6">
+    <Flex gap="1">
       <button className="px-4 py-2 text-white hover:bg-gray-700 dark:hover:bg-gray-800 rounded-md">Home</button>
       <button className="px-4 py-2 text-white hover:bg-gray-700 dark:hover:bg-gray-800 rounded-md">About</button>
       <button className="px-4 py-2 text-white hover:bg-gray-700 dark:hover:bg-gray-800 rounded-md">Contact</button>

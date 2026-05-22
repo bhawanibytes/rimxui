@@ -1125,7 +1125,7 @@ export const TypographyPreview = () => {
                   type="heading"
                   level={1}
                   variant="primary"
-                  size="3xl"
+                  size="2xl"
                 >
                   Getting Started with Typography
                 </Typography>
@@ -1197,7 +1197,7 @@ export const TypographyPreview = () => {
             }
             code={`
   <div className="space-y-6 max-w-2xl">
-    <Typography type="heading" level={1} variant="primary" size="3xl">
+    <Typography type="heading" level={1} variant="primary" size="2xl">
       Getting Started with Typography
     </Typography>
     <Typography type="text" variant="secondary" size="lg" weight="medium">

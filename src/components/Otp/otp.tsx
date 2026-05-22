@@ -103,7 +103,7 @@ const OtpInput: React.FC<OTPInputProps> = ({
 
   const getInputClasses = () => {
     const base =
-      "w-12 h-12 text-center text-lg transition-all duration-200 ease-in-out outline-none";
+      "w-12 h-12 min-w-0 text-center text-lg transition-all duration-200 ease-in-out outline-none";
 
     const variants: Record<string, string> = {
       default:
@@ -127,7 +127,7 @@ const OtpInput: React.FC<OTPInputProps> = ({
 
   return (
     <div className="flex flex-col items-center gap-4">
-      <div className="flex gap-3">
+      <div className="flex max-w-full gap-3">
         {otp.map((digit, index) => (
           <input
             key={index}
