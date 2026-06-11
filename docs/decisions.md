@@ -1,0 +1,41 @@
+# Decisions
+
+Newest first. Each entry: what was decided, why, and what would change it.
+
+## Version 2 is a redesign with a fixed scope
+
+For a UI library, the look is the product, and version 1 looks like the work of several people. Fixing it page by page would keep the mix, so all components are rebuilt by the same rules.
+
+A redesign can grow without end. Only what is in the [roadmap](roadmap.md) gets built, and new ideas go under "Later".
+
+## Fewer components
+
+There are many large libraries. A small set where each component is good is more useful than a long list. Six components go because Tailwind classes or a project's own code do the job better, and one becomes part of Toast.
+
+## Components for AI apps
+
+Most libraries have buttons and inputs. A prompt box, a streaming answer and a source list are harder to get right and are needed in every AI app. They give people a reason to look at RiMX UI.
+
+## Standard shadcn colour names, theme optional
+
+Tested in an empty project: after `npx shadcn@latest init`, one command installs a component, and it takes over the colours of that project. A second command installs our theme and replaces them.
+
+With own colour names, every component would need our theme and wouldn't match the rest of the project.
+
+## The browser before packages
+
+Modal, accordion and select use `<dialog>`, `<details>` and `<select>`. The browser then handles focus, Escape and screen readers, and people get less code to maintain. The price: the open list of a select can't be styled in every browser.
+
+If a component needs something the browser can't do, Radix UI is the first choice.
+
+## Tailwind 4 only
+
+New projects start with Tailwind 4, and it keeps the theme in CSS, so nobody has to copy a config. Supporting version 3 as well would mean testing everything twice.
+
+## Same site, same tools
+
+The site stays on Vite and React Router. A move to Next.js would cost days and wouldn't make any component better.
+
+## Install files are generated
+
+`public/registry` is made by `registry:build` after every install and isn't stored in Git. Stored copies could be older than the component itself.

@@ -1,0 +1,64 @@
+# Roadmap: version 2
+
+**Goal:** a small set of components that look like one family, work with the keyboard and on phones, and install with one command.
+
+**Done means:** every box below is ticked, "Known problems" in the [status](status.md) is empty, and the new site is live.
+
+The site must build after every step. Until step 4 is finished, old and new components may look different next to each other.
+
+## 1. Choose the look
+
+- [ ] Three design samples: home page, one docs page, a few components, light and dark
+- [ ] Pick one and write it down in [design.md](design.md)
+
+## 2. Foundation
+
+- [ ] One package manager: pnpm
+- [ ] Tailwind 4, with the theme as CSS variables. `tailwind.config.js` goes
+- [ ] The theme as an installable item (`theme`)
+- [ ] Remove unused files and packages
+
+## 3. Docs site
+
+- [ ] New layout: header, sidebar, component page
+- [ ] Each example is one file, used for both the preview and the code
+- [ ] Load each page only when it is opened, and colour only the languages we use
+- [ ] A title for each page, and a "Page not found" page. Remove `/dump`
+
+## 4. Components
+
+Rebuilt by the rules in [components.md](components.md), one group per commit, each with its docs page:
+
+- [ ] Forms, part 1: button, input, textarea, label
+- [ ] Forms, part 2: checkbox, radio, switch, select, OTP input
+- [ ] Content: card, accordion, chip, skeleton, breadcrumbs, pagination, CLI tabs
+- [ ] Overlays and motion: modal, toast, morphed button, theme toggle
+- [ ] Remove the components that don't stay
+
+## 5. Components for AI apps
+
+- [ ] Prompt box: grows with the text, Enter sends, Stop while an answer is running
+- [ ] Chat message: user and assistant, with copy
+- [ ] Streaming answer: text that appears as it arrives, without jumping
+- [ ] Source list: numbered sources that belong to an answer
+
+## 6. Home page and guide
+
+- [ ] Home page that shows real components
+- [ ] Installation guide: two commands instead of seven steps
+- [ ] README for version 2
+
+## 7. Release
+
+- [ ] All components installed into an empty project, which then builds
+- [ ] Every page checked: light, dark, phone, laptop, keyboard
+- [ ] Vercel "Root Directory" set to the root folder
+- [ ] Push, then check the live site
+
+## Later
+
+Not part of version 2:
+
+- Automated tests
+- More components: date picker, table, command menu
+- ESLint warnings that don't affect anyone
