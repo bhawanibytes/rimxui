@@ -8,8 +8,8 @@ The site must build after every step. Until step 4 is finished, old and new comp
 
 ## 1. Choose the look
 
-- [ ] Three design samples: home page, one docs page, a few components, light and dark
-- [ ] Pick one and write it down in [design.md](design.md)
+- [x] Design samples: home page, docs pages, light and dark, phone and laptop
+- [x] Pick one and write it down in [design.md](design.md)
 
 ## 2. Foundation
 
@@ -20,7 +20,10 @@ The site must build after every step. Until step 4 is finished, old and new comp
 
 ## 3. Docs site
 
-- [ ] New layout: header, sidebar, component page
+- [ ] New layout: header, sidebar, component page, menu on phones
+- [ ] Search with Ctrl + K
+- [ ] Live options that change the code, and the file people get
+- [ ] "Copy for AI" on every page
 - [ ] Each example is one file, used for both the preview and the code
 - [ ] Load each page only when it is opened, and colour only the languages we use
 - [ ] A title for each page, and a "Page not found" page. Remove `/dump`
@@ -44,8 +47,10 @@ Rebuilt by the rules in [components.md](components.md), one group per commit, ea
 
 ## 6. Home page and guide
 
-- [ ] Home page that shows real components
-- [ ] Installation guide: two commands instead of seven steps
+- [ ] Home page with the wall of app screens and the four themes
+- [ ] Team section, and a credit on each component page
+- [ ] "Get started" guide: two commands instead of seven steps
+- [ ] "Theming" guide with the theme builder
 - [ ] README for version 2
 
 ## 7. Release

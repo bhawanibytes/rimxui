@@ -11,7 +11,7 @@
 
 ## In progress
 
-- Three design samples, to choose the look of version 2
+- Version 2: the design is chosen and written down in [design.md](design.md). Next is step 2, the foundation
 
 ## Known problems
 

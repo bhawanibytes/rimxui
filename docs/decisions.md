@@ -2,6 +2,16 @@
 
 Newest first. Each entry: what was decided, why, and what would change it.
 
+## A quiet site, and themes to switch
+
+Three samples came first: a mixing desk in grey and orange, a plain white catalogue, and coloured tiles. None was right, because they showed loose controls in unusual colours. The chosen design shows small, real app screens on a black or white page.
+
+Four themes change colour, corners and font of all components at once. This shows what the project is about, code that people can make their own, better than any text.
+
+## Component pages start with everything you need
+
+Other libraries have complete docs, but their pages are long and the useful parts are far apart. Here the install command, the live component, its options and its code come first. Details follow below.
+
 ## Version 2 is a redesign with a fixed scope
 
 For a UI library, the look is the product, and version 1 looks like the work of several people. Fixing it page by page would keep the mix, so all components are rebuilt by the same rules.
