@@ -2,6 +2,12 @@
 
 Newest first. Each entry: what was decided, why, and what would change it.
 
+## Only pnpm
+
+The project had lock files of npm and Bun side by side, and they didn't match. Depending on the tool, people got different versions, and with the newer ones the build failed. Bubbly uses pnpm too.
+
+`pnpm-workspace.yaml` doesn't let `esbuild` and `msw` run their own install scripts. The project works without them.
+
 ## A quiet site, and themes to switch
 
 Three samples came first: a mixing desk in grey and orange, a plain white catalogue, and coloured tiles. None was right, because they showed loose controls in unusual colours. The chosen design shows small, real app screens on a black or white page.

@@ -25,7 +25,7 @@ const Hero = () => {
         repeat: Infinity,
         repeatType: "reverse" as const,
         duration: 20,
-        ease: "linear",
+        ease: "linear" as const,
       },
     },
   };

@@ -21,7 +21,6 @@ Each one is solved by the roadmap step in the last column.
 | -------------------------------------------------------------------------------------------------------------------- | ---- |
 | People must copy a long Tailwind config by hand before components look right                                         | 2    |
 | Components use different blues, greys and corners                                                                    | 2, 4 |
-| The lock files don't match each other, and after `pnpm install` the build fails                                      | 2    |
 | The site loads about 850 KB of code (compressed) at once. About 520 KB of it colours code examples in every language | 3    |
 | A wrong address shows a developer error page, and `/dump` is a leftover test page                                    | 3    |
 | All pages have the same title in the browser tab                                                                     | 3    |

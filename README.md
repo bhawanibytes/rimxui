@@ -29,11 +29,11 @@ There are 27 components. Each one has a page in the [docs](https://rimxui.vercel
 ```bash
 git clone https://github.com/bhawanibytes/rimxui.git
 cd rimxui
-npm install
-npm run dev
+pnpm install
+pnpm dev
 ```
 
-`registry.json` lists the components people can install. `npm install` creates the install files from it. After you change a component, run `npm run registry:build` to update them.
+`registry.json` lists the components people can install. `pnpm install` creates the install files from it. After you change a component, run `pnpm registry:build` to update them.
 
 ## Team
 
