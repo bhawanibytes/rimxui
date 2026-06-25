@@ -18,7 +18,7 @@ const NavbarCenteredLogo = () => {
         <div className="hidden md:flex items-center gap-6">
           <a href="#blog" className="hover:text-blue-500 text-gray-700">Blog</a>
           <a href="#support" className="hover:text-blue-500 text-gray-700">Support</a>
-          <button className="px-4 py-2 bg-blue-500 text-white rounded hover:bg-blue-600 transition">
+          <button className="px-4 py-2 bg-blue-500 text-white rounded-sm hover:bg-blue-600 transition">
             Get Started
           </button>
         </div>
@@ -36,7 +36,7 @@ const NavbarCenteredLogo = () => {
           <a href="#pricing" className="block hover:text-blue-500">Pricing</a>
           <a href="#blog" className="block hover:text-blue-500">Blog</a>
           <a href="#support" className="block hover:text-blue-500">Support</a>
-          <button className="w-full mt-2 bg-blue-500 text-white py-2 rounded hover:bg-blue-600">
+          <button className="w-full mt-2 bg-blue-500 text-white py-2 rounded-sm hover:bg-blue-600">
             Get Started
           </button>
         </div>

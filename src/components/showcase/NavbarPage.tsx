@@ -82,7 +82,7 @@ export default NavbarCenteredLogo;
 const gradientNavbarCode = `
 const NavbarGradient = () => {
   return (
-    <nav className="bg-gradient-to-r from-blue-500 to-indigo-500 text-white w-full rounded-xl shadow-md">
+    <nav className="bg-linear-to-r from-blue-500 to-indigo-500 text-white w-full rounded-xl shadow-md">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between h-16 items-center">
           <div className="text-2xl font-bold">Rimxui</div>

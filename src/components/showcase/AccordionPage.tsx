@@ -98,7 +98,7 @@ export default function AccordionPage() {
           <Accordion
             items={faqItems}
             containerClass="bg-white dark:bg-neutral-900 p-4 rounded-lg border border-gray-200 dark:border-neutral-700"
-            itemClass="mb-4 border border-gray-200 dark:border-neutral-700 rounded"
+            itemClass="mb-4 border border-gray-200 dark:border-neutral-700 rounded-sm"
             titleClass="p-4 font-medium bg-gray-100 dark:bg-neutral-800 text-black dark:text-white cursor-pointer"
             contentClass="p-4 text-sm bg-white dark:bg-neutral-900 text-gray-800 dark:text-gray-300"
           />
@@ -119,7 +119,7 @@ export function FAQSection() {
     <Accordion
       items={faqItems}
       containerClass="bg-white dark:bg-neutral-900 p-4 rounded-lg border border-gray-200 dark:border-neutral-700"
-      itemClass="mb-4 border border-gray-200 dark:border-neutral-700 rounded"
+      itemClass="mb-4 border border-gray-200 dark:border-neutral-700 rounded-sm"
       titleClass="p-4 font-medium bg-gray-100 dark:bg-neutral-800 text-black dark:text-white cursor-pointer"
       contentClass="p-4 text-sm bg-white dark:bg-neutral-900 text-gray-800 dark:text-gray-300"
     />
@@ -149,7 +149,7 @@ export function FAQSection() {
           <Accordion
             items={advancedItems}
             containerClass="bg-white dark:bg-neutral-900 p-4 rounded-lg border border-gray-200 dark:border-neutral-700"
-            itemClass="mb-4 border border-gray-200 dark:border-neutral-700 rounded"
+            itemClass="mb-4 border border-gray-200 dark:border-neutral-700 rounded-sm"
             titleClass="p-4 font-medium bg-gray-100 dark:bg-neutral-800 text-black dark:text-white cursor-pointer"
             contentClass="p-4 text-sm bg-white dark:bg-neutral-900 text-gray-800 dark:text-gray-300"
           />
@@ -175,7 +175,7 @@ const advancedItems = [
 <Accordion
   items={advancedItems}
   containerClass="bg-white dark:bg-neutral-900 p-4 rounded-lg border border-gray-200 dark:border-neutral-700"
-  itemClass="mb-4 border border-gray-200 dark:border-neutral-700 rounded"
+  itemClass="mb-4 border border-gray-200 dark:border-neutral-700 rounded-sm"
   titleClass="p-4 font-medium bg-gray-100 dark:bg-neutral-800 text-black dark:text-white cursor-pointer"
   contentClass="p-4 text-sm bg-white dark:bg-neutral-900 text-gray-800 dark:text-gray-300"
 />

@@ -48,7 +48,7 @@ function NotificationPage() {
           <div className="flex flex-col items-center justify-center gap-6 p-8">
             <NotificationContainer />
             <button
-              className="px-4 py-2 bg-green-600 text-white rounded hover:bg-green-700 transition"
+              className="px-4 py-2 bg-green-600 text-white rounded-sm hover:bg-green-700 transition"
               onClick={() =>
                 notify({
                   title: "Success",
@@ -65,7 +65,7 @@ function NotificationPage() {
         code={`
 <NotificationContainer />
 <button
-  className="px-4 py-2 bg-green-600 text-white rounded hover:bg-green-700 transition"
+  className="px-4 py-2 bg-green-600 text-white rounded-sm hover:bg-green-700 transition"
   onClick={() =>
     notify({
       title: "Success",
@@ -87,7 +87,7 @@ function NotificationPage() {
           <div className="flex flex-col items-center justify-center gap-6 p-8">
             <NotificationContainer />
             <button
-              className="px-4 py-2 bg-red-600 text-white rounded hover:bg-red-700 transition"
+              className="px-4 py-2 bg-red-600 text-white rounded-sm hover:bg-red-700 transition"
               onClick={() =>
                 notify({
                   title: "Error",
@@ -104,7 +104,7 @@ function NotificationPage() {
         code={`
 <NotificationContainer />
 <button
-  className="px-4 py-2 bg-red-600 text-white rounded hover:bg-red-700 transition"
+  className="px-4 py-2 bg-red-600 text-white rounded-sm hover:bg-red-700 transition"
   onClick={() =>
     notify({
       title: "Error",
@@ -126,7 +126,7 @@ function NotificationPage() {
           <div className="flex flex-col items-center justify-center gap-6 p-8">
             <NotificationContainer />
             <button
-              className="px-4 py-2 bg-blue-500 text-white rounded hover:bg-blue-600 transition"
+              className="px-4 py-2 bg-blue-500 text-white rounded-sm hover:bg-blue-600 transition"
               onClick={() =>
                 notify({
                   title: "Info",
@@ -143,7 +143,7 @@ function NotificationPage() {
         code={`
 <NotificationContainer />
 <button
-  className="px-4 py-2 bg-blue-500 text-white rounded hover:bg-blue-600 transition"
+  className="px-4 py-2 bg-blue-500 text-white rounded-sm hover:bg-blue-600 transition"
   onClick={() =>
     notify({
       title: "Info",
@@ -177,7 +177,7 @@ function NotificationPage() {
           <div className="flex flex-col items-center justify-center gap-6 p-8">
             <NotificationContainer />
             <button
-              className="px-4 py-2 bg-purple-600 text-white rounded hover:bg-purple-700 transition"
+              className="px-4 py-2 bg-purple-600 text-white rounded-sm hover:bg-purple-700 transition"
               onClick={() =>
                 notify({
                   title: "Custom Duration",
@@ -194,7 +194,7 @@ function NotificationPage() {
         code={`
 <NotificationContainer />
 <button
-  className="px-4 py-2 bg-purple-600 text-white rounded hover:bg-purple-700 transition"
+  className="px-4 py-2 bg-purple-600 text-white rounded-sm hover:bg-purple-700 transition"
   onClick={() =>
     notify({
       title: "Custom Duration",
@@ -216,7 +216,7 @@ function NotificationPage() {
           <div className="flex flex-col items-center justify-center gap-6 p-8">
             <NotificationContainer />
             <button
-              className="px-4 py-2 bg-yellow-600 text-white rounded hover:bg-yellow-700 transition"
+              className="px-4 py-2 bg-yellow-600 text-white rounded-sm hover:bg-yellow-700 transition"
               onClick={() =>
                 notify({
                   title: "Callback Example",
@@ -234,7 +234,7 @@ function NotificationPage() {
         code={`
 <NotificationContainer />
 <button
-  className="px-4 py-2 bg-yellow-600 text-white rounded hover:bg-yellow-700 transition"
+  className="px-4 py-2 bg-yellow-600 text-white rounded-sm hover:bg-yellow-700 transition"
   onClick={() =>
     notify({
       title: "Callback Example",

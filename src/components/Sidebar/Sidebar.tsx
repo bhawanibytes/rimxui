@@ -37,18 +37,18 @@ const SidebarItem = ({
 //  SIDEBAR BASIC
 export const SidebarBasic = () => {
   return (
-    <aside className="w-64 h-full bg-gray-100 p-4 border-r shadow-sm">
+    <aside className="w-64 h-full bg-gray-100 p-4 border-r shadow-xs">
       <h2 className="text-lg font-semibold text-gray-800 mb-4">
         Basic Sidebar
       </h2>
       <ul className="space-y-2 text-gray-700">
-        <li className="hover:bg-gray-200 rounded px-3 py-2 cursor-pointer">
+        <li className="hover:bg-gray-200 rounded-sm px-3 py-2 cursor-pointer">
           Dashboard
         </li>
-        <li className="hover:bg-gray-200 rounded px-3 py-2 cursor-pointer">
+        <li className="hover:bg-gray-200 rounded-sm px-3 py-2 cursor-pointer">
           Settings
         </li>
-        <li className="hover:bg-gray-200 rounded px-3 py-2 cursor-pointer">
+        <li className="hover:bg-gray-200 rounded-sm px-3 py-2 cursor-pointer">
           Profile
         </li>
       </ul>
@@ -74,7 +74,7 @@ export const SidebarPro = () => {
           <input
             type="text"
             placeholder="Search..."
-            className="w-full pl-10 pr-4 py-2 text-sm rounded-md bg-gray-100 dark:bg-gray-800 focus:outline-none focus:ring-2 focus:ring-blue-500"
+            className="w-full pl-10 pr-4 py-2 text-sm rounded-md bg-gray-100 dark:bg-gray-800 focus:outline-hidden focus:ring-2 focus:ring-blue-500"
           />
         </div>
       </div>

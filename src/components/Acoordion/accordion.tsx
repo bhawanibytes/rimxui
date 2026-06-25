@@ -52,7 +52,7 @@ export default function Accordion({
         return (
           <div
             key={index}
-            className={`border border-textColor-secondary dark:border-textColor-secondary rounded-xl overflow-hidden shadow-sm bg-white dark:bg-zinc-900 ${itemClass}`}
+            className={`border border-textColor-secondary dark:border-textColor-secondary rounded-xl overflow-hidden shadow-xs bg-white dark:bg-zinc-900 ${itemClass}`}
           >
             <button
               onClick={() => toggle(index)}

@@ -21,7 +21,7 @@ function useRadioGroup() {
 
 // Radio Item Variants
 const radioItemVariants = cva(
-  "peer h-4 w-4 rounded-full border border-primary text-primary ring-offset-background focus:outline-none focus:ring-ring focus:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50",
+  "peer h-4 w-4 rounded-full border border-primary text-primary ring-offset-background focus:outline-hidden focus:ring-ring focus:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50",
   {
     variants: {
       variant: {
@@ -117,7 +117,7 @@ const RadioGroupItem = React.forwardRef<HTMLInputElement, RadioGroupItemProps>(
         type="radio"
         className={mc(
           radioItemVariants({ variant, className }),
-          isChecked && "relative before:content-[''] rounded before:block before:w-2 before:h-2 before:rounded-full before:bg-primary before:absolute before:top-1/2 before:left-1/2 before:-translate-x-1/2 before:-translate-y-1/2"
+          isChecked && "relative before:content-[''] rounded-sm before:block before:w-2 before:h-2 before:rounded-full before:bg-primary before:absolute before:top-1/2 before:left-1/2 before:-translate-x-1/2 before:-translate-y-1/2"
         )}
         ref={ref}
         id={id}

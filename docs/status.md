@@ -31,6 +31,7 @@ Each one is solved by the roadmap step in the last column.
 | Toast and sidebar have no information for screen readers                                                             | 4    |
 | The modal ignores Escape, doesn't move the focus and isn't announced as a dialog                                     | 4    |
 | The theme button on the home page is a button inside a button                                                        | 6    |
+| The install guide still describes Tailwind 3                                                                         | 6    |
 | 13 components have the same wrong description in `registry.json`                                                     | 4    |
 | 32 ESLint errors, all unneeded backslashes                                                                           | 3    |
 

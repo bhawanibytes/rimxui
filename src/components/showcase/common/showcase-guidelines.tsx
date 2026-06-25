@@ -40,7 +40,7 @@ export const ShowcaseGuidelines: React.FC<ShowcaseGuidelinesProps> = ({
               {bestPractices.map((practice, index) => (
                 <ListItem key={index} disableGutters>
                   <div className="flex px-2 items-start">
-                    <div className="flex-shrink-0 w-12 h-12 flex items-center justify-center rounded-full bg-green-100 text-green-600 dark:bg-green-900/30">
+                    <div className="shrink-0 w-12 h-12 flex items-center justify-center rounded-full bg-green-100 text-green-600 dark:bg-green-900/30">
                       <Typography
                         type="text"
                         size="2xl"
@@ -85,7 +85,7 @@ export const ShowcaseGuidelines: React.FC<ShowcaseGuidelinesProps> = ({
               {thingsToAvoid.map((avoid, index) => (
                 <ListItem key={index} disableGutters>
                   <div className="flex px-2 items-start">
-                    <div className="flex-shrink-0 w-12 h-12 flex items-center justify-center rounded-full bg-red-100 text-red-600 dark:bg-red-900/30">
+                    <div className="shrink-0 w-12 h-12 flex items-center justify-center rounded-full bg-red-100 text-red-600 dark:bg-red-900/30">
                       <Typography
                         type="text"
                         size="2xl"

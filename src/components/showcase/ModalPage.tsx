@@ -50,7 +50,7 @@ export const ModalPage = () => {
           <Modal>
             <div className="flex justify-center items-center ">
               <ModalTrigger>
-                <button className="px-4 py-2 bg-blue-600 text-white rounded-xl shadow">
+                <button className="px-4 py-2 bg-blue-600 text-white rounded-xl shadow-sm">
                   Edit Profile
                 </button>
               </ModalTrigger>
@@ -64,14 +64,14 @@ export const ModalPage = () => {
                 <input
                   type="text"
                   placeholder="Your Name"
-                  className="w-full border rounded p-2"
+                  className="w-full border rounded-sm p-2"
                 />
               </ModalBody>
               <ModalFooter>
                 <ModalClose>
-                  <button className="px-4 py-2 border rounded">Cancel</button>
+                  <button className="px-4 py-2 border rounded-sm">Cancel</button>
                 </ModalClose>
-                <button className="px-4 py-2 bg-blue-600 text-white rounded">
+                <button className="px-4 py-2 bg-blue-600 text-white rounded-sm">
                   Save
                 </button>
               </ModalFooter>
@@ -86,7 +86,7 @@ function Modals() {
     <Modal>
       <div className="flex justify-center items-center">
         <ModalTrigger>
-          <button className="px-4 py-2 bg-blue-600 text-white rounded-xl shadow">
+          <button className="px-4 py-2 bg-blue-600 text-white rounded-xl shadow-sm">
             Edit Profile
           </button>
         </ModalTrigger>
@@ -100,14 +100,14 @@ function Modals() {
           <input
             type="text"
             placeholder="Your Name"
-            className="w-full border rounded p-2"
+            className="w-full border rounded-sm p-2"
           />
         </ModalBody>
         <ModalFooter>
           <ModalClose>
-            <button className="px-4 py-2 border rounded">Cancel</button>
+            <button className="px-4 py-2 border rounded-sm">Cancel</button>
           </ModalClose>
-          <button className="px-4 py-2 bg-blue-600 text-white rounded">
+          <button className="px-4 py-2 bg-blue-600 text-white rounded-sm">
             Save
           </button>
         </ModalFooter>
@@ -124,7 +124,7 @@ function Modals() {
           <Modal>
             <div className="flex justify-center items-center ">
               <ModalTrigger>
-                <button className="px-4 py-2 bg-red-500 text-white rounded-xl shadow flex items-center gap-2">
+                <button className="px-4 py-2 bg-red-500 text-white rounded-xl shadow-sm flex items-center gap-2">
                   <Trash2 /> Delete
                 </button>
               </ModalTrigger>
@@ -141,11 +141,11 @@ function Modals() {
               </ModalBody>
               <ModalFooter>
                 <ModalClose>
-                  <button className="px-4 py-2 bg-gray-100 text-black rounded">
+                  <button className="px-4 py-2 bg-gray-100 text-black rounded-sm">
                     Cancel
                   </button>
                 </ModalClose>
-                <button className="px-4 py-2 bg-red-500 text-white rounded">
+                <button className="px-4 py-2 bg-red-500 text-white rounded-sm">
                   Delete
                 </button>
               </ModalFooter>
@@ -161,7 +161,7 @@ function DeleteModal() {
     <Modal>
       <div className="flex justify-center items-center">
         <ModalTrigger>
-          <button className="px-4 py-2 bg-red-500 text-white rounded-xl shadow flex items-center gap-2">
+          <button className="px-4 py-2 bg-red-500 text-white rounded-xl shadow-sm flex items-center gap-2">
             <Trash2 /> Delete
           </button>
         </ModalTrigger>
@@ -176,9 +176,9 @@ function DeleteModal() {
         </ModalBody>
         <ModalFooter>
           <ModalClose>
-            <button className="px-4 py-2 bg-gray-100 rounded">Cancel</button>
+            <button className="px-4 py-2 bg-gray-100 rounded-sm">Cancel</button>
           </ModalClose>
-          <button className="px-4 py-2 bg-red-500 text-white rounded">Delete</button>
+          <button className="px-4 py-2 bg-red-500 text-white rounded-sm">Delete</button>
         </ModalFooter>
       </ModalContent>
     </Modal>
@@ -193,7 +193,7 @@ function DeleteModal() {
           <Modal>
             <div className="flex justify-center items-center ">
               <ModalTrigger>
-                <button className="px-4 py-2 bg-green-600 text-white rounded-xl shadow">
+                <button className="px-4 py-2 bg-green-600 text-white rounded-xl shadow-sm">
                   Share
                 </button>
               </ModalTrigger>
@@ -207,16 +207,16 @@ function DeleteModal() {
                   <input
                     value="https://example.com/share/123"
                     readOnly
-                    className="w-full border rounded text-black p-2"
+                    className="w-full border rounded-sm text-black p-2"
                   />
-                  <button className="bg-green-500 text-white px-3 rounded">
+                  <button className="bg-green-500 text-white px-3 rounded-sm">
                     Copy
                   </button>
                 </div>
               </ModalBody>
               <ModalFooter>
                 <ModalClose>
-                  <button className="text-sm px-4 py-2 bg-gray-100 text-black rounded">
+                  <button className="text-sm px-4 py-2 bg-gray-100 text-black rounded-sm">
                     Close
                   </button>
                 </ModalClose>
@@ -232,7 +232,7 @@ function ShareModal() {
     <Modal>
       <div className="flex justify-center items-center">
         <ModalTrigger>
-          <button className="px-4 py-2 bg-green-600 text-white rounded-xl shadow">Share</button>
+          <button className="px-4 py-2 bg-green-600 text-white rounded-xl shadow-sm">Share</button>
         </ModalTrigger>
       </div>
       <ModalContent>
@@ -241,13 +241,13 @@ function ShareModal() {
         </ModalHeader>
         <ModalBody>
           <div className="flex gap-2">
-            <input value="https://example.com/share/123" readOnly className="w-full border rounded p-2" />
-            <button className="bg-green-500 text-white px-3 rounded">Copy</button>
+            <input value="https://example.com/share/123" readOnly className="w-full border rounded-sm p-2" />
+            <button className="bg-green-500 text-white px-3 rounded-sm">Copy</button>
           </div>
         </ModalBody>
         <ModalFooter>
           <ModalClose>
-            <button className="text-sm px-4 py-2 bg-gray-100 text-black rounded">Close</button>
+            <button className="text-sm px-4 py-2 bg-gray-100 text-black rounded-sm">Close</button>
           </ModalClose>
         </ModalFooter>
       </ModalContent>

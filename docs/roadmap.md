@@ -15,8 +15,8 @@ The site must build after every step. Until step 4 is finished, old and new comp
 
 - [x] One package manager: pnpm
 - [x] Remove unused files
-- [ ] Tailwind 4, with the theme as CSS variables. `tailwind.config.js` goes
-- [ ] The theme as an installable item (`theme`)
+- [x] Tailwind 4, with the old theme in CSS. `tailwind.config.js` is gone
+- [ ] The new theme as CSS variables, and as an installable item (`theme`)
 
 ## 3. Docs site
 

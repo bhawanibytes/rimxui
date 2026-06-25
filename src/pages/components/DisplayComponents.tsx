@@ -134,7 +134,7 @@ const components = [
       <Modal>
         <div className="flex justify-center items-center ">
           <ModalTrigger>
-            <button className="bg-emerald-600 text-white px-4 py-2 rounded-xl shadow">
+            <button className="bg-emerald-600 text-white px-4 py-2 rounded-xl shadow-sm">
               Complete
             </button>
           </ModalTrigger>
@@ -149,7 +149,7 @@ const components = [
           </ModalBody>
           <ModalFooter>
             <ModalClose>
-              <button className="w-full px-4 py-2 bg-emerald-600 text-white rounded">
+              <button className="w-full px-4 py-2 bg-emerald-600 text-white rounded-sm">
                 OK
               </button>
             </ModalClose>
@@ -161,7 +161,7 @@ const components = [
 <Modal>
     <div className="flex justify-center items-center ">
         <ModalTrigger>
-        <button className="bg-emerald-600 text-white px-4 py-2 rounded-xl shadow">
+        <button className="bg-emerald-600 text-white px-4 py-2 rounded-xl shadow-sm">
             Complete
         </button>
         </ModalTrigger>
@@ -176,7 +176,7 @@ const components = [
         </ModalBody>
         <ModalFooter>
         <ModalClose>
-            <button className="w-full px-4 py-2 bg-emerald-600 text-white rounded">
+            <button className="w-full px-4 py-2 bg-emerald-600 text-white rounded-sm">
               OK
             </button>
         </ModalClose>
@@ -222,7 +222,7 @@ const DisplayComponents: React.FC = () => {
     >
       <AnimationBalls />
       {/* Background gradient */}
-      <div className="absolute inset-0 bg-gradient-to-b from-gray-50 via-white to-white dark:from-slate-900 dark:via-slate-900 dark:to-slate-900 -z-10" />
+      <div className="absolute inset-0 bg-linear-to-b from-gray-50 via-white to-white dark:from-slate-900 dark:via-slate-900 dark:to-slate-900 -z-10" />
 
       <div className="container mx-auto px-6">
         <motion.div
@@ -232,7 +232,7 @@ const DisplayComponents: React.FC = () => {
           viewport={{ once: true, margin: "-100px" }}
           transition={{ duration: 0.5 }}
         >
-          <h2 className="text-3xl md:text-4xl font-bold mb-4 dark:text-white bg-gradient-to-b from-zinc-500 to-zinc-900  text-transparent bg-clip-text">
+          <h2 className="text-3xl md:text-4xl font-bold mb-4 dark:text-white bg-linear-to-b from-zinc-500 to-zinc-900  text-transparent bg-clip-text">
             Beautiful Components
           </h2>
           <p className="text-lg text-gray-600 dark:text-gray-400 max-w-2xl mx-auto">

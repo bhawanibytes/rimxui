@@ -36,7 +36,7 @@ export  function CliTabs({ commands } : { commands: { [key: string]: string } })
         <span className="break-all text-black dark:text-white">{commands[activeTab]}</span>
         <button
           onClick={handleCopy}
-          className="absolute top-4 right-4 p-1 rounded hover:bg-white/10 transition"
+          className="absolute top-4 right-4 p-1 rounded-sm hover:bg-white/10 transition"
           title="Copy to clipboard"
         >
           {copied ? (

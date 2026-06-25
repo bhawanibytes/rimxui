@@ -103,23 +103,23 @@ const OtpInput: React.FC<OTPInputProps> = ({
 
   const getInputClasses = () => {
     const base =
-      "w-12 h-12 min-w-0 text-center text-lg transition-all duration-200 ease-in-out outline-none";
+      "w-12 h-12 min-w-0 text-center text-lg transition-all duration-200 ease-in-out outline-hidden";
 
     const variants: Record<string, string> = {
       default:
-        "border border-gray-300 dark:border-gray-600 rounded text-black dark:text-white bg-white dark:bg-gray-800 focus:ring-2 focus:ring-blue-500",
+        "border border-gray-300 dark:border-gray-600 rounded-sm text-black dark:text-white bg-white dark:bg-gray-800 focus:ring-2 focus:ring-blue-500",
       underline:
         "border-b-2 border-gray-300 dark:border-gray-600 text-black dark:text-white bg-transparent focus:ring-0",
       filled:
-        "bg-gray-200 dark:bg-gray-700 text-black dark:text-white rounded focus:ring-2 focus:ring-blue-500",
+        "bg-gray-200 dark:bg-gray-700 text-black dark:text-white rounded-sm focus:ring-2 focus:ring-blue-500",
       glass:
-        "bg-white/40 dark:bg-gray-800/40 backdrop-blur-md border border-gray-300 dark:border-gray-600 text-black dark:text-white rounded focus:ring-2 focus:ring-blue-500",
+        "bg-white/40 dark:bg-gray-800/40 backdrop-blur-md border border-gray-300 dark:border-gray-600 text-black dark:text-white rounded-sm focus:ring-2 focus:ring-blue-500",
       circle:
         "rounded-full bg-gray-200 dark:bg-gray-700 text-black dark:text-white focus:ring-2 focus:ring-blue-500",
       large:
-        "w-16 h-16 text-xl bg-gray-200 dark:bg-gray-700 text-black dark:text-white rounded focus:ring-2 focus:ring-blue-500",
+        "w-16 h-16 text-xl bg-gray-200 dark:bg-gray-700 text-black dark:text-white rounded-sm focus:ring-2 focus:ring-blue-500",
       animated:
-        "border border-green-500 dark:border-green-400 text-green-700 dark:text-green-300 bg-white dark:bg-neutral-900 rounded hover:scale-105 focus:ring-2 focus:ring-green-500",
+        "border border-green-500 dark:border-green-400 text-green-700 dark:text-green-300 bg-white dark:bg-neutral-900 rounded-sm hover:scale-105 focus:ring-2 focus:ring-green-500",
     };
 
     return `${base} ${variants[variant] ?? variants["default"]}`;

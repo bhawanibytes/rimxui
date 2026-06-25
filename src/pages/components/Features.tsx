@@ -89,7 +89,7 @@ const Features: React.FC = () => {
       >
         <AnimationBalls />
         {/* Background gradient */}
-        <div className="absolute inset-0 bg-gradient-to-b from-white/0 via-purple-100/10 to-blue-100/20 dark:from-slate-900/0 dark:via-purple-900/5 dark:to-blue-900/10 -z-10" />
+        <div className="absolute inset-0 bg-linear-to-b from-white/0 via-purple-100/10 to-blue-100/20 dark:from-slate-900/0 dark:via-purple-900/5 dark:to-blue-900/10 -z-10" />
 
         <div className="container mx-auto px-6">
           <motion.div
@@ -100,14 +100,14 @@ const Features: React.FC = () => {
             transition={{ duration: 0.5 }}
           >
             <motion.h2
-              className="text-3xl md:text-4xl font-bold mb-4 dark:text-white bg-gradient-to-b from-zinc-500 to-zinc-900  text-transparent  bg-clip-text"
+              className="text-3xl md:text-4xl font-bold mb-4 dark:text-white bg-linear-to-b from-zinc-500 to-zinc-900  text-transparent  bg-clip-text"
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: "-100px" }}
               transition={{ duration: 0.5, delay: 0.1 }}
             >
               Why Choose{" "}
-              <span className="bg-gradient-to-b from-zinc-900 to-zinc-500 dark:from-zinc-200 dark:to-zinc-900 bg-clip-text text-transparent font-bold">
+              <span className="bg-linear-to-b from-zinc-900 to-zinc-500 dark:from-zinc-200 dark:to-zinc-900 bg-clip-text text-transparent font-bold">
                 R<span className="text-red-500 drop-shadow-md">i</span>MX UI
               </span>
               {" "} ?
@@ -134,7 +134,7 @@ const Features: React.FC = () => {
             {features.map((feature, index) => (
               <motion.div
                 key={index}
-                className="bg-white/50 dark:bg-slate-800/50 backdrop-blur-sm rounded-xl p-6 border border-gray-100 dark:border-slate-700 hover:shadow-lg transition-shadow group"
+                className="bg-white/50 dark:bg-slate-800/50 backdrop-blur-xs rounded-xl p-6 border border-gray-100 dark:border-slate-700 hover:shadow-lg transition-shadow group"
                 variants={item}
                 whileHover={{
                   y: -5,
@@ -142,7 +142,7 @@ const Features: React.FC = () => {
                 }}
               >
                 <motion.div
-                  className="w-12 h-12 rounded-lg bg-gradient-to-br from-purple-500 to-blue-500 flex items-center justify-center text-white mb-5"
+                  className="w-12 h-12 rounded-lg bg-linear-to-br from-purple-500 to-blue-500 flex items-center justify-center text-white mb-5"
                   whileHover={{ rotate: 5, scale: 1.1 }}
                   transition={{ type: "spring", stiffness: 400 }}
                 >

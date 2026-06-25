@@ -11,7 +11,7 @@ const Footer: React.FC = () => {
         <div>
           <Link
             to={"/"}
-            className="text-xl bg-gradient-to-b from-zinc-300 to-zinc-900 bg-clip-text text-transparent"
+            className="text-xl bg-linear-to-b from-zinc-300 to-zinc-900 bg-clip-text text-transparent"
           >
             R<span className="text-red-500">i</span>MX UI{" "}
             <Chip>version 1.0.0 🔥</Chip>

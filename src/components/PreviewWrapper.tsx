@@ -85,7 +85,7 @@ const PreviewWrapper = ({
                 customStyle={customStyle}
                 showLineNumbers={true}
                 wrapLines={true}
-                className="[&>*]:!bg-transparent"
+                className="*:bg-transparent!"
               >
                 {code.trim()}
               </SyntaxHighlighter>

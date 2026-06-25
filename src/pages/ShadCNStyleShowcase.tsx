@@ -104,7 +104,7 @@ export const ShadCNStypeShowcasePage: React.FC = () => {
 
         <div className="container px-4 md:px-8 mx-auto">
           <div className="flex flex-col md:flex-row">
-            <aside className="md:w-64 flex-shrink-0 border-r border-gray-200 dark:border-gray-800 md:h-[calc(100vh-4rem)] py-6 md:py-8 pr-4 md:sticky md:top-16 overflow-y-auto hidden md:block">
+            <aside className="md:w-64 shrink-0 border-r border-gray-200 dark:border-gray-800 md:h-[calc(100vh-4rem)] py-6 md:py-8 pr-4 md:sticky md:top-16 overflow-y-auto hidden md:block">
               <nav className="space-y-1">
                 <div className="font-medium text-sm text-gray-500 dark:text-gray-400 mb-2">
                   Getting Started

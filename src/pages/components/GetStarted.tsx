@@ -18,12 +18,12 @@ const GetStartedSection: React.FC = () => {
   return (
     <section
       id="documentation"
-      className="py-20 bg-gradient-to-b dark:bg-black relative overflow-hidden"
+      className="py-20 bg-linear-to-b dark:bg-black relative overflow-hidden"
     >
       <Spotlight />
       <AnimationBalls />
       {/* Decorative elements */}
-      <div className="absolute top-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-purple-500/20 to-transparent " />
+      <div className="absolute top-0 left-0 right-0 h-px bg-linear-to-r from-transparent via-purple-500/20 to-transparent " />
 
       <div className="container mx-auto px-6 ">
         <motion.div
@@ -33,7 +33,7 @@ const GetStartedSection: React.FC = () => {
           viewport={{ once: true, margin: "-100px" }}
           transition={{ duration: 0.5 }}
         >
-          <h2 className="text-3xl md:text-4xl font-bold mb-4 dark:text-white bg-gradient-to-b from-zinc-500 to-zinc-900  text-transparent bg-clip-text">
+          <h2 className="text-3xl md:text-4xl font-bold mb-4 dark:text-white bg-linear-to-b from-zinc-500 to-zinc-900  text-transparent bg-clip-text">
             Get Started
           </h2>
           <p className="text-lg text-gray-600 dark:text-gray-400 max-w-2xl mx-auto">
@@ -57,7 +57,7 @@ const GetStartedSection: React.FC = () => {
               transition={{ duration: 0.5, delay: 0.2 }}
             >
               <div className="flex items-center mb-6">
-                <div className="w-12 h-12 rounded-lg bg-gradient-to-br from-blue-500 to-teal-500 flex items-center justify-center text-white">
+                <div className="w-12 h-12 rounded-lg bg-linear-to-br from-blue-500 to-teal-500 flex items-center justify-center text-white">
                   <FileCode size={24} />
                 </div>
                 <h3 className="text-xl font-semibold ml-4 text-gray-800 dark:text-white">

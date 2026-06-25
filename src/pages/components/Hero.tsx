@@ -38,7 +38,7 @@ const Hero = () => {
       <AnimationBalls />
       {/* Animated background gradient */}
       <motion.div
-        className="absolute inset-0 -z-10 bg-gradient-to-br from-purple-50 via-blue-50 to-teal-50 dark:from-slate-900 dark:via-slate-800 dark:to-purple-900"
+        className="absolute inset-0 -z-10 bg-linear-to-br from-purple-50 via-blue-50 to-teal-50 dark:from-slate-900 dark:via-slate-800 dark:to-purple-900"
         variants={gradientVariants}
         initial="initial"
         animate="animate"
@@ -49,7 +49,7 @@ const Hero = () => {
         {[...Array(5)].map((_, i) => (
           <motion.div
             key={i}
-            className="absolute rounded-full bg-gradient-to-tr from-purple-400/10 to-blue-400/10 dark:from-purple-400/5 dark:to-blue-400/5"
+            className="absolute rounded-full bg-linear-to-tr from-purple-400/10 to-blue-400/10 dark:from-purple-400/5 dark:to-blue-400/5"
             style={{
               width: `${Math.random() * 300 + 100}px`,
               height: `${Math.random() * 300 + 100}px`,
@@ -80,14 +80,14 @@ const Hero = () => {
             transition={{ delay: 0.2, duration: 0.8 }}
           >
             <motion.h1
-              className="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 bg-gradient-to-r from-purple-600 via-blue-600 to-teal-500 text-transparent bg-clip-text"
+              className="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 bg-linear-to-r from-purple-600 via-blue-600 to-teal-500 text-transparent bg-clip-text"
               style={{ lineHeight: 1.2 }}
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.4, duration: 0.8 }}
             >
               Design Fast. Develop Faster. with{" "}
-              <span className="bg-gradient-to-b from-zinc-900 to-zinc-500 dark:from-zinc-200 dark:to-zinc-900 bg-clip-text text-transparent font-bold">
+              <span className="bg-linear-to-b from-zinc-900 to-zinc-500 dark:from-zinc-200 dark:to-zinc-900 bg-clip-text text-transparent font-bold">
                 R<span className="text-red-500 drop-shadow-md">i</span>MX UI
               </span>
             </motion.h1>
@@ -116,7 +116,7 @@ const Hero = () => {
               >
                 <Link
                   to={"/docs"}
-                  className="flex items-center justify-center gap-2 px-6 py-3 bg-gradient-to-r from-purple-600 to-blue-500 text-white font-medium rounded-lg"
+                  className="flex items-center justify-center gap-2 px-6 py-3 bg-linear-to-r from-purple-600 to-blue-500 text-white font-medium rounded-lg"
                 >
                   <Download size={18} />
                   Get Started
@@ -160,7 +160,7 @@ const Hero = () => {
               </div>
               <div className="grid grid-cols-2 gap-4">
                 <motion.div
-                  className="h-16 bg-gradient-to-r from-purple-500/20 to-blue-500/20 rounded-lg flex items-center justify-center"
+                  className="h-16 bg-linear-to-r from-purple-500/20 to-blue-500/20 rounded-lg flex items-center justify-center"
                   whileHover={{ scale: 1.05 }}
                   whileTap={{ scale: 0.95 }}
                 >
@@ -169,7 +169,7 @@ const Hero = () => {
                   </span>
                 </motion.div>
                 <motion.div
-                  className="h-16 bg-gradient-to-r from-blue-500/20 to-teal-500/20 rounded-lg flex items-center justify-center"
+                  className="h-16 bg-linear-to-r from-blue-500/20 to-teal-500/20 rounded-lg flex items-center justify-center"
                   whileHover={{ scale: 1.05 }}
                   whileTap={{ scale: 0.95 }}
                 >
@@ -178,7 +178,7 @@ const Hero = () => {
                   </span>
                 </motion.div>
                 <motion.div
-                  className="h-16 bg-gradient-to-r from-teal-500/20 to-emerald-500/20 rounded-lg flex items-center justify-center"
+                  className="h-16 bg-linear-to-r from-teal-500/20 to-emerald-500/20 rounded-lg flex items-center justify-center"
                   whileHover={{ scale: 1.05 }}
                   whileTap={{ scale: 0.95 }}
                 >
@@ -187,7 +187,7 @@ const Hero = () => {
                   </span>
                 </motion.div>
                 <motion.div
-                  className="h-16 bg-gradient-to-r from-pink-500/20 to-purple-500/20 rounded-lg flex items-center justify-center"
+                  className="h-16 bg-linear-to-r from-pink-500/20 to-purple-500/20 rounded-lg flex items-center justify-center"
                   whileHover={{ scale: 1.05 }}
                   whileTap={{ scale: 0.95 }}
                 >

@@ -442,7 +442,7 @@ export const mc = (...inputs: ClassValue[]) => {
               style={oneDark}
               showLineNumbers={true}
               wrapLines={true}
-              className="[&>*]:!bg-transparent max-h-96 overflow-scroll hide-scrollbar"
+              className="*:bg-transparent! max-h-96 overflow-scroll hide-scrollbar"
             >
               {tailwindConfigCode.trim()}
             </SyntaxHighlighter>
@@ -474,7 +474,7 @@ export const mc = (...inputs: ClassValue[]) => {
               style={oneDark}
               showLineNumbers={true}
               wrapLines={true}
-              className="[&>*]:!bg-transparent max-h-96 overflow-scroll hide-scrollbar"
+              className="*:bg-transparent! max-h-96 overflow-scroll hide-scrollbar"
             >
               {tailwindAppCode.trim()}
             </SyntaxHighlighter>
@@ -526,7 +526,7 @@ export const mc = (...inputs: ClassValue[]) => {
               style={oneDark}
               showLineNumbers={true}
               wrapLines={true}
-              className="[&>*]:!bg-transparent max-h-96 overflow-scroll hide-scrollbar"
+              className="*:bg-transparent! max-h-96 overflow-scroll hide-scrollbar"
             >
               {utils.trim()}
             </SyntaxHighlighter>

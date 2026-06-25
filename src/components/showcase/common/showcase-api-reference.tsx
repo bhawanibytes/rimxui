@@ -63,7 +63,7 @@ export const ShowcaseAPIReference: React.FC<ShowcaseAPIReferenceProps> = ({
                       <td className="px-6 py-4 text-sm font-medium">
                         {prop.name}
                       </td>
-                      <td className="px-6 py-4 text-sm break-words">
+                      <td className="px-6 py-4 text-sm wrap-break-word">
                         {prop.type}
                       </td>
                       <td className="px-6 py-4 text-sm">{prop.defaultValue}</td>

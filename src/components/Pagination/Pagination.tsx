@@ -13,7 +13,7 @@ export const PaginationBasic = ({ currentPage, totalPages, onPageChange }: Pagin
         <button
           disabled={currentPage === 1}
           onClick={() => onPageChange(currentPage - 1)}
-          className="px-3 py-1 rounded border hover:bg-gray-200 disabled:opacity-50"
+          className="px-3 py-1 rounded-sm border hover:bg-gray-200 disabled:opacity-50"
         >
           Prev
         </button>
@@ -31,7 +31,7 @@ export const PaginationBasic = ({ currentPage, totalPages, onPageChange }: Pagin
         <button
           disabled={currentPage === totalPages}
           onClick={() => onPageChange(currentPage + 1)}
-          className="px-3 py-1 rounded border hover:bg-gray-200 disabled:opacity-50"
+          className="px-3 py-1 rounded-sm border hover:bg-gray-200 disabled:opacity-50"
         >
           Next
         </button>
@@ -82,7 +82,7 @@ export const PaginationGhost = ({ currentPage, totalPages, onPageChange }: Pagin
   const pages = Array.from({ length: totalPages }, (_, i) => i + 1);
 
   return (
-    <div className="border border-gray-300 rounded-lg p-4 bg-white shadow">
+    <div className="border border-gray-300 rounded-lg p-4 bg-white shadow-sm">
       <div className="flex flex-wrap gap-2 justify-center items-center">
         <button
           disabled={currentPage === 1}

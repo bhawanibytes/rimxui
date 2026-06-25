@@ -98,7 +98,7 @@ export const TYPOGRAPHY_VARIANTS_STYLES = {
   primary: "text-primary-600 dark:text-primary-400",
   secondary: "text-gray-600 dark:text-gray-400",
   outline:
-    "text-transparent bg-clip-text bg-gradient-to-r from-primary-600 to-secondary-600",
+    "text-transparent bg-clip-text bg-linear-to-r from-primary-600 to-secondary-600",
   dark: "text-gray-900 dark:text-white",
   darkPrimary: "text-primary-700 dark:text-primary-300",
   darkSecondary: "text-gray-700 dark:text-gray-300",

@@ -26,7 +26,7 @@ const DesignSystemPreview = () => {
             <h3 className="text-lg font-semibold text-neutral-700 dark:text-neutral-300">
               Text Sizes
             </h3>
-            <div className="space-y-6 bg-white dark:bg-neutral-800 p-6 rounded-lg shadow-sm">
+            <div className="space-y-6 bg-white dark:bg-neutral-800 p-6 rounded-lg shadow-xs">
               {["xs", "sm", "base", "lg", "xl", "2xl", "3xl", "4xl"].map(
                 (size) => (
                   <div
@@ -48,7 +48,7 @@ const DesignSystemPreview = () => {
             <h3 className="text-lg font-semibold text-neutral-700 dark:text-neutral-300">
               Font Weights
             </h3>
-            <div className="space-y-6 bg-white dark:bg-neutral-800 p-6 rounded-lg shadow-sm">
+            <div className="space-y-6 bg-white dark:bg-neutral-800 p-6 rounded-lg shadow-xs">
               {["thin", "light", "normal", "medium", "semibold", "bold"].map(
                 (weight) => (
                   <div
@@ -126,7 +126,7 @@ const DesignSystemPreview = () => {
       {/* Spacing */}
       <section className="space-y-6">
         <h2 className="text-2xl font-bold border-b pb-2">Spacing</h2>
-        <div className="bg-neutral-900 p-6 rounded-lg shadow-sm">
+        <div className="bg-neutral-900 p-6 rounded-lg shadow-xs">
           <div className="space-y-12">
             <div>
               <h3 className="text-lg font-semibold text-neutral-300 mb-6">
@@ -167,19 +167,19 @@ const DesignSystemPreview = () => {
                       Container Padding
                     </span>
                     <div className="flex gap-2 text-[10px] font-mono">
-                      <span className="px-1.5 py-0.5 rounded bg-neutral-800 text-neutral-300">
+                      <span className="px-1.5 py-0.5 rounded-sm bg-neutral-800 text-neutral-300">
                         p-4
                       </span>
-                      <span className="px-1.5 py-0.5 rounded bg-neutral-800 text-neutral-300">
+                      <span className="px-1.5 py-0.5 rounded-sm bg-neutral-800 text-neutral-300">
                         md:p-6
                       </span>
-                      <span className="px-1.5 py-0.5 rounded bg-neutral-800 text-neutral-300">
+                      <span className="px-1.5 py-0.5 rounded-sm bg-neutral-800 text-neutral-300">
                         lg:p-8
                       </span>
                     </div>
                   </div>
                   <div className="h-16 bg-neutral-800 rounded-lg p-4 md:p-6 lg:p-8 flex items-center justify-center">
-                    <div className="h-full w-full bg-neutral-700 rounded" />
+                    <div className="h-full w-full bg-neutral-700 rounded-sm" />
                   </div>
                 </div>
 
@@ -188,14 +188,14 @@ const DesignSystemPreview = () => {
                     <span className="text-sm font-medium text-neutral-300">
                       Vertical Spacing
                     </span>
-                    <span className="px-1.5 py-0.5 rounded bg-neutral-800 text-neutral-300 text-[10px] font-mono">
+                    <span className="px-1.5 py-0.5 rounded-sm bg-neutral-800 text-neutral-300 text-[10px] font-mono">
                       space-y-4
                     </span>
                   </div>
                   <div className="space-y-4">
-                    <div className="h-8 bg-neutral-800 rounded" />
-                    <div className="h-8 bg-neutral-800 rounded" />
-                    <div className="h-8 bg-neutral-800 rounded" />
+                    <div className="h-8 bg-neutral-800 rounded-sm" />
+                    <div className="h-8 bg-neutral-800 rounded-sm" />
+                    <div className="h-8 bg-neutral-800 rounded-sm" />
                   </div>
                 </div>
 
@@ -204,14 +204,14 @@ const DesignSystemPreview = () => {
                     <span className="text-sm font-medium text-neutral-300">
                       Grid Gap
                     </span>
-                    <span className="px-1.5 py-0.5 rounded bg-neutral-800 text-neutral-300 text-[10px] font-mono">
+                    <span className="px-1.5 py-0.5 rounded-sm bg-neutral-800 text-neutral-300 text-[10px] font-mono">
                       gap-4
                     </span>
                   </div>
                   <div className="grid grid-cols-3 gap-4">
-                    <div className="h-12 bg-neutral-800 rounded" />
-                    <div className="h-12 bg-neutral-800 rounded" />
-                    <div className="h-12 bg-neutral-800 rounded" />
+                    <div className="h-12 bg-neutral-800 rounded-sm" />
+                    <div className="h-12 bg-neutral-800 rounded-sm" />
+                    <div className="h-12 bg-neutral-800 rounded-sm" />
                   </div>
                 </div>
               </div>
@@ -267,7 +267,7 @@ const DesignSystemPreview = () => {
       {/* Breakpoints */}
       <section className="space-y-6">
         <h2 className="text-2xl font-bold border-b pb-2">Breakpoints</h2>
-        <div className="bg-white dark:bg-neutral-800 p-6 rounded-lg shadow-sm">
+        <div className="bg-white dark:bg-neutral-800 p-6 rounded-lg shadow-xs">
           <div className="space-y-4">
             {BREAKPOINTS.map((breakpoint) => (
               <div
@@ -298,12 +298,12 @@ const DesignSystemPreview = () => {
       {/* Z-Index */}
       <section className="space-y-6">
         <h2 className="text-2xl font-bold border-b pb-2">Z-Index</h2>
-        <div className="bg-white dark:bg-neutral-800 p-6 rounded-lg shadow-sm">
+        <div className="bg-white dark:bg-neutral-800 p-6 rounded-lg shadow-xs">
           <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
             {Z_INDICES.map((z) => (
               <div
                 key={z}
-                className="flex items-center justify-between p-3 bg-neutral-50 dark:bg-neutral-900 rounded"
+                className="flex items-center justify-between p-3 bg-neutral-50 dark:bg-neutral-900 rounded-sm"
               >
                 <span className="font-medium text-neutral-700 dark:text-neutral-300">
                   z-{z}

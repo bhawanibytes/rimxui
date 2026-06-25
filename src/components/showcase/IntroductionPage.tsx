@@ -59,7 +59,7 @@ const IntroductionPage = () => {
           className="mb-6"
         >
           Welcome to{" "}
-          <span className="bg-gradient-to-b from-zinc-900 to-zinc-500 dark:from-zinc-200 dark:to-zinc-900 bg-clip-text text-transparent font-bold">
+          <span className="bg-linear-to-b from-zinc-900 to-zinc-500 dark:from-zinc-200 dark:to-zinc-900 bg-clip-text text-transparent font-bold">
             R<span className="text-red-500 drop-shadow-md">i</span>MX UI
           </span>{" "}
         </Typography>
@@ -94,7 +94,7 @@ const IntroductionPage = () => {
           {features.map((feature, index) => (
             <Card key={index} className="h-full">
               <CardContent className="p-6">
-                <div className="w-12 h-12 rounded-lg bg-gradient-to-br from-purple-500 to-blue-500 flex items-center justify-center text-white mb-4">
+                <div className="w-12 h-12 rounded-lg bg-linear-to-br from-purple-500 to-blue-500 flex items-center justify-center text-white mb-4">
                   {feature.icon}
                 </div>
                 <Typography

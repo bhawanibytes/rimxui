@@ -45,7 +45,7 @@ const Header: React.FC = () => {
       <motion.header
         className={` fixed top-0 w-full z-50 px-4 md:px-8 py-2 transition-all duration-300 ${
           isScrolled
-            ? "bg-white/80 dark:bg-transparent backdrop-blur-md shadow-sm"
+            ? "bg-white/80 dark:bg-transparent backdrop-blur-md shadow-xs"
             : "bg-transparent"
         }`}
         initial={{ y: -100, opacity: 0 }}
@@ -66,7 +66,7 @@ const Header: React.FC = () => {
             transition={{ type: "spring", stiffness: 400, damping: 10 }}
           >
             <Link to={"/"}>
-              <span className="bg-gradient-to-b from-zinc-900 to-zinc-500 dark:from-zinc-200 dark:to-zinc-900 bg-clip-text text-transparent font-bold">
+              <span className="bg-linear-to-b from-zinc-900 to-zinc-500 dark:from-zinc-200 dark:to-zinc-900 bg-clip-text text-transparent font-bold">
                 R<span className="text-red-500 drop-shadow-md">i</span>MX UI
               </span>
             </Link>

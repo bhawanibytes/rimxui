@@ -180,7 +180,7 @@ function salesCountdown() {
         label="Payment Expiry Countdown"
         variant="default"
         preview={
-          <div className="bg-white dark:bg-gray-800 p-6 rounded shadow">
+          <div className="bg-white dark:bg-gray-800 p-6 rounded-sm shadow-sm">
             <h2 className="text-xl font-bold mb-2">Payment will expire in:</h2>
             <CountdownTimer
               endTime={900} // 15 minutes
@@ -194,7 +194,7 @@ import CountdownTimer from "@/components/ui/counter"
 
 function paymentCountdown() {
   return (
-    <div className="bg-white dark:bg-gray-800 p-6 rounded shadow">
+    <div className="bg-white dark:bg-gray-800 p-6 rounded-sm shadow-sm">
       <h2 className="text-xl font-bold mb-2">Payment will expire in:</h2>
       <CountdownTimer
         endTime={900} // 15 minutes
@@ -211,7 +211,7 @@ function paymentCountdown() {
         label="Event Countdown"
         variant="default"
         preview={
-          <div className="bg-gradient-to-r from-purple-500 to-pink-500 p-6 rounded-lg text-white">
+          <div className="bg-linear-to-r from-purple-500 to-pink-500 p-6 rounded-lg text-white">
             <h2 className="text-2xl font-bold mb-4">Next Event Starts In:</h2>
             <CountdownTimer
               endTime="2024-12-31T23:59:59Z"
@@ -225,7 +225,7 @@ import CountdownTimer from "@/components/ui/counter"
 
 function eventCountdown() {
   return (
-    <div className="bg-gradient-to-r from-purple-500 to-pink-500 p-6 rounded-lg text-white">
+    <div className="bg-linear-to-r from-purple-500 to-pink-500 p-6 rounded-lg text-white">
       <h2 className="text-2xl font-bold mb-4">Next Event Starts In:</h2>
       <CountdownTimer
         endTime="2024-12-31T23:59:59Z"
