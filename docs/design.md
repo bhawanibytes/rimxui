@@ -26,7 +26,7 @@
 
 ## Themes
 
-The four themes on the home page. They change the components, not the site.
+The four themes on the home page. They change the components, not the site. The values of Iris are in `src/index.css` for this site, and in `registry.json` (item `theme`) for everyone who installs it. Change both together.
 
 | Theme          | Main colour, light | Main colour, dark | Corners | Font            |
 | -------------- | ------------------ | ----------------- | ------- | --------------- |

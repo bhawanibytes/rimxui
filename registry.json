@@ -4,6 +4,57 @@
   "homepage": "https://rimxuidev.vercel.app/",
   "items": [
     {
+      "name": "theme",
+      "type": "registry:theme",
+      "title": "RiMX theme",
+      "description": "The colours and corners of RiMX UI, for light and dark mode. Replaces the colours of your project.",
+      "author": "The RimxUi Team",
+      "files": [],
+      "cssVars": {
+        "light": {
+          "radius": "0.625rem",
+          "background": "#ffffff",
+          "foreground": "#101013",
+          "card": "#ffffff",
+          "card-foreground": "#101013",
+          "popover": "#ffffff",
+          "popover-foreground": "#101013",
+          "primary": "#5a48e0",
+          "primary-foreground": "#ffffff",
+          "secondary": "#f1f1f3",
+          "secondary-foreground": "#101013",
+          "muted": "#f1f1f3",
+          "muted-foreground": "#62626b",
+          "accent": "#eeebff",
+          "accent-foreground": "#4a3ac0",
+          "destructive": "#cf2f3a",
+          "border": "#0000001a",
+          "input": "#0000001a",
+          "ring": "#5a48e0"
+        },
+        "dark": {
+          "background": "#000000",
+          "foreground": "#f5f5f7",
+          "card": "#121215",
+          "card-foreground": "#f5f5f7",
+          "popover": "#121215",
+          "popover-foreground": "#f5f5f7",
+          "primary": "#9486ff",
+          "primary-foreground": "#0f0a2b",
+          "secondary": "#212126",
+          "secondary-foreground": "#f5f5f7",
+          "muted": "#212126",
+          "muted-foreground": "#a0a0ab",
+          "accent": "#231e47",
+          "accent-foreground": "#b3a9ff",
+          "destructive": "#f0525d",
+          "border": "#ffffff1c",
+          "input": "#ffffff1c",
+          "ring": "#9486ff"
+        }
+      }
+    },
+    {
       "name": "button",
       "type": "registry:component",
       "dependencies": ["lucide-react"],
