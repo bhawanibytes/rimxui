@@ -2,10 +2,10 @@ import { CliTabs } from "../CliTabs/CliTab";
 import PreviewWrapper from "../PreviewWrapper";
 import {
   Typography,
-  TypographyHeadingLevels,
-  TypographySizes,
-  TypographyVariants,
-  TypographyWeight,
+  type TypographyHeadingLevels,
+  type TypographySizes,
+  type TypographyVariants,
+  type TypographyWeight,
 } from "../Typography/Typography";
 import {
   PreviewPageContainer,

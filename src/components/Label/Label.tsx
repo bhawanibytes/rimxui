@@ -1,7 +1,7 @@
 
 import React from "react";
 import { cva, type VariantProps } from "class-variance-authority";
-import { mc } from "@utils";
+import { cn } from "@/lib/utils";
 
 const labelVariants = cva(
   "text-sm font-medium leading-none peer-disabled:cursor-not-allowed peer-disabled:opacity-70",
@@ -38,7 +38,7 @@ const Label = React.forwardRef<HTMLLabelElement, LabelProps>(
     return (
       <label
         ref={ref}
-        className={mc(labelVariants({ variant, size, className }))}
+        className={cn(labelVariants({ variant, size, className }))}
         {...props}
       >
         {children}

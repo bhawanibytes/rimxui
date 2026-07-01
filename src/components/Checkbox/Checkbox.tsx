@@ -1,6 +1,6 @@
 import React from "react";
 import { cva, type VariantProps } from "class-variance-authority";
-import { mc } from "@utils";
+import { cn } from "@/lib/utils";
 
 const checkboxVariants = cva(
   "peer h-4 w-4 shrink-0 rounded-xs border border-primary ring-offset-background focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50",
@@ -64,7 +64,7 @@ const Checkbox = React.forwardRef<HTMLInputElement, CheckboxProps>(
         <input
           type="checkbox"
           ref={ref}
-          className={mc(
+          className={cn(
             checkboxVariants({ variant, colorScheme, size, className }), // Updated to colorScheme
             indeterminate && "bg-primary/20 border-primary/50",
           )}

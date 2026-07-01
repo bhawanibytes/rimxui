@@ -1,5 +1,5 @@
-import clsx, { ClassValue } from "clsx";
-import { CSSProperties, ElementType, forwardRef, HTMLAttributes } from "react";
+import clsx, { type ClassValue } from "clsx";
+import { type CSSProperties, type ElementType, forwardRef, type HTMLAttributes } from "react";
 import { twMerge } from "tailwind-merge";
 
 // #region Types

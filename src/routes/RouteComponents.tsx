@@ -1,4 +1,4 @@
-import { RouteObject } from "react-router-dom";
+import { type RouteObject } from "react-router-dom";
 import { Dump, Home } from "@pages";
 import NavbarPage from "@/components/showcase/NavbarPage";
 import PaginationPage from "@/components/showcase/PaginationPage";

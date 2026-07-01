@@ -2,9 +2,9 @@ import React, {
   useState,
   useEffect,
   useRef,
-  ChangeEvent,
-  KeyboardEvent,
-  ClipboardEvent,
+  type ChangeEvent,
+  type KeyboardEvent,
+  type ClipboardEvent,
 } from "react";
 
 interface OTPInputProps {

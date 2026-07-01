@@ -1,5 +1,5 @@
 import * as React from "react";
-import { mc } from "@/utils";
+import { cn } from "@/lib/utils";
 import { Check, ChevronDown } from "lucide-react";
 
 // Context to share state between Select components
@@ -92,7 +92,7 @@ const SelectTrigger = React.forwardRef<HTMLButtonElement, SelectTriggerProps>(
         type="button"
         role="combobox"
         aria-expanded={open}
-        className={mc(
+        className={cn(
           "flex h-10 items-center justify-between rounded-md border border-gray-200 px-3 py-2 text-sm ring-offset-white placeholder:text-gray-500 focus:outline-hidden focus:ring-2 focus:ring-gray-950 focus:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50 dark:border-gray-800 dark:bg-gray-950 dark:ring-offset-gray-950 dark:placeholder:text-gray-400 dark:focus:ring-gray-300",
           className,
         )}
@@ -118,7 +118,7 @@ const SelectValue = React.forwardRef<HTMLSpanElement, SelectValueProps>(
     const { value } = useSelectContext();
 
     return (
-      <span ref={ref} className={mc("block truncate", className)}>
+      <span ref={ref} className={cn("block truncate", className)}>
         {value ? value : placeholder}
       </span>
     );
@@ -141,7 +141,7 @@ const SelectContent = React.forwardRef<HTMLDivElement, SelectContentProps>(
     return (
       <div
         ref={ref}
-        className={mc(
+        className={cn(
           "absolute z-50 w-[180px] overflow-hidden rounded-md border border-gray-200 text-gray-950 shadow-md animate-in fade-in-80 dark:border-gray-800 dark:bg-gray-950 dark:text-gray-50",
           "mt-1",
           className,
@@ -173,7 +173,7 @@ const SelectItem = React.forwardRef<HTMLDivElement, SelectItemProps>(
         aria-selected={selected}
         data-value={itemValue}
         data-selected={selected}
-        className={mc(
+        className={cn(
           "relative cursor-default select-none items-center rounded-xs py-1.5 pl-8 pr-2 text-sm outline-hidden data-disabled:pointer-events-none data-disabled:opacity-50 hover:bg-gray-100 focus:bg-gray-100 dark:hover:bg-gray-800 dark:focus:bg-gray-800",
           className,
         )}

@@ -1,5 +1,5 @@
-import clsx, { ClassValue } from "clsx";
-import { DynamicIcon, IconName } from "lucide-react/dynamic";
+import clsx, { type ClassValue } from "clsx";
+import { DynamicIcon, type IconName } from "lucide-react/dynamic";
 import { twMerge } from "tailwind-merge";
 
 export const mc = (...inputs: ClassValue[]) => twMerge(clsx(inputs));

@@ -1,6 +1,6 @@
 import * as React from "react";
 import { cva, type VariantProps } from "class-variance-authority";
-import { mc } from "@/utils";
+import { cn } from "@/lib/utils";
 
 // Radio Group Context
 type RadioGroupContextType = {
@@ -82,7 +82,7 @@ const RadioGroup = React.forwardRef<HTMLDivElement, RadioGroupProps>(
       >
         <div
           ref={ref}
-          className={mc("grid gap-2", className)}
+          className={cn("grid gap-2", className)}
           role="radiogroup"
           aria-required={required}
           data-disabled={disabled ? "" : undefined}
@@ -115,7 +115,7 @@ const RadioGroupItem = React.forwardRef<HTMLInputElement, RadioGroupItemProps>(
     return (
       <input
         type="radio"
-        className={mc(
+        className={cn(
           radioItemVariants({ variant, className }),
           isChecked && "relative before:content-[''] rounded-sm before:block before:w-2 before:h-2 before:rounded-full before:bg-primary before:absolute before:top-1/2 before:left-1/2 before:-translate-x-1/2 before:-translate-y-1/2"
         )}

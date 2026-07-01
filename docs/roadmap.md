@@ -17,7 +17,7 @@ The site must build after every step. Until step 4 is finished, old and new comp
 - [x] Remove unused files
 - [x] Tailwind 4, with the old theme in CSS. `tailwind.config.js` is gone
 - [x] The new theme as CSS variables, and as an installable item (`theme`)
-- [ ] Components import only what every shadcn project has (`@/lib/utils`)
+- [x] Components import only what every shadcn project has (`@/lib/utils`)
 
 ## 3. Docs site
 

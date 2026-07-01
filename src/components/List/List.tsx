@@ -1,10 +1,10 @@
-import clsx, { ClassValue } from "clsx";
+import clsx, { type ClassValue } from "clsx";
 import {
   createContext,
-  ElementType,
+  type ElementType,
   forwardRef,
-  HTMLAttributes,
-  ReactNode,
+  type HTMLAttributes,
+  type ReactNode,
   useContext,
 } from "react";
 import { twMerge } from "tailwind-merge";

@@ -2,10 +2,10 @@ import { CliTabs } from "../CliTabs/CliTab";
 import {
   List,
   ListItem,
-  ListSizes,
-  ListSpacings,
-  ListType,
-  ListVariants,
+  type ListSizes,
+  type ListSpacings,
+  type ListType,
+  type ListVariants,
 } from "../List";
 import PreviewWrapper from "../PreviewWrapper";
 import { Typography } from "../Typography/Typography";

@@ -1,4 +1,4 @@
-import { Notification } from "./NotificationContainer";
+import { type Notification } from "./NotificationContainer";
 // Default fallback if container not mounted
 let notifyFn: (notification: Omit<Notification, "id">) => void = (n) =>
   console.warn("Notification system is not mounted!", n);

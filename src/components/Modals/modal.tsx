@@ -1,7 +1,7 @@
-import { createContext, useContext, useState, ReactNode, useEffect } from "react";
+import { createContext, useContext, useState, type ReactNode, useEffect } from "react";
 import { X } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
-import { mc } from "@utils";
+import { cn } from "@/lib/utils";
 
 const ModalContext = createContext<{
     open: boolean
@@ -58,7 +58,7 @@ export const ModalContent = ({
                         exit={{ scale: 0.95, opacity: 0 }}
                         transition={{ duration: 0.2 }}
                         onClick={(e) => e.stopPropagation()}
-                        className={mc(
+                        className={cn(
                             "relative bg-white dark:bg-gray-900 text-gray-800 dark:text-gray-100 rounded-2xl shadow-lg px-4 py-6 sm:px-6 sm:py-8 w-[90%] max-w-md",
                             className
                         )}
@@ -90,7 +90,7 @@ export const ModalTitle = ({
     children: ReactNode,
     className?: string
 }) => (
-    <h2 className={mc("text-xl font-semibold", className)}>{children}</h2>
+    <h2 className={cn("text-xl font-semibold", className)}>{children}</h2>
 )
 
 export const ModalDescription = ({
@@ -100,7 +100,7 @@ export const ModalDescription = ({
     children: ReactNode,
     className?: string
 }) => (
-    <p className={mc("text-sm text-gray-500 dark:text-gray-400", className)}>{children}</p>
+    <p className={cn("text-sm text-gray-500 dark:text-gray-400", className)}>{children}</p>
 )
 
 export const ModalBody = ({ children }: { children: ReactNode }) => (
