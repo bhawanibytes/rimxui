@@ -90,7 +90,7 @@ const IntroductionPage = () => {
         >
           Key Features
         </Typography>
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
           {features.map((feature, index) => (
             <Card key={index} className="h-full">
               <CardContent className="p-6">
@@ -126,7 +126,7 @@ const IntroductionPage = () => {
         >
           Ready to Get Started?
         </Typography>
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
           <Link to={ROUTES.componentsOverview}>
             <Card className="h-full hover:border-primary-500 transition-colors hover:shadow-lg">
               <CardContent className="p-6">

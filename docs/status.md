@@ -12,7 +12,7 @@
 
 ## In progress
 
-- Version 2: the design is chosen and written down in [design.md](design.md). The foundation (step 2) is done. Next is step 3, the docs site
+- Version 2: the design is chosen and written down in [design.md](design.md). The foundation (step 2) is done. The docs site (step 3) has its new layout, the pages inside are still old
 
 ## Known problems
 

@@ -1,0 +1,66 @@
+import { Link, Outlet, ScrollRestoration, useLocation } from "react-router-dom";
+import { Footer } from "./Footer";
+import { Header } from "./Header";
+import { PageLinks } from "./PageLinks";
+import { PhoneMenu } from "./PhoneMenu";
+import { pages } from "./pages";
+
+export function DocsLayout() {
+  const { pathname } = useLocation();
+  const index = pages.findIndex((page) => page.path === pathname);
+  const previous = pages[index - 1];
+  const next = index >= 0 ? pages[index + 1] : undefined;
+
+  return (
+    <>
+      <a
+        href="#content"
+        className="fixed top-3 left-3 z-30 rounded-lg bg-foreground px-4 py-2 font-medium text-background not-focus:sr-only"
+      >
+        Skip to content
+      </a>
+      <Header />
+      <PhoneMenu />
+      <div className="mx-auto grid max-w-[1240px] gap-9 px-4 pt-5 md:grid-cols-[184px_minmax(0,1fr)] md:px-6 md:pt-[30px] lg:gap-14">
+        <nav
+          aria-label="Documentation"
+          className="hide-scrollbar sticky top-[92px] max-h-[calc(100vh-110px)] self-start overflow-y-auto pl-2.5 text-[14.5px] max-md:hidden"
+        >
+          <PageLinks />
+        </nav>
+        <main id="content" tabIndex={-1} className="max-w-[820px] min-w-0">
+          <Outlet />
+          <nav
+            aria-label="Previous and next page"
+            className="mt-15 grid grid-cols-2 gap-3.5"
+          >
+            {previous && <PageLink label="Previous" page={previous} />}
+            {next && <PageLink label="Next" page={next} />}
+          </nav>
+        </main>
+      </div>
+      <Footer />
+      <ScrollRestoration />
+    </>
+  );
+}
+
+function PageLink({
+  label,
+  page,
+}: {
+  label: "Previous" | "Next";
+  page: (typeof pages)[number];
+}) {
+  return (
+    <Link
+      to={page.path}
+      className={`rounded-xl border px-[18px] py-[15px] font-semibold hover:bg-sunk ${label === "Next" ? "col-start-2 text-right" : ""}`}
+    >
+      <small className="block text-sm font-normal text-muted-foreground">
+        {label}
+      </small>
+      {page.title}
+    </Link>
+  );
+}

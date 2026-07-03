@@ -21,7 +21,8 @@ The site must build after every step. Until step 4 is finished, old and new comp
 
 ## 3. Docs site
 
-- [ ] New layout: header, sidebar, component page, menu on phones
+- [x] New layout: header, sidebar, menu on phones
+- [ ] New component page, with "On this page"
 - [ ] Search with Ctrl + K
 - [ ] Live options that change the code, and the file people get
 - [ ] "Copy for AI" on every page

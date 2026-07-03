@@ -76,6 +76,23 @@
   --color-ring: var(--ring);
 }
 
+/* Only for this site, not part of the theme. */
+:root {
+  --sunk: #f6f6f7;
+  --hair: #00000012;
+}
+
+.dark {
+  color-scheme: dark;
+  --sunk: #0b0b0d;
+  --hair: #ffffff12;
+}
+
+@theme inline {
+  --color-sunk: var(--sunk);
+  --color-hair: var(--hair);
+}
+
 /* The "Design system" page builds these class names in code. It goes with the new docs site. */
 @source inline("{bg,text}-{primary,neutral,success,warning,error,info,accent}-{50,{100..900..100}}");
 
@@ -210,8 +227,16 @@
     cursor: pointer;
   }
 
+  html {
+    scroll-padding-top: 84px;
+  }
+
   body {
-    @apply bg-background text-foreground;
+    @apply bg-background text-foreground antialiased;
+  }
+
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-foreground;
   }
 }
 

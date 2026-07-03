@@ -4,6 +4,13 @@
     <meta charset="UTF-8" />
     <link rel="icon" type="image/x-icon" href="/rimx.ico" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script>
+      // Set the colours before the page shows, so it doesn't flash white in dark mode
+      const theme = localStorage.getItem("theme");
+      const dark = matchMedia("(prefers-color-scheme: dark)").matches;
+      if (theme ? theme === "dark" : dark)
+        document.documentElement.classList.add("dark");
+    </script>
     <title>RiMX UI</title>
   </head>
 

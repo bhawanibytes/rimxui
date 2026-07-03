@@ -9,7 +9,7 @@ import { ToastPage } from "@/components/showcase/ToastPage";
 import { DesignSystemShowcase } from "@/components/showcase/DesignSystemShowcasePage";
 import ListPage from "@/components/showcase/ListPage";
 import ShadowShowcase from "@/components/showcase/ShadowShowcase";
-import { ShowcaseLayout } from "@/components/showcase/ShowcaseLayout";
+import { DocsLayout } from "@/site/DocsLayout";
 import { TypographyPreview } from "@/components/showcase/TypographyPage";
 import { CHILD_ROUTES, ROUTES } from "./routes";
 import BreadcrumbsPage from "@/components/showcase/BreadcrumpPage";
@@ -46,7 +46,7 @@ export const ROUTE_COMPONENTS: Array<RouteObject> = [
   },
   {
     path: ROUTES.docs,
-    element: <ShowcaseLayout />,
+    element: <DocsLayout />,
     children: [
       {
         index: true,
