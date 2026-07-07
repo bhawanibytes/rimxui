@@ -56,18 +56,17 @@
     },
     {
       "name": "button",
-      "type": "registry:component",
-      "dependencies": ["lucide-react", "tailwind-merge", "clsx"],
-      "title": "button",
-      "description": "This is the button we used in most of the work",
+      "type": "registry:ui",
+      "title": "Button",
+      "description": "Starts an action. Five looks, three sizes, and a loading state.",
+      "author": "The RimxUi Team",
+      "dependencies": ["class-variance-authority", "lucide-react"],
       "files": [
         {
-          "path": "src/components/ui/Button.tsx",
-          "type": "registry:component",
-          "target": "src/components/ui/Button.tsx"
+          "path": "src/components/ui/button.tsx",
+          "type": "registry:ui"
         }
-      ],
-      "author": "The RimxUi Team"
+      ]
     },
     {
       "name": "morphed-button",

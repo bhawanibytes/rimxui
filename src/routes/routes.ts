@@ -3,7 +3,7 @@ export const CHILD_ROUTES = {
     components: "components",
     designSystem: "design-system",
     typography: "typography",
-    buttons: "buttons",
+    buttons: "button",
     cards: "cards",
     layout: "layout",
     lists: "lists",
@@ -35,7 +35,6 @@ export const CHILD_ROUTES = {
 
 export const ROUTES = {
   home: "/",
-  dump: "/dump",
   showcase: "/showcase",
   docs: "/docs",
   installation: "/docs/installation",

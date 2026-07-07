@@ -27,8 +27,9 @@ Nothing outside the roadmap gets built. A new idea goes under "Later" in the roa
 ## Layout
 
 - `src/components/`: the components people install
-- `src/components/showcase/`: one docs page per component
+- `src/components/showcase/`: the old docs pages. Each goes when its new page is done
 - `src/site/`: header, menus and layout of the docs. `pages.ts` lists all docs pages
+- `src/docs/`: one folder per new component page, with its examples
 - `src/pages/`: the home page
 - `src/routes/`: the addresses of all pages
 - `registry.json`: the list of components people can install

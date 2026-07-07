@@ -9,7 +9,7 @@ import {
 import { Link } from "react-router-dom";
 import { Card, CardContent } from "../../components/Cards/Card";
 import { Typography } from "../../components/Typography/Typography";
-import Button from "../../components/ui/Button";
+import { Button } from "@/components/ui/button";
 import { ROUTES } from "../../routes/routes";
 import { PreviewPageContainer } from "./common";
 
@@ -71,10 +71,10 @@ const IntroductionPage = () => {
         </Typography>
         <div className="flex gap-4">
           <Link to={ROUTES.docs}>
-            <Button variant="default" label="Documentation" />
+            <Button>Documentation</Button>
           </Link>
           <Link to="https://github.com/bhawanibytes/rimxui">
-            <Button variant="outline" label="GitHub" />
+            <Button variant="outline">GitHub</Button>
           </Link>
         </div>
       </section>

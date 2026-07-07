@@ -1,5 +1,6 @@
-@import url("https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400..700&family=Geist+Mono:wght@400..600&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400..700&family=Geist:wght@400..700&family=Figtree:wght@400..700&family=JetBrains+Mono:wght@400..700&family=Geist+Mono:wght@400..600&display=swap");
 @import "tailwindcss" source(".");
+@import "./site/themes.css";
 
 @custom-variant dark (&:where(.dark, .dark *));
 
@@ -80,17 +81,29 @@
 :root {
   --sunk: #f6f6f7;
   --hair: #00000012;
+  --good: #15804f;
+  --switch-off: #cfcfd6;
+  --code-keyword: #8b2fc9;
+  --code-text: #0b7a53;
+  --code-name: #1c5fd1;
 }
 
 .dark {
   color-scheme: dark;
   --sunk: #0b0b0d;
   --hair: #ffffff12;
+  --good: #4fd394;
+  --switch-off: #3b3b43;
+  --code-keyword: #d2a8ff;
+  --code-text: #8be0b4;
+  --code-name: #8fbaff;
 }
 
 @theme inline {
   --color-sunk: var(--sunk);
   --color-hair: var(--hair);
+  --color-good: var(--good);
+  --color-switch-off: var(--switch-off);
 }
 
 /* The "Design system" page builds these class names in code. It goes with the new docs site. */
@@ -228,7 +241,7 @@
   }
 
   html {
-    scroll-padding-top: 84px;
+    @apply scroll-pt-[125px] md:scroll-pt-[84px];
   }
 
   body {
@@ -242,4 +255,23 @@
 
 @utility hide-scrollbar {
   scrollbar-width: none;
+}
+
+/* Colours of the code examples */
+.token.keyword {
+  color: var(--code-keyword);
+}
+
+.token.string,
+.token.attr-value {
+  color: var(--code-text);
+}
+
+.token.class-name,
+.code-type {
+  color: var(--code-name);
+}
+
+.token.comment {
+  color: var(--muted-foreground);
 }

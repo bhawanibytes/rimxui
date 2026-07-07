@@ -1,0 +1,78 @@
+import type { ReactNode } from "react";
+import { CodeXml } from "lucide-react";
+import { InstallCommand } from "./InstallCommand";
+import { OnThisPage } from "./OnThisPage";
+
+type DocPageProps = {
+  title: string;
+  lead: string;
+  /** Name in registry.json, which is also the file name. */
+  name: string;
+  /** Who built the first version. */
+  author?: { name: string; github: string };
+  children: ReactNode;
+};
+
+/** The page of one component. */
+export function DocPage({ title, lead, name, author, children }: DocPageProps) {
+  return (
+    <div className="grid gap-14 lg:grid-cols-[minmax(0,1fr)_148px]">
+      <article className="min-w-0">
+        <div className="flex flex-wrap items-center justify-between gap-x-4 gap-y-2">
+          <h1 className="text-[40px] leading-[1.05] font-semibold tracking-[-0.045em]">
+            {title}
+          </h1>
+          <a
+            href={`https://github.com/bhawanibytes/rimxui/blob/main/src/components/ui/${name}.tsx`}
+            className="flex h-8.5 items-center gap-1.5 rounded-lg border px-3 text-sm font-medium hover:bg-sunk"
+          >
+            <CodeXml className="size-4" />
+            Source
+          </a>
+        </div>
+        <p className="mt-2 max-w-[38em] text-lg text-muted-foreground">
+          {lead}
+        </p>
+        <InstallCommand name={name} />
+        {children}
+        {author && (
+          <p className="mt-13 text-[15px] text-muted-foreground">
+            First version by{" "}
+            <a
+              href={`https://github.com/${author.github}`}
+              className="font-medium text-foreground underline decoration-border underline-offset-3"
+            >
+              {author.name}
+            </a>
+          </p>
+        )}
+      </article>
+      <OnThisPage />
+    </div>
+  );
+}
+
+export function Section({
+  title,
+  intro,
+  children,
+}: {
+  title: string;
+  intro: string;
+  children: ReactNode;
+}) {
+  return (
+    <section>
+      <h2
+        id={title.toLowerCase().replace(/ /g, "-")}
+        className="mt-14 text-2xl font-semibold tracking-tight"
+      >
+        {title}
+      </h2>
+      <p className="mt-1.5 mb-[18px] max-w-[42em] text-muted-foreground">
+        {intro}
+      </p>
+      {children}
+    </section>
+  );
+}

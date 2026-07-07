@@ -1,0 +1,59 @@
+/* The themes people can try. They only change what is inside a .preview.
+   The first one, Iris, is the normal theme in index.css. */
+.preview {
+  font-family: var(--preview-font, var(--font-sans));
+}
+
+[data-theme="mono"] .preview {
+  --primary: #141416;
+  --primary-foreground: #ffffff;
+  --accent: #ececef;
+  --accent-foreground: #141416;
+  --ring: #141416;
+  --radius: 7px;
+  --preview-font: Geist, sans-serif;
+}
+
+.dark[data-theme="mono"] .preview {
+  --primary: #f2f2f4;
+  --primary-foreground: #111113;
+  --accent: #2a2a30;
+  --accent-foreground: #f2f2f4;
+  --ring: #f2f2f4;
+}
+
+[data-theme="coral"] .preview {
+  --primary: #cf3b25;
+  --primary-foreground: #ffffff;
+  --accent: #ffe9e4;
+  --accent-foreground: #ab2e1b;
+  --ring: #cf3b25;
+  --radius: 18px;
+  --preview-font: Figtree, sans-serif;
+}
+
+.dark[data-theme="coral"] .preview {
+  --primary: #ff8370;
+  --primary-foreground: #2b0a04;
+  --accent: #46201a;
+  --accent-foreground: #ffa898;
+  --ring: #ff8370;
+}
+
+[data-theme="moss"] .preview {
+  --primary: #1b7447;
+  --primary-foreground: #ffffff;
+  --accent: #e1f4e9;
+  --accent-foreground: #145c37;
+  --ring: #1b7447;
+  --radius: 2px;
+  --preview-font: "JetBrains Mono", monospace;
+}
+
+.dark[data-theme="moss"] .preview {
+  --primary: #6be3a2;
+  --primary-foreground: #05190e;
+  --accent: #123524;
+  --accent-foreground: #92ecbb;
+  --ring: #6be3a2;
+}

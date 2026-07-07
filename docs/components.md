@@ -20,13 +20,19 @@ npx shadcn@latest add https://rimxui.vercel.app/registry/button.json
 
 This needs a project where `npx shadcn@latest init` was run once. The RiMX look is optional and installs the same way, with `theme.json`. It replaces the colours of the project.
 
+## Adding a page
+
+1. `src/docs/<name>/page.tsx`: the page, made from the parts in `src/site/`. Copy Button's page to start.
+2. One file per example next to it. The page shows the file and its code (`?raw`), so they can't differ.
+3. Add the page to `src/routes/` and `src/site/pages.ts`.
+
 ## List
 
 "Today" is version 1. A component is "done" when it follows all rules and its docs page is new.
 
 | Component                | Version 2                           | State   |
 | ------------------------ | ----------------------------------- | ------- |
-| Button                   | keep                                | planned |
+| Button                   | keep                                | done    |
 | Input                    | keep                                | planned |
 | Textarea                 | keep                                | planned |
 | Label                    | keep                                | planned |

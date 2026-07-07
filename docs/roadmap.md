@@ -22,13 +22,13 @@ The site must build after every step. Until step 4 is finished, old and new comp
 ## 3. Docs site
 
 - [x] New layout: header, sidebar, menu on phones
-- [ ] New component page, with "On this page"
+- [x] New component page, with "On this page". Button is the first one
 - [ ] Search with Ctrl + K
-- [ ] Live options that change the code, and the file people get
+- [x] Live options that change the code, and the file people get
 - [ ] "Copy for AI" on every page
-- [ ] Each example is one file, used for both the preview and the code
+- [x] Each example is one file, used for both the preview and the code
 - [ ] Load each page only when it is opened, and colour only the languages we use
-- [ ] A title for each page, and a "Page not found" page. Remove `/dump`
+- [ ] A title for each page, and a "Page not found" page
 
 ## 4. Components
 

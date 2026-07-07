@@ -1,8 +1,8 @@
 import { type RouteObject } from "react-router-dom";
-import { Dump, Home } from "@pages";
+import { Home } from "@pages";
 import NavbarPage from "@/components/showcase/NavbarPage";
 import PaginationPage from "@/components/showcase/PaginationPage";
-import ButtonPage from "@/components/showcase/ButtonPage";
+import ButtonPage from "@/docs/button/page";
 import { CardPage } from "@/components/showcase/CardPage";
 import { ModalPage } from "@/components/showcase/ModalPage";
 import { ToastPage } from "@/components/showcase/ToastPage";
@@ -39,10 +39,6 @@ export const ROUTE_COMPONENTS: Array<RouteObject> = [
   {
     path: ROUTES.home,
     element: <Home />,
-  },
-  {
-    path: ROUTES.dump,
-    element: <Dump />,
   },
   {
     path: ROUTES.docs,

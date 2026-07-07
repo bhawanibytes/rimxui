@@ -8,10 +8,10 @@ import Spotlight from "./Spotlight";
 import { AnimationBalls } from "./AnimationBalls";
 import { CliTabs } from "../../components/CliTabs/CliTab";
 
-const usageCode = `import Button from "@/components/ui/Button";
+const usageCode = `import { Button } from "@/components/ui/button";
 
 function App() {
-  return <Button label="Sign in" />;
+  return <Button>Sign in</Button>;
 }`;
 
 const GetStartedSection: React.FC = () => {

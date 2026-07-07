@@ -28,11 +28,11 @@ export function DocsLayout() {
         >
           <PageLinks />
         </nav>
-        <main id="content" tabIndex={-1} className="max-w-[820px] min-w-0">
+        <main id="content" tabIndex={-1} className="min-w-0">
           <Outlet />
           <nav
             aria-label="Previous and next page"
-            className="mt-15 grid grid-cols-2 gap-3.5"
+            className="mt-15 grid grid-cols-2 gap-3.5 lg:mr-[204px]"
           >
             {previous && <PageLink label="Previous" page={previous} />}
             {next && <PageLink label="Next" page={next} />}

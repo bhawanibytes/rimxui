@@ -1,7 +1,7 @@
 import { Label } from "../Label/Label";
 import { Input } from "../Input/Input";
 import PreviewWrapper from "../PreviewWrapper";
-import Button from "../ui/Button";
+import { Button } from "@/components/ui/button";
 import { CliTabs } from "../CliTabs/CliTab";
 import {
   PreviewPageContainer,
@@ -67,7 +67,7 @@ const InputPage = () => {
                   className="mb-4"
                 />
               </div>
-              <Button label="Signup" className="text-white" />
+              <Button>Sign up</Button>
             </form>
           }
           code={`
@@ -80,7 +80,7 @@ const InputPage = () => {
     <Label>Password</Label>
     <Input type="password" placeholder="Enter your password" className="mb-4" />
   </div>
-  <Button label="Signup" className="text-white" />
+  <Button>Sign up</Button>
 </form>
 `}
         />

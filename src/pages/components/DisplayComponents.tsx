@@ -3,7 +3,7 @@ import { motion, AnimatePresence } from "framer-motion";
 import { Play, PauseCircle, ChevronLeft, ChevronRight } from "lucide-react";
 import SyntaxHighlighter from "react-syntax-highlighter";
 import { atomOneDark } from "react-syntax-highlighter/dist/esm/styles/hljs";
-import Button from "@/components/ui/Button";
+import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardFooter } from "@/components/Cards/Card";
 import { Label } from "@/components/Label/Label";
 import { Input } from "@/components/Input/Input";
@@ -26,21 +26,19 @@ const components = [
       "Versatile button components with multiple variants and states",
     demo: (
       <div className="flex flex-wrap gap-3 items-center justify-center">
-        <Button label="Default" variant="default" />
-        <Button label="Destructive" variant="destructive" />
-        <Button label="Secondary" variant="secondary" />
-        <Button label="Outline" variant="outline" />
-        <Button label="" variant="icon" />
-        <Button label="Search" variant="withIcon" icon="search" />
+        <Button>Default</Button>
+        <Button variant="destructive">Destructive</Button>
+        <Button variant="secondary">Secondary</Button>
+        <Button variant="outline">Outline</Button>
+        <Button loading>Saving</Button>
       </div>
     ),
     code: `// RiMX UI Button Examples
-<Button label="Default" variant="default" />
-<Button label="Destructive" variant="destructive" />
-<Button label="Secondary" variant="secondary" />
-<Button label="Outline" variant="outline" />
-<Button label="" variant="icon" />
-<Button label="Search" variant="withIcon" icon="search" />`,
+<Button>Default</Button>
+<Button variant="destructive">Destructive</Button>
+<Button variant="secondary">Secondary</Button>
+<Button variant="outline">Outline</Button>
+<Button loading>Saving</Button>`,
   },
   {
     name: "Cards",
@@ -111,7 +109,7 @@ const components = [
           />
         </div>
 
-        <Button label="Signup" className="text-white " />
+        <Button>Sign up</Button>
       </form>
     ),
     code: `// RiMX UI Input Examples
@@ -124,7 +122,7 @@ const components = [
         <Label>Password</Label>
         <Input type="password" placeholder="Password" className="mb-4 text-black" />
     </div>
-        <Button label="Signup" className="text-white" />
+        <Button>Sign up</Button>
 </form>`,
   },
   {
