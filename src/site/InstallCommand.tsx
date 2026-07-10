@@ -18,7 +18,10 @@ export function InstallCommand({ name }: { name: string }) {
 
   return (
     <div className="mt-5 flex items-center gap-1 rounded-xl border p-1 pl-3.5">
-      <code className="hide-scrollbar min-w-0 flex-1 overflow-x-auto text-[13px] whitespace-nowrap">
+      <code
+        data-command
+        className="hide-scrollbar min-w-0 flex-1 overflow-x-auto text-[13px] whitespace-nowrap"
+      >
         {command}
       </code>
       <select

@@ -1,5 +1,5 @@
-import { useState } from "react";
 import { Check, Copy } from "lucide-react";
+import { useCopy } from "./useCopy";
 
 export function CopyButton({
   text,
@@ -10,19 +10,12 @@ export function CopyButton({
   label: string;
   className?: string;
 }) {
-  const [copied, setCopied] = useState(false);
-
-  async function copy() {
-    await navigator.clipboard.writeText(text);
-    setCopied(true);
-    setTimeout(() => setCopied(false), 1500);
-  }
-
+  const { copied, copy } = useCopy();
   const Icon = copied ? Check : Copy;
   return (
     <button
       type="button"
-      onClick={copy}
+      onClick={() => copy(text)}
       aria-label={copied ? "Copied" : label}
       className={`grid size-8 shrink-0 place-items-center rounded-lg bg-sunk hover:text-muted-foreground ${className}`}
     >

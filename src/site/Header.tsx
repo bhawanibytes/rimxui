@@ -1,11 +1,13 @@
-import { Contrast } from "lucide-react";
+import { Contrast, SearchIcon } from "lucide-react";
 import { Link, NavLink } from "react-router-dom";
 import { useTheme } from "@/components/DarkMode/ThemeProvider";
 import { ROUTES } from "../routes/routes";
 
 const linkClass = "hover:text-foreground aria-[current=page]:text-foreground";
 
-export function Header() {
+const shortcut = /Mac|iPhone|iPad/.test(navigator.platform) ? "⌘ K" : "Ctrl K";
+
+export function Header({ onSearch }: { onSearch: () => void }) {
   const { toggleTheme } = useTheme();
 
   return (
@@ -35,6 +37,17 @@ export function Header() {
             GitHub
           </a>
         </nav>
+        <button
+          type="button"
+          onClick={onSearch}
+          className="flex h-9 w-[210px] items-center gap-2.5 rounded-lg border border-hair bg-sunk pr-2 pl-3 text-sm text-muted-foreground hover:text-foreground max-md:hidden"
+        >
+          <SearchIcon className="size-4" />
+          Search
+          <kbd className="ml-auto rounded-[5px] border px-1.5 font-mono text-xs">
+            {shortcut}
+          </kbd>
+        </button>
         <button
           type="button"
           onClick={toggleTheme}

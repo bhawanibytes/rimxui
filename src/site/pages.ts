@@ -1,14 +1,23 @@
 import { ROUTES } from "../routes/routes";
 
-type Page = { title: string; path: string };
+type Page = {
+  title: string;
+  path: string;
+  /** Other words people search for */
+  also?: string;
+};
 
-/** All docs pages, in reading order. The menus and Previous/Next use this list. */
+/** All docs pages, in reading order. The sidebar, the search and Previous/Next use this list. */
 export const pageGroups: { title: string; pages: Page[] }[] = [
   {
     title: "Start here",
     pages: [
       { title: "Introduction", path: ROUTES.docs },
-      { title: "Installation", path: ROUTES.installation },
+      {
+        title: "Installation",
+        path: ROUTES.installation,
+        also: "setup get started",
+      },
       { title: "All components", path: ROUTES.componentsOverview },
     ],
   },
@@ -16,35 +25,55 @@ export const pageGroups: { title: string; pages: Page[] }[] = [
     title: "Forms",
     pages: [
       { title: "Button", path: ROUTES.buttonsDocs },
-      { title: "Input", path: ROUTES.inputDocs },
-      { title: "Textarea", path: ROUTES.textareaDocs },
+      { title: "Input", path: ROUTES.inputDocs, also: "text field form" },
+      { title: "Textarea", path: ROUTES.textareaDocs, also: "text field form" },
       { title: "Label", path: ROUTES.labelDocs },
-      { title: "Checkbox", path: ROUTES.checkboxDocs },
-      { title: "Radio button", path: ROUTES.radioButtonDocs },
-      { title: "Toggle", path: ROUTES.toggleDocs },
-      { title: "Select", path: ROUTES.selectDocs },
-      { title: "OTP input", path: ROUTES.otpDocs },
+      { title: "Checkbox", path: ROUTES.checkboxDocs, also: "tick form" },
+      {
+        title: "Radio button",
+        path: ROUTES.radioButtonDocs,
+        also: "radio group form",
+      },
+      { title: "Toggle", path: ROUTES.toggleDocs, also: "switch" },
+      { title: "Select", path: ROUTES.selectDocs, also: "dropdown" },
+      {
+        title: "OTP input",
+        path: ROUTES.otpDocs,
+        also: "code pin verification",
+      },
     ],
   },
   {
     title: "Content",
     pages: [
       { title: "Card", path: ROUTES.cardsDocs },
-      { title: "Accordion", path: ROUTES.accordionDocs },
-      { title: "Chips", path: ROUTES.chipsDocs },
-      { title: "Skeleton", path: ROUTES.skeletonDocs },
+      { title: "Accordion", path: ROUTES.accordionDocs, also: "faq collapse" },
+      { title: "Chips", path: ROUTES.chipsDocs, also: "tag badge" },
+      {
+        title: "Skeleton",
+        path: ROUTES.skeletonDocs,
+        also: "loading placeholder",
+      },
       { title: "Breadcrumbs", path: ROUTES.BreadcrumbsPage },
       { title: "Pagination", path: ROUTES.PaginationPage },
-      { title: "CLI tabs", path: ROUTES.cliDocs },
+      { title: "CLI tabs", path: ROUTES.cliDocs, also: "command terminal" },
     ],
   },
   {
     title: "Overlays and motion",
     pages: [
-      { title: "Modal", path: ROUTES.modalsDocs },
-      { title: "Toast", path: ROUTES.toastsDocs },
-      { title: "Morphed button", path: ROUTES.morphedDocs },
-      { title: "Dark mode", path: ROUTES.darkModeDocs },
+      { title: "Modal", path: ROUTES.modalsDocs, also: "dialog popup" },
+      {
+        title: "Toast",
+        path: ROUTES.toastsDocs,
+        also: "notification message alert",
+      },
+      { title: "Morphed button", path: ROUTES.morphedDocs, also: "animation" },
+      {
+        title: "Dark mode",
+        path: ROUTES.darkModeDocs,
+        also: "theme toggle light",
+      },
     ],
   },
   {

@@ -1,5 +1,6 @@
 import type { ReactNode } from "react";
 import { CodeXml } from "lucide-react";
+import { CopyForAI } from "./CopyForAI";
 import { InstallCommand } from "./InstallCommand";
 import { OnThisPage } from "./OnThisPage";
 
@@ -22,13 +23,16 @@ export function DocPage({ title, lead, name, author, children }: DocPageProps) {
           <h1 className="text-[40px] leading-[1.05] font-semibold tracking-[-0.045em]">
             {title}
           </h1>
-          <a
-            href={`https://github.com/bhawanibytes/rimxui/blob/main/src/components/ui/${name}.tsx`}
-            className="flex h-8.5 items-center gap-1.5 rounded-lg border px-3 text-sm font-medium hover:bg-sunk"
-          >
-            <CodeXml className="size-4" />
-            Source
-          </a>
+          <div className="flex gap-1.5">
+            <CopyForAI />{" "}
+            <a
+              href={`https://github.com/bhawanibytes/rimxui/blob/main/src/components/ui/${name}.tsx`}
+              className="flex h-8.5 items-center gap-1.5 rounded-lg border px-3 text-sm font-medium hover:bg-sunk"
+            >
+              <CodeXml className="size-4" />
+              Source
+            </a>
+          </div>
         </div>
         <p className="mt-2 max-w-[38em] text-lg text-muted-foreground">
           {lead}
@@ -36,7 +40,7 @@ export function DocPage({ title, lead, name, author, children }: DocPageProps) {
         <InstallCommand name={name} />
         {children}
         {author && (
-          <p className="mt-13 text-[15px] text-muted-foreground">
+          <p data-skip className="mt-13 text-[15px] text-muted-foreground">
             First version by{" "}
             <a
               href={`https://github.com/${author.github}`}

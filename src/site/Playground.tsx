@@ -126,7 +126,14 @@ export function Playground<const O extends Options>({
         />
       </div>
       <div className="max-h-[420px] overflow-auto px-[18px] pt-1 pb-[18px]">
-        <Code>{code}</Code>
+        <div hidden={showSource}>
+          <h3 className="sr-only">Usage</h3>
+          <Code>{usage(props)}</Code>
+        </div>
+        <div hidden={!showSource}>
+          <h3 className="sr-only">The file you get</h3>
+          <Code>{source}</Code>
+        </div>
       </div>
     </div>
   );

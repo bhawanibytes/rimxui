@@ -23,9 +23,9 @@ The site must build after every step. Until step 4 is finished, old and new comp
 
 - [x] New layout: header, sidebar, menu on phones
 - [x] New component page, with "On this page". Button is the first one
-- [ ] Search with Ctrl + K
+- [x] Search with Ctrl + K
 - [x] Live options that change the code, and the file people get
-- [ ] "Copy for AI" on every page
+- [x] "Copy for AI" on every new page
 - [x] Each example is one file, used for both the preview and the code
 - [ ] Load each page only when it is opened, and colour only the languages we use
 - [ ] A title for each page, and a "Page not found" page

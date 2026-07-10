@@ -1,13 +1,29 @@
+import { useEffect, useRef } from "react";
+import { ChevronDown } from "lucide-react";
 import { Link, Outlet, ScrollRestoration, useLocation } from "react-router-dom";
 import { Footer } from "./Footer";
 import { Header } from "./Header";
 import { PageLinks } from "./PageLinks";
-import { PhoneMenu } from "./PhoneMenu";
+import { Search } from "./Search";
 import { pages } from "./pages";
 
 export function DocsLayout() {
   const { pathname } = useLocation();
   const index = pages.findIndex((page) => page.path === pathname);
+  const search = useRef<HTMLDialogElement>(null);
+  const openSearch = () => search.current?.showModal();
+
+  useEffect(() => {
+    function onKeyDown(event: KeyboardEvent) {
+      if ((event.ctrlKey || event.metaKey) && event.key === "k") {
+        event.preventDefault();
+        search.current?.showModal();
+      }
+    }
+    addEventListener("keydown", onKeyDown);
+    return () => removeEventListener("keydown", onKeyDown);
+  }, []);
+
   const previous = pages[index - 1];
   const next = index >= 0 ? pages[index + 1] : undefined;
 
@@ -19,8 +35,20 @@ export function DocsLayout() {
       >
         Skip to content
       </a>
-      <Header />
-      <PhoneMenu />
+      <Header onSearch={openSearch} />
+      <button
+        type="button"
+        onClick={() => {
+          openSearch();
+          // Not the text field, so the keyboard doesn't cover the list
+          search.current?.focus();
+        }}
+        className="sticky top-[62px] z-10 flex h-11 w-full items-center justify-between border-y border-hair bg-background px-4 text-[15px] font-semibold md:hidden"
+      >
+        {pages[index]?.title ?? "All pages"}
+        <ChevronDown className="size-[18px]" />
+      </button>
+      <Search ref={search} />
       <div className="mx-auto grid max-w-[1240px] gap-9 px-4 pt-5 md:grid-cols-[184px_minmax(0,1fr)] md:px-6 md:pt-[30px] lg:gap-14">
         <nav
           aria-label="Documentation"
