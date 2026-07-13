@@ -1,7 +1,4 @@
-import SyntaxHighlighter from "react-syntax-highlighter/dist/esm/prism-light";
-import tsx from "react-syntax-highlighter/dist/esm/languages/prism/tsx";
-
-SyntaxHighlighter.registerLanguage("tsx", tsx);
+import { SyntaxHighlighter } from "./highlighter";
 
 /** Coloured code. The colours are in index.css. */
 export function Code({ children }: { children: string }) {

@@ -1580,3 +1580,5 @@ export const TypographyPreview = () => {
     </PreviewPageContainer>
   );
 };
+
+export default TypographyPreview;

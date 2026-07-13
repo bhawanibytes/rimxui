@@ -1,176 +1,154 @@
-import { type RouteObject } from "react-router-dom";
-import { Home } from "@pages";
-import NavbarPage from "@/components/showcase/NavbarPage";
-import PaginationPage from "@/components/showcase/PaginationPage";
-import ButtonPage from "@/docs/button/page";
-import { CardPage } from "@/components/showcase/CardPage";
-import { ModalPage } from "@/components/showcase/ModalPage";
-import { ToastPage } from "@/components/showcase/ToastPage";
-import { DesignSystemShowcase } from "@/components/showcase/DesignSystemShowcasePage";
-import ListPage from "@/components/showcase/ListPage";
-import ShadowShowcase from "@/components/showcase/ShadowShowcase";
+import type { ComponentType } from "react";
+import type { RouteObject } from "react-router-dom";
 import { DocsLayout } from "@/site/DocsLayout";
-import { TypographyPreview } from "@/components/showcase/TypographyPage";
+import { ErrorPage } from "@/site/ErrorPage";
 import { CHILD_ROUTES, ROUTES } from "./routes";
-import BreadcrumbsPage from "@/components/showcase/BreadcrumpPage";
-import SidebarPage from "@/components/showcase/SidebarPage";
-import SkeletonPage from "@/components/showcase/SkeletonPage";
-import ChipsPage from "@/components/showcase/ChipsPage";
-import AccordionPage from "@/components/showcase/AccordionPage";
-import CounterPage from "@/components/showcase/CounterPage";
-import DarkMode from "@/components/showcase/DarkMode";
-import NotificationPage from "@/components/showcase/NotificationPage";
-import LabelPage from "@/components/showcase/LabelPage";
-import InputPage from "@/components/showcase/InputPage";
-import TextAreaPage from "@/components/showcase/TextAreaPage";
-import TogglePage from "@/components/showcase/TogglePage";
-import RadioButtonPage from "@/components/showcase/RadioButtonPage";
-import CheckboxPage from "@/components/showcase/CheckboxPage";
-import SelectPage from "@/components/showcase/SelectPage";
-import MorphedButton from "@/components/showcase/MorphedButton";
-import OTPPage from "@/components/showcase/OtpPage";
-import CliTabPage from "@/components/showcase/CliTabPage";
-import { LayoutPreview } from "@/components/showcase/LayoutPage";
-import IntroductionPage from "@/components/showcase/IntroductionPage";
-import ComponentsPage from "@/components/showcase/ComponentsPage";
-import Installation from "@/components/Installation/Installation";
 
-export const ROUTE_COMPONENTS: Array<RouteObject> = [
+/** A page whose code only loads when someone opens it. */
+function page(
+  path: string,
+  load: () => Promise<{ default: ComponentType }>,
+): RouteObject {
+  return { path, lazy: async () => ({ Component: (await load()).default }) };
+}
+
+export const ROUTE_COMPONENTS: RouteObject[] = [
   {
-    path: ROUTES.home,
-    element: <Home />,
-  },
-  {
-    path: ROUTES.docs,
-    element: <DocsLayout />,
+    ErrorBoundary: ErrorPage,
+    // Shown while the code of the first page loads
+    HydrateFallback: () => null,
     children: [
+      page(ROUTES.home, () => import("@/pages/HomePage")),
       {
-        index: true,
-        element: <IntroductionPage />,
-      },
-      {
-        path: ROUTES.installation,
-        element: <Installation />,
-      },
-      {
-        path: ROUTES.componentsOverview,
-        element: <ComponentsPage />,
-      },
-      {
-        path: CHILD_ROUTES.docs.navbarpage,
-        element: <NavbarPage />,
-      },
-      {
-        path: CHILD_ROUTES.docs.sidebarpage,
-        element: <SidebarPage />,
-      },
-      {
-        path: CHILD_ROUTES.docs.paginationpage,
-        element: <PaginationPage />,
-      },
-      {
-        path: CHILD_ROUTES.docs.designSystem,
-        element: <DesignSystemShowcase />,
-      },
-      {
-        path: CHILD_ROUTES.docs.typography,
-        element: <TypographyPreview />,
-      },
-      {
-        path: CHILD_ROUTES.docs.buttons,
-        element: <ButtonPage />,
-      },
-      {
-        path: CHILD_ROUTES.docs.cards,
-        element: <CardPage />,
-      },
-      {
-        path: CHILD_ROUTES.docs.lists,
-        element: <ListPage />,
-      },
-      {
-        path: CHILD_ROUTES.docs.layout,
-        element: <LayoutPreview />,
-      },
-      {
-        path: CHILD_ROUTES.docs.shadows,
-        element: <ShadowShowcase />,
-      },
-      {
-        path: CHILD_ROUTES.docs.modals,
-        element: <ModalPage />,
-      },
-      {
-        path: CHILD_ROUTES.docs.toasts,
-        element: <ToastPage />,
-      },
-      {
-        path: CHILD_ROUTES.docs.breadcrumpspage,
-        element: <BreadcrumbsPage />,
-      },
-      {
-        path: CHILD_ROUTES.docs.skeleton,
-        element: <SkeletonPage />,
-      },
-      {
-        path: CHILD_ROUTES.docs.chips,
-        element: <ChipsPage />,
-      },
-      {
-        path: CHILD_ROUTES.docs.accordion,
-        element: <AccordionPage />,
-      },
-      {
-        path: CHILD_ROUTES.docs.counter,
-        element: <CounterPage />,
-      },
-      {
-        path: CHILD_ROUTES.docs.darkMode,
-        element: <DarkMode />,
-      },
-      {
-        path: CHILD_ROUTES.docs.notification,
-        element: <NotificationPage />,
-      },
-      {
-        path: CHILD_ROUTES.docs.label,
-        element: <LabelPage />,
-      },
-      {
-        path: CHILD_ROUTES.docs.input,
-        element: <InputPage />,
-      },
-      {
-        path: CHILD_ROUTES.docs.textarea,
-        element: <TextAreaPage />,
-      },
-      {
-        path: CHILD_ROUTES.docs.toggle,
-        element: <TogglePage />,
-      },
-      {
-        path: CHILD_ROUTES.docs.radioButton,
-        element: <RadioButtonPage />,
-      },
-      {
-        path: CHILD_ROUTES.docs.checkbox,
-        element: <CheckboxPage />,
-      },
-      {
-        path: CHILD_ROUTES.docs.select,
-        element: <SelectPage />,
-      },
-      {
-        path: CHILD_ROUTES.docs.morphed,
-        element: <MorphedButton />,
-      },
-      {
-        path: CHILD_ROUTES.docs.otp,
-        element: <OTPPage />,
-      },
-      {
-        path: CHILD_ROUTES.docs.cli,
-        element: <CliTabPage />,
+        path: ROUTES.docs,
+        Component: DocsLayout,
+        children: [
+          page(
+            ROUTES.docs,
+            () => import("@/components/showcase/IntroductionPage"),
+          ),
+          page(
+            ROUTES.installation,
+            () => import("@/components/Installation/Installation"),
+          ),
+          page(
+            ROUTES.componentsOverview,
+            () => import("@/components/showcase/ComponentsPage"),
+          ),
+          page(
+            CHILD_ROUTES.docs.navbarpage,
+            () => import("@/components/showcase/NavbarPage"),
+          ),
+          page(
+            CHILD_ROUTES.docs.sidebarpage,
+            () => import("@/components/showcase/SidebarPage"),
+          ),
+          page(
+            CHILD_ROUTES.docs.paginationpage,
+            () => import("@/components/showcase/PaginationPage"),
+          ),
+          page(
+            CHILD_ROUTES.docs.designSystem,
+            () => import("@/components/showcase/DesignSystemShowcasePage"),
+          ),
+          page(
+            CHILD_ROUTES.docs.typography,
+            () => import("@/components/showcase/TypographyPage"),
+          ),
+          page(CHILD_ROUTES.docs.buttons, () => import("@/docs/button/page")),
+          page(
+            CHILD_ROUTES.docs.cards,
+            () => import("@/components/showcase/CardPage"),
+          ),
+          page(
+            CHILD_ROUTES.docs.lists,
+            () => import("@/components/showcase/ListPage"),
+          ),
+          page(
+            CHILD_ROUTES.docs.layout,
+            () => import("@/components/showcase/LayoutPage"),
+          ),
+          page(
+            CHILD_ROUTES.docs.shadows,
+            () => import("@/components/showcase/ShadowShowcase"),
+          ),
+          page(
+            CHILD_ROUTES.docs.modals,
+            () => import("@/components/showcase/ModalPage"),
+          ),
+          page(
+            CHILD_ROUTES.docs.toasts,
+            () => import("@/components/showcase/ToastPage"),
+          ),
+          page(
+            CHILD_ROUTES.docs.breadcrumpspage,
+            () => import("@/components/showcase/BreadcrumpPage"),
+          ),
+          page(
+            CHILD_ROUTES.docs.skeleton,
+            () => import("@/components/showcase/SkeletonPage"),
+          ),
+          page(
+            CHILD_ROUTES.docs.chips,
+            () => import("@/components/showcase/ChipsPage"),
+          ),
+          page(
+            CHILD_ROUTES.docs.accordion,
+            () => import("@/components/showcase/AccordionPage"),
+          ),
+          page(
+            CHILD_ROUTES.docs.counter,
+            () => import("@/components/showcase/CounterPage"),
+          ),
+          page(
+            CHILD_ROUTES.docs.darkMode,
+            () => import("@/components/showcase/DarkMode"),
+          ),
+          page(
+            CHILD_ROUTES.docs.notification,
+            () => import("@/components/showcase/NotificationPage"),
+          ),
+          page(
+            CHILD_ROUTES.docs.label,
+            () => import("@/components/showcase/LabelPage"),
+          ),
+          page(
+            CHILD_ROUTES.docs.input,
+            () => import("@/components/showcase/InputPage"),
+          ),
+          page(
+            CHILD_ROUTES.docs.textarea,
+            () => import("@/components/showcase/TextAreaPage"),
+          ),
+          page(
+            CHILD_ROUTES.docs.toggle,
+            () => import("@/components/showcase/TogglePage"),
+          ),
+          page(
+            CHILD_ROUTES.docs.radioButton,
+            () => import("@/components/showcase/RadioButtonPage"),
+          ),
+          page(
+            CHILD_ROUTES.docs.checkbox,
+            () => import("@/components/showcase/CheckboxPage"),
+          ),
+          page(
+            CHILD_ROUTES.docs.select,
+            () => import("@/components/showcase/SelectPage"),
+          ),
+          page(
+            CHILD_ROUTES.docs.morphed,
+            () => import("@/components/showcase/MorphedButton"),
+          ),
+          page(
+            CHILD_ROUTES.docs.otp,
+            () => import("@/components/showcase/OtpPage"),
+          ),
+          page(
+            CHILD_ROUTES.docs.cli,
+            () => import("@/components/showcase/CliTabPage"),
+          ),
+        ],
       },
     ],
   },

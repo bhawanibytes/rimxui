@@ -27,8 +27,8 @@ The site must build after every step. Until step 4 is finished, old and new comp
 - [x] Live options that change the code, and the file people get
 - [x] "Copy for AI" on every new page
 - [x] Each example is one file, used for both the preview and the code
-- [ ] Load each page only when it is opened, and colour only the languages we use
-- [ ] A title for each page, and a "Page not found" page
+- [x] Load each page only when it is opened, and colour only the languages we use
+- [x] A title for each page, and a "Page not found" page
 
 ## 4. Components
 

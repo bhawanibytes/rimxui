@@ -202,3 +202,5 @@ export const ToastPage = () => {
     </PreviewPageContainer>
   );
 };
+
+export default ToastPage;

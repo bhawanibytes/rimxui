@@ -320,3 +320,5 @@ export const CardPage = () => {
     </PreviewPageContainer>
   );
 };
+
+export default CardPage;

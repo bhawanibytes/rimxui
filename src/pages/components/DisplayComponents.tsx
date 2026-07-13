@@ -1,8 +1,8 @@
 import React, { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { Play, PauseCircle, ChevronLeft, ChevronRight } from "lucide-react";
-import SyntaxHighlighter from "react-syntax-highlighter";
-import { atomOneDark } from "react-syntax-highlighter/dist/esm/styles/hljs";
+import { SyntaxHighlighter } from "@/site/highlighter";
+import oneDark from "react-syntax-highlighter/dist/esm/styles/prism/one-dark";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardFooter } from "@/components/Cards/Card";
 import { Label } from "@/components/Label/Label";
@@ -283,7 +283,7 @@ const DisplayComponents: React.FC = () => {
                   {isViewingCode ? (
                     <SyntaxHighlighter
                       language="typescript"
-                      style={atomOneDark}
+                      style={oneDark}
                       className="rounded-lg text-sm"
                       customStyle={{
                         background: "transparent",

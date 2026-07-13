@@ -1,15 +1,24 @@
 import { useEffect, useRef } from "react";
 import { ChevronDown } from "lucide-react";
-import { Link, Outlet, ScrollRestoration, useLocation } from "react-router-dom";
+import {
+  Link,
+  Outlet,
+  ScrollRestoration,
+  useLocation,
+  useNavigation,
+} from "react-router-dom";
 import { Footer } from "./Footer";
 import { Header } from "./Header";
 import { PageLinks } from "./PageLinks";
 import { Search } from "./Search";
 import { pages } from "./pages";
+import { useTitle } from "./useTitle";
 
 export function DocsLayout() {
   const { pathname } = useLocation();
   const index = pages.findIndex((page) => page.path === pathname);
+  const loading = useNavigation().state === "loading";
+  useTitle(pages[index]?.title);
   const search = useRef<HTMLDialogElement>(null);
   const openSearch = () => search.current?.showModal();
 
@@ -56,7 +65,11 @@ export function DocsLayout() {
         >
           <PageLinks />
         </nav>
-        <main id="content" tabIndex={-1} className="min-w-0">
+        <main
+          id="content"
+          tabIndex={-1}
+          className={`min-w-0 transition-opacity ${loading ? "opacity-50 delay-150" : ""}`}
+        >
           <Outlet />
           <nav
             aria-label="Previous and next page"

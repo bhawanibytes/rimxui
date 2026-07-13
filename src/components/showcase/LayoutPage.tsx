@@ -973,3 +973,5 @@ export const LayoutPreview = () => {
     </PreviewPageContainer>
   );
 };
+
+export default LayoutPreview;

@@ -2,8 +2,8 @@ import React from "react";
 import { motion } from "framer-motion";
 import { FileCode } from "lucide-react";
 import { Link } from "react-router-dom";
-import SyntaxHighlighter from "react-syntax-highlighter";
-import { atomOneDark } from "react-syntax-highlighter/dist/esm/styles/hljs";
+import { SyntaxHighlighter } from "@/site/highlighter";
+import oneDark from "react-syntax-highlighter/dist/esm/styles/prism/one-dark";
 import Spotlight from "./Spotlight";
 import { AnimationBalls } from "./AnimationBalls";
 import { CliTabs } from "../../components/CliTabs/CliTab";
@@ -89,7 +89,7 @@ const GetStartedSection: React.FC = () => {
               <div className="rounded-lg overflow-hidden">
                 <SyntaxHighlighter
                   language="jsx"
-                  style={atomOneDark}
+                  style={oneDark}
                   customStyle={{
                     background: "#1e293b",
                     padding: "1rem",

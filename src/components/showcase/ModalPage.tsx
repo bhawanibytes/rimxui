@@ -382,3 +382,5 @@ function ShareModal() {
     </PreviewPageContainer>
   );
 };
+
+export default ModalPage;

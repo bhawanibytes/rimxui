@@ -370,3 +370,5 @@ spacing, and other design tokens for building beautiful interfaces."
     </PreviewPageContainer>
   );
 };
+
+export default DesignSystemShowcase;
