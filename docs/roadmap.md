@@ -34,7 +34,7 @@ The site must build after every step. Until step 4 is finished, old and new comp
 
 Rebuilt by the rules in [components.md](components.md), one group per commit, each with its docs page:
 
-- [ ] Forms, part 1: button, input, textarea, label
+- [x] Forms, part 1: button, input, textarea, label
 - [ ] Forms, part 2: checkbox, radio, switch, select, OTP input
 - [ ] Content: card, accordion, chip, skeleton, breadcrumbs, pagination, CLI tabs
 - [ ] Overlays and motion: modal, toast, morphed button, theme toggle

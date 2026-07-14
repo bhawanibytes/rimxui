@@ -110,15 +110,15 @@ export const ROUTE_COMPONENTS: RouteObject[] = [
           ),
           page(
             CHILD_ROUTES.docs.label,
-            () => import("@/components/showcase/LabelPage"),
+            () => import("@/docs/label/page"),
           ),
           page(
             CHILD_ROUTES.docs.input,
-            () => import("@/components/showcase/InputPage"),
+            () => import("@/docs/input/page"),
           ),
           page(
             CHILD_ROUTES.docs.textarea,
-            () => import("@/components/showcase/TextAreaPage"),
+            () => import("@/docs/textarea/page"),
           ),
           page(
             CHILD_ROUTES.docs.toggle,

@@ -23,7 +23,7 @@ export function Example({
           {children}
         </div>
         <div className="relative min-w-0 border-hair max-md:border-t md:border-l">
-          <div className="overflow-x-auto px-[18px] py-4">
+          <div className="max-h-[340px] overflow-auto px-[18px] py-4">
             <Code>{code}</Code>
           </div>
           <CopyButton

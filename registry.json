@@ -170,7 +170,6 @@
           "type": "registry:component",
           "target": "src/components/ui/Navbarone.tsx"
         },
-
         {
           "path": "src/components/Navbar/NavbarCenteredLogo.tsx",
           "type": "registry:component",
@@ -397,42 +396,42 @@
     },
     {
       "name": "label",
-      "type": "registry:component",
-      "dependencies": ["class-variance-authority"],
+      "type": "registry:ui",
+      "title": "Label",
+      "description": "The name of a field. Click it to reach the field.",
+      "author": "The RimxUi Team",
       "files": [
         {
-          "path": "src/components/Label/Label.tsx",
-          "type": "registry:component",
-          "target": "src/components/ui/Label.tsx"
+          "path": "src/components/ui/label.tsx",
+          "type": "registry:ui"
         }
-      ],
-      "author": "The RimxUi Team"
+      ]
     },
     {
       "name": "input",
-      "type": "registry:component",
-      "dependencies": ["class-variance-authority"],
+      "type": "registry:ui",
+      "title": "Input",
+      "description": "One line of text, with a clear focus and error state.",
+      "author": "The RimxUi Team",
       "files": [
         {
-          "path": "src/components/Input/Input.tsx",
-          "type": "registry:component",
-          "target": "src/components/ui/Input.tsx"
+          "path": "src/components/ui/input.tsx",
+          "type": "registry:ui"
         }
-      ],
-      "author": "The RimxUi Team"
+      ]
     },
     {
       "name": "textarea",
-      "type": "registry:component",
-      "dependencies": ["class-variance-authority"],
+      "type": "registry:ui",
+      "title": "Textarea",
+      "description": "Several lines of text. It grows while people type.",
+      "author": "The RimxUi Team",
       "files": [
         {
-          "path": "src/components/TextArea/TextArea.tsx",
-          "type": "registry:component",
-          "target": "src/components/ui/TextArea.tsx"
+          "path": "src/components/ui/textarea.tsx",
+          "type": "registry:ui"
         }
-      ],
-      "author": "The RimxUi Team"
+      ]
     },
     {
       "name": "checkbox",

@@ -42,6 +42,10 @@ With own colour names, every component would need our theme and wouldn't match t
 
 `default`, `secondary`, `destructive` and `buttonVariants`, not names of our own. Many shadcn components, such as Dialog, import `button.tsx`. If someone replaces that file with ours, they should keep working.
 
+## Input, Textarea and Label have no options of their own
+
+Version 1 had `variant`, `size`, `error`, `required` and `resize`. HTML already has `aria-invalid` for errors, and `size` means something else on an input. The four looks were almost the same. `className` does the rest.
+
 ## The browser before packages
 
 Modal, accordion and select use `<dialog>`, `<details>` and `<select>`. The browser then handles focus, Escape and screen readers, and people get less code to maintain. The price: the open list of a select can't be styled in every browser.

@@ -12,7 +12,7 @@
 
 ## In progress
 
-- Version 2: the design is chosen and written down in [design.md](design.md). The foundation (step 2) and the docs site (step 3) are done. Button has the new page, the other pages are still old
+- Version 2: the design is chosen and written down in [design.md](design.md). The foundation (step 2) and the docs site (step 3) are done. Of the components (step 4), Button, Input, Textarea and Label are rebuilt, the others are still old
 
 ## Known problems
 
@@ -23,7 +23,7 @@ Each one is solved by the roadmap step in the last column.
 | Old components use colours like `primary-500`, which neither shadcn nor the new theme has | 4    |
 | Components use different blues, greys and corners                                         | 2, 4 |
 | Preview and code of an example are written twice and can differ                           | 4    |
-| Inputs and navbars stay white in dark mode, the select is black                           | 4    |
+| Navbars stay white in dark mode, the select is black                                      | 4    |
 | About a third of the components don't accept `className`                                  | 4    |
 | Toast and sidebar have no information for screen readers                                  | 4    |
 | The modal ignores Escape, doesn't move the focus and isn't announced as a dialog          | 4    |

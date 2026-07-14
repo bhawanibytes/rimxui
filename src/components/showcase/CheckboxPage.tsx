@@ -1,6 +1,6 @@
 import { Checkbox } from "../Checkbox/Checkbox";
 import { CliTabs } from "../CliTabs/CliTab";
-import { Label } from "../Label/Label";
+import { Label } from "@/components/ui/label";
 import PreviewWrapper from "../PreviewWrapper";
 import { Typography } from "../Typography/Typography";
 import {

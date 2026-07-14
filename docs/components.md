@@ -33,9 +33,9 @@ This needs a project where `npx shadcn@latest init` was run once. The RiMX look 
 | Component                | Version 2                           | State   |
 | ------------------------ | ----------------------------------- | ------- |
 | Button                   | keep                                | done    |
-| Input                    | keep                                | planned |
-| Textarea                 | keep                                | planned |
-| Label                    | keep                                | planned |
+| Input                    | keep                                | done    |
+| Textarea                 | keep                                | done    |
+| Label                    | keep                                | done    |
 | Checkbox                 | keep                                | planned |
 | Radio button             | keep                                | planned |
 | Toggle                   | becomes Switch                      | planned |

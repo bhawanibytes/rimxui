@@ -5,8 +5,8 @@ import { SyntaxHighlighter } from "@/site/highlighter";
 import oneDark from "react-syntax-highlighter/dist/esm/styles/prism/one-dark";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardFooter } from "@/components/Cards/Card";
-import { Label } from "@/components/Label/Label";
-import { Input } from "@/components/Input/Input";
+import { Label } from "@/components/ui/label";
+import { Input } from "@/components/ui/input";
 import {
   Modal,
   ModalBody,
@@ -98,14 +98,14 @@ const components = [
       <form className="flex items-center justify-center flex-col ">
         <div>
           <Label>Email</Label>
-          <Input type="email" placeholder="Email" className="mb-4 text-black" />
+          <Input type="email" placeholder="Email" className="mb-4" />
         </div>
         <div>
           <Label>Password</Label>
           <Input
             type="password"
             placeholder="Password"
-            className="mb-4 text-black"
+            className="mb-4"
           />
         </div>
 
@@ -116,11 +116,11 @@ const components = [
  <form className="flex items-center justify-center flex-col ">
     <div>
         <Label>Email</Label>
-        <Input type="email" placeholder="Email" className="mb-4 text-black" />
+        <Input type="email" placeholder="Email" className="mb-4" />
     </div>
     <div>
         <Label>Password</Label>
-        <Input type="password" placeholder="Password" className="mb-4 text-black" />
+        <Input type="password" placeholder="Password" className="mb-4" />
     </div>
         <Button>Sign up</Button>
 </form>`,
