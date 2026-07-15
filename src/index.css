@@ -81,7 +81,6 @@
   --sunk: #f6f6f7;
   --hair: #00000012;
   --good: #15804f;
-  --switch-off: #cfcfd6;
   --code-keyword: #8b2fc9;
   --code-text: #0b7a53;
   --code-name: #1c5fd1;
@@ -92,7 +91,6 @@
   --sunk: #0b0b0d;
   --hair: #ffffff12;
   --good: #4fd394;
-  --switch-off: #3b3b43;
   --code-keyword: #d2a8ff;
   --code-text: #8be0b4;
   --code-name: #8fbaff;
@@ -102,7 +100,6 @@
   --color-sunk: var(--sunk);
   --color-hair: var(--hair);
   --color-good: var(--good);
-  --color-switch-off: var(--switch-off);
 }
 
 /* The "Design system" page builds these class names in code. It goes with the new docs site. */

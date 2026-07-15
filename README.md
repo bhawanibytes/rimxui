@@ -44,6 +44,6 @@ Who built what in the first version:
 - [Vansh Singh Sura](https://github.com/Vansh-2962): Card, installation guide
 - [Abhishek Sajwan](https://github.com/abhisheksajwan07): Accordion, Chips, OTP input, Morphed button, Skeleton, Dark mode, Chat notification
 - [Vinay Rajput](https://github.com/vinayrajput05): Button
-- [Md Arshad](https://github.com/mdArshad10): Input, Textarea, Label, Select, Checkbox, Radio button, Toggle
+- [Md Arshad](https://github.com/mdArshad10): Input, Textarea, Label, Select, Checkbox, Radio button, Switch
 - [Rohit Rana](https://github.com/rohittrana): Navbar, Sidebar, Breadcrumbs, Pagination
 - [Pawan Prajapat](https://github.com/Pawan-Prajapat): Modal, Toast

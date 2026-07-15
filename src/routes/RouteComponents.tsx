@@ -108,42 +108,27 @@ export const ROUTE_COMPONENTS: RouteObject[] = [
             CHILD_ROUTES.docs.notification,
             () => import("@/components/showcase/NotificationPage"),
           ),
-          page(
-            CHILD_ROUTES.docs.label,
-            () => import("@/docs/label/page"),
-          ),
-          page(
-            CHILD_ROUTES.docs.input,
-            () => import("@/docs/input/page"),
-          ),
+          page(CHILD_ROUTES.docs.label, () => import("@/docs/label/page")),
+          page(CHILD_ROUTES.docs.input, () => import("@/docs/input/page")),
           page(
             CHILD_ROUTES.docs.textarea,
             () => import("@/docs/textarea/page"),
           ),
-          page(
-            CHILD_ROUTES.docs.toggle,
-            () => import("@/components/showcase/TogglePage"),
-          ),
+          page(CHILD_ROUTES.docs.switch, () => import("@/docs/switch/page")),
           page(
             CHILD_ROUTES.docs.radioButton,
-            () => import("@/components/showcase/RadioButtonPage"),
+            () => import("@/docs/radio-button/page"),
           ),
           page(
             CHILD_ROUTES.docs.checkbox,
-            () => import("@/components/showcase/CheckboxPage"),
+            () => import("@/docs/checkbox/page"),
           ),
-          page(
-            CHILD_ROUTES.docs.select,
-            () => import("@/components/showcase/SelectPage"),
-          ),
+          page(CHILD_ROUTES.docs.select, () => import("@/docs/select/page")),
           page(
             CHILD_ROUTES.docs.morphed,
             () => import("@/components/showcase/MorphedButton"),
           ),
-          page(
-            CHILD_ROUTES.docs.otp,
-            () => import("@/components/showcase/OtpPage"),
-          ),
+          page(CHILD_ROUTES.docs.otp, () => import("@/docs/otp-input/page")),
           page(
             CHILD_ROUTES.docs.cli,
             () => import("@/components/showcase/CliTabPage"),

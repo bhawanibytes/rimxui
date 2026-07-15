@@ -34,7 +34,7 @@ export const pageGroups: { title: string; pages: Page[] }[] = [
         path: ROUTES.radioButtonDocs,
         also: "radio group form",
       },
-      { title: "Toggle", path: ROUTES.toggleDocs, also: "switch" },
+      { title: "Switch", path: ROUTES.switchDocs, also: "toggle on off" },
       { title: "Select", path: ROUTES.selectDocs, also: "dropdown" },
       {
         title: "OTP input",

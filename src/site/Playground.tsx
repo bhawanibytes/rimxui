@@ -1,5 +1,6 @@
 import { useState, type ReactNode } from "react";
 import { Smartphone } from "lucide-react";
+import { Switch } from "@/components/ui/switch";
 import { Code } from "./Code";
 import { CopyButton } from "./CopyButton";
 
@@ -95,12 +96,10 @@ export function Playground<const O extends Options>({
                 className="flex cursor-pointer items-center justify-between text-muted-foreground"
               >
                 {name}
-                <input
-                  type="checkbox"
-                  role="switch"
+                <Switch
                   checked={values[name] === true}
                   onChange={(event) => set(name, event.target.checked)}
-                  className="h-[22px] w-[38px] cursor-pointer appearance-none rounded-full bg-switch-off p-[3px] transition-colors before:block before:size-4 before:rounded-full before:bg-white before:transition-transform checked:bg-foreground checked:before:translate-x-4 checked:before:bg-background"
+                  className="checked:bg-foreground checked:before:bg-background"
                 />
               </label>
             ),

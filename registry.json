@@ -100,18 +100,16 @@
     },
     {
       "name": "otp-input",
-      "type": "registry:component",
-      "dependencies": [],
+      "type": "registry:ui",
       "title": "OTP input",
-      "description": "This is the button we used in most of the work",
+      "description": "For the short code people get by email or SMS. Pasting works.",
+      "author": "The RimxUi Team",
       "files": [
         {
-          "path": "src/components/Otp/otp.tsx",
-          "type": "registry:component",
-          "target": "src/components/ui/otp.tsx"
+          "path": "src/components/ui/otp-input.tsx",
+          "type": "registry:ui"
         }
-      ],
-      "author": "The RimxUI Term"
+      ]
     },
     {
       "name": "layout",
@@ -185,18 +183,16 @@
     },
     {
       "name": "radio-button",
-      "type": "registry:component",
-      "dependencies": ["class-variance-authority"],
-      "title": "radio-button",
-      "description": "This is the button we used in most of the work",
+      "type": "registry:ui",
+      "title": "Radio button",
+      "description": "One choice from a few, all visible at once.",
+      "author": "The RimxUi Team",
       "files": [
         {
-          "path": "src/components/RadioButton/RadioButton.tsx",
-          "type": "registry:component",
-          "target": "src/components/ui/RadioButton.tsx"
+          "path": "src/components/ui/radio-button.tsx",
+          "type": "registry:ui"
         }
-      ],
-      "author": "The RimxUI Team"
+      ]
     },
     {
       "name": "toast",
@@ -435,42 +431,42 @@
     },
     {
       "name": "checkbox",
-      "type": "registry:component",
-      "dependencies": ["class-variance-authority"],
+      "type": "registry:ui",
+      "title": "Checkbox",
+      "description": "Yes or no, or several choices from a list.",
+      "author": "The RimxUi Team",
       "files": [
         {
-          "path": "src/components/Checkbox/Checkbox.tsx",
-          "type": "registry:component",
-          "target": "src/components/ui/Checkbox.tsx"
+          "path": "src/components/ui/checkbox.tsx",
+          "type": "registry:ui"
         }
-      ],
-      "author": "The RimxUi Team"
+      ]
     },
     {
-      "name": "toggle",
-      "type": "registry:component",
-      "dependencies": ["class-variance-authority"],
+      "name": "switch",
+      "type": "registry:ui",
+      "title": "Switch",
+      "description": "Turns something on or off, at once.",
+      "author": "The RimxUi Team",
       "files": [
         {
-          "path": "src/components/Toggle/Toggle.tsx",
-          "type": "registry:component",
-          "target": "src/components/ui/Toggle.tsx"
+          "path": "src/components/ui/switch.tsx",
+          "type": "registry:ui"
         }
-      ],
-      "author": "The RimxUi Team"
+      ]
     },
     {
       "name": "select",
-      "type": "registry:component",
-      "dependencies": ["class-variance-authority", "lucide-react"],
+      "type": "registry:ui",
+      "title": "Select",
+      "description": "One choice from a longer list, with the browser's own menu.",
+      "author": "The RimxUi Team",
       "files": [
         {
-          "path": "src/components/Select/Select.tsx",
-          "type": "registry:component",
-          "target": "src/components/ui/Select.tsx"
+          "path": "src/components/ui/select.tsx",
+          "type": "registry:ui"
         }
-      ],
-      "author": "The RimxUi Team"
+      ]
     }
   ]
 }

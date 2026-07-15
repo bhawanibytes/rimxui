@@ -36,11 +36,11 @@ This needs a project where `npx shadcn@latest init` was run once. The RiMX look 
 | Input                    | keep                                | done    |
 | Textarea                 | keep                                | done    |
 | Label                    | keep                                | done    |
-| Checkbox                 | keep                                | planned |
-| Radio button             | keep                                | planned |
-| Toggle                   | becomes Switch                      | planned |
-| Select                   | keep                                | planned |
-| OTP input                | keep                                | planned |
+| Checkbox                 | keep                                | done    |
+| Radio button             | keep                                | done    |
+| Toggle                   | becomes Switch                      | done    |
+| Select                   | keep                                | done    |
+| OTP input                | keep                                | done    |
 | Card                     | keep                                | planned |
 | Accordion                | keep                                | planned |
 | Chips                    | keep, named Chip                    | planned |

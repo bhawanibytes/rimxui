@@ -46,6 +46,10 @@ With own colour names, every component would need our theme and wouldn't match t
 
 Version 1 had `variant`, `size`, `error`, `required` and `resize`. HTML already has `aria-invalid` for errors, and `size` means something else on an input. The four looks were almost the same. `className` does the rest.
 
+## OTP input is one field
+
+One real input lies invisible over the boxes. Six inputs, like in version 1, need code for moving, deleting and pasting, phones can't fill in the code from an SMS, and screen readers read six fields.
+
 ## The browser before packages
 
 Modal, accordion and select use `<dialog>`, `<details>` and `<select>`. The browser then handles focus, Escape and screen readers, and people get less code to maintain. The price: the open list of a select can't be styled in every browser.

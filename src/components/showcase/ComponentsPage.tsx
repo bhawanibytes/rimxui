@@ -158,9 +158,9 @@ const components: ComponentCard[] = [
     route: ROUTES.toastsDocs,
   },
   {
-    name: "Toggle",
+    name: "Switch",
     description: "Switch controls for binary states.",
-    route: ROUTES.toggleDocs,
+    route: ROUTES.switchDocs,
   },
   {
     name: "TextArea",
