@@ -1,4 +1,4 @@
-import { CliTabs } from "../CliTabs/CliTab";
+import { CliTabs } from "@/components/ui/cli-tabs";
 import { Box, Flex, Grid, Stack } from "../Layout/Layout";
 import PreviewWrapper from "../PreviewWrapper";
 import { Typography } from "../Typography/Typography";

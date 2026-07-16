@@ -46,9 +46,9 @@ export const pageGroups: { title: string; pages: Page[] }[] = [
   {
     title: "Content",
     pages: [
-      { title: "Card", path: ROUTES.cardsDocs },
+      { title: "Card", path: ROUTES.cardsDocs, also: "box panel" },
       { title: "Accordion", path: ROUTES.accordionDocs, also: "faq collapse" },
-      { title: "Chips", path: ROUTES.chipsDocs, also: "tag badge" },
+      { title: "Chip", path: ROUTES.chipsDocs, also: "tag badge" },
       {
         title: "Skeleton",
         path: ROUTES.skeletonDocs,

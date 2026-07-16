@@ -240,77 +240,72 @@
       "author": "The RimxUI Term"
     },
     {
-      "name": "cli-tab",
-      "type": "registry:component",
+      "name": "cli-tabs",
+      "type": "registry:ui",
+      "title": "CLI tabs",
+      "description": "The same command for different tools, ready to copy.",
+      "author": "The RimxUi Team",
       "dependencies": ["lucide-react"],
-      "title": "cli-tab",
-      "description": "This is the button we used in most of the work",
       "files": [
         {
-          "path": "src/components/CliTabs/CliTab.tsx",
-          "type": "registry:component",
-          "target": "src/components/CliTabs/CliTab.tsx"
+          "path": "src/components/ui/cli-tabs.tsx",
+          "type": "registry:ui"
         }
-      ],
-      "author": "The RimxUI Term"
+      ]
     },
     {
       "name": "card",
-      "type": "registry:component",
-      "title": "card",
-      "description": "This is the cards components we used to build",
+      "type": "registry:ui",
+      "title": "Card",
+      "description": "Keeps things together that belong together.",
+      "author": "The RimxUi Team",
       "files": [
         {
-          "path": "src/components/Cards/Card.tsx",
-          "type": "registry:component",
-          "target": "src/components/ui/Card.tsx"
+          "path": "src/components/ui/card.tsx",
+          "type": "registry:ui"
         }
-      ],
-      "author": "The RimxUi Team"
+      ]
     },
     {
       "name": "accordion",
-      "type": "registry:component",
-      "title": "card",
-      "description": "This is the accordion components we used to build",
-      "dependencies": ["lucide-react", "framer-motion"],
+      "type": "registry:ui",
+      "title": "Accordion",
+      "description": "Hides details until someone wants them. Opened by the browser, without extra code.",
+      "author": "The RimxUi Team",
+      "dependencies": ["lucide-react"],
       "files": [
         {
-          "path": "src/components/Acoordion/accordion.tsx",
-          "type": "registry:component",
-          "target": "src/components/ui/accordion.tsx"
+          "path": "src/components/ui/accordion.tsx",
+          "type": "registry:ui"
         }
-      ],
-      "author": "The RimxUi Team"
+      ]
     },
     {
       "name": "skeleton",
-      "type": "registry:component",
-      "title": "skeleton",
-      "description": "This is the skeleton components we used to build",
+      "type": "registry:ui",
+      "title": "Skeleton",
+      "description": "Shows the shape of what is loading.",
+      "author": "The RimxUi Team",
       "files": [
         {
-          "path": "src/components/skeleton/skeleton.tsx",
-          "type": "registry:component",
-          "target": "src/components/ui/skeleton.tsx"
+          "path": "src/components/ui/skeleton.tsx",
+          "type": "registry:ui"
         }
-      ],
-      "author": "The RimxUi Team"
+      ]
     },
     {
-      "name": "chips",
-      "type": "registry:component",
-      "title": "chips",
-      "description": "This is the chips components.",
-      "dependencies": ["lucide-react", "framer-motion", "clsx"],
+      "name": "chip",
+      "type": "registry:ui",
+      "title": "Chip",
+      "description": "A small label, or a filter that can be switched on.",
+      "author": "The RimxUi Team",
+      "dependencies": ["class-variance-authority"],
       "files": [
         {
-          "path": "src/components/Chips/chips.tsx",
-          "type": "registry:component",
-          "target": "src/components/ui/chips.tsx"
+          "path": "src/components/ui/chip.tsx",
+          "type": "registry:ui"
         }
-      ],
-      "author": "The RimxUi Team"
+      ]
     },
     {
       "name": "dark-mode",
@@ -355,40 +350,31 @@
       "author": "The RimxUi Team"
     },
     {
-      "name": "breadcrumps",
-      "type": "registry:component",
-      "dependencies": [],
+      "name": "breadcrumbs",
+      "type": "registry:ui",
+      "title": "Breadcrumbs",
+      "description": "Shows where a page is, and the way back up.",
+      "author": "The RimxUi Team",
       "files": [
         {
-          "path": "src/components/Breadcrump/BreadcrumpsBasic.tsx",
-          "type": "registry:component",
-          "target": "src/components/ui/BreadcrumpsBasic.tsx"
-        },
-        {
-          "path": "src/components/Breadcrump/BreadcrumpsGhost.tsx",
-          "type": "registry:component",
-          "target": "src/components/ui/BreadcrumpsGhost.tsx"
-        },
-        {
-          "path": "src/components/Breadcrump/BreadcrumpsOutlined.tsx",
-          "type": "registry:component",
-          "target": "src/components/ui/BreadcrumpsOutlined.tsx"
+          "path": "src/components/ui/breadcrumbs.tsx",
+          "type": "registry:ui"
         }
-      ],
-      "author": "The RimxUi Team"
+      ]
     },
     {
       "name": "pagination",
-      "type": "registry:component",
-      "dependencies": [],
+      "type": "registry:ui",
+      "title": "Pagination",
+      "description": "Splits a long list into pages.",
+      "author": "The RimxUi Team",
+      "dependencies": ["lucide-react"],
       "files": [
         {
-          "path": "src/components/Pagination/Pagination.tsx",
-          "type": "registry:component",
-          "target": "src/components/ui/Pagination.tsx"
+          "path": "src/components/ui/pagination.tsx",
+          "type": "registry:ui"
         }
-      ],
-      "author": "The RimxUi Team"
+      ]
     },
     {
       "name": "label",

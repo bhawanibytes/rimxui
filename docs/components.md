@@ -41,13 +41,13 @@ This needs a project where `npx shadcn@latest init` was run once. The RiMX look 
 | Toggle                   | becomes Switch                      | done    |
 | Select                   | keep                                | done    |
 | OTP input                | keep                                | done    |
-| Card                     | keep                                | planned |
-| Accordion                | keep                                | planned |
-| Chips                    | keep, named Chip                    | planned |
-| Skeleton                 | keep                                | planned |
-| Breadcrumps              | keep, spelled Breadcrumbs           | planned |
-| Pagination               | keep                                | planned |
-| CLI tabs                 | keep                                | planned |
+| Card                     | keep                                | done    |
+| Accordion                | keep                                | done    |
+| Chips                    | keep, named Chip                    | done    |
+| Skeleton                 | keep                                | done    |
+| Breadcrumps              | keep, spelled Breadcrumbs           | done    |
+| Pagination               | keep                                | done    |
+| CLI tabs                 | keep                                | done    |
 | Modal                    | keep                                | planned |
 | Toast                    | keep, takes over Chat notification  | planned |
 | Morphed button           | keep                                | planned |

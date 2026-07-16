@@ -1,7 +1,7 @@
 import React from "react";
 import { Github } from "lucide-react";
 import { Link } from "react-router-dom";
-import Chip from "@/components/Chips/chips";
+import { Chip } from "@/components/ui/chip";
 
 const Footer: React.FC = () => {
   return (

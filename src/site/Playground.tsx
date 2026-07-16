@@ -43,6 +43,7 @@ export function Playground<const O extends Options>({
       values[name] === true ? ` ${name}` : ` ${name}="${values[name]}"`,
     )
     .join("");
+  const hasOptions = Object.keys(options).length > 0;
   const code = showSource ? source : usage(props);
 
   function set(name: string, value: string | boolean) {
@@ -51,7 +52,9 @@ export function Playground<const O extends Options>({
 
   return (
     <div className="mt-3.5 overflow-hidden rounded-[18px] border border-hair bg-sunk">
-      <div className="grid md:grid-cols-[minmax(0,1fr)_216px]">
+      <div
+        className={hasOptions ? "grid md:grid-cols-[minmax(0,1fr)_216px]" : ""}
+      >
         <div className="flex min-h-[262px] flex-col">
           <div className="flex items-center justify-between p-2.5">
             <ThemePicker />
@@ -71,40 +74,44 @@ export function Playground<const O extends Options>({
             {render(values as Values<O>)}
           </div>
         </div>
-        <div className="grid content-start gap-3.5 border-hair px-4 py-3.5 text-sm max-md:border-t md:border-l">
-          {Object.entries(options).map(([name, choice]) =>
-            choice ? (
-              <fieldset key={name}>
-                <legend className="mb-1.5 text-muted-foreground">{name}</legend>
-                <div className="flex flex-wrap gap-1">
-                  {choice.map((value) => (
-                    <button
-                      key={value}
-                      type="button"
-                      aria-pressed={values[name] === value}
-                      onClick={() => set(name, value)}
-                      className="rounded-lg border border-hair px-2.25 py-1 font-medium text-muted-foreground hover:text-foreground aria-pressed:border-foreground aria-pressed:bg-background aria-pressed:text-foreground"
-                    >
-                      {value}
-                    </button>
-                  ))}
-                </div>
-              </fieldset>
-            ) : (
-              <label
-                key={name}
-                className="flex cursor-pointer items-center justify-between text-muted-foreground"
-              >
-                {name}
-                <Switch
-                  checked={values[name] === true}
-                  onChange={(event) => set(name, event.target.checked)}
-                  className="checked:bg-foreground checked:before:bg-background"
-                />
-              </label>
-            ),
-          )}
-        </div>
+        {hasOptions && (
+          <div className="grid content-start gap-3.5 border-hair px-4 py-3.5 text-sm max-md:border-t md:border-l">
+            {Object.entries(options).map(([name, choice]) =>
+              choice ? (
+                <fieldset key={name}>
+                  <legend className="mb-1.5 text-muted-foreground">
+                    {name}
+                  </legend>
+                  <div className="flex flex-wrap gap-1">
+                    {choice.map((value) => (
+                      <button
+                        key={value}
+                        type="button"
+                        aria-pressed={values[name] === value}
+                        onClick={() => set(name, value)}
+                        className="rounded-lg border border-hair px-2.25 py-1 font-medium text-muted-foreground hover:text-foreground aria-pressed:border-foreground aria-pressed:bg-background aria-pressed:text-foreground"
+                      >
+                        {value}
+                      </button>
+                    ))}
+                  </div>
+                </fieldset>
+              ) : (
+                <label
+                  key={name}
+                  className="flex cursor-pointer items-center justify-between text-muted-foreground"
+                >
+                  {name}
+                  <Switch
+                    checked={values[name] === true}
+                    onChange={(event) => set(name, event.target.checked)}
+                    className="checked:bg-foreground checked:before:bg-background"
+                  />
+                </label>
+              ),
+            )}
+          </div>
+        )}
       </div>
       <div className="flex h-[42px] items-stretch gap-[18px] border-t border-hair pr-2 pl-[18px] text-sm font-medium">
         {["Usage", "The file you get"].map((title, index) => (

@@ -45,7 +45,7 @@ export const ROUTE_COMPONENTS: RouteObject[] = [
           ),
           page(
             CHILD_ROUTES.docs.paginationpage,
-            () => import("@/components/showcase/PaginationPage"),
+            () => import("@/docs/pagination/page"),
           ),
           page(
             CHILD_ROUTES.docs.designSystem,
@@ -56,10 +56,7 @@ export const ROUTE_COMPONENTS: RouteObject[] = [
             () => import("@/components/showcase/TypographyPage"),
           ),
           page(CHILD_ROUTES.docs.buttons, () => import("@/docs/button/page")),
-          page(
-            CHILD_ROUTES.docs.cards,
-            () => import("@/components/showcase/CardPage"),
-          ),
+          page(CHILD_ROUTES.docs.cards, () => import("@/docs/card/page")),
           page(
             CHILD_ROUTES.docs.lists,
             () => import("@/components/showcase/ListPage"),
@@ -82,19 +79,16 @@ export const ROUTE_COMPONENTS: RouteObject[] = [
           ),
           page(
             CHILD_ROUTES.docs.breadcrumpspage,
-            () => import("@/components/showcase/BreadcrumpPage"),
+            () => import("@/docs/breadcrumbs/page"),
           ),
           page(
             CHILD_ROUTES.docs.skeleton,
-            () => import("@/components/showcase/SkeletonPage"),
+            () => import("@/docs/skeleton/page"),
           ),
-          page(
-            CHILD_ROUTES.docs.chips,
-            () => import("@/components/showcase/ChipsPage"),
-          ),
+          page(CHILD_ROUTES.docs.chips, () => import("@/docs/chip/page")),
           page(
             CHILD_ROUTES.docs.accordion,
-            () => import("@/components/showcase/AccordionPage"),
+            () => import("@/docs/accordion/page"),
           ),
           page(
             CHILD_ROUTES.docs.counter,
@@ -129,10 +123,7 @@ export const ROUTE_COMPONENTS: RouteObject[] = [
             () => import("@/components/showcase/MorphedButton"),
           ),
           page(CHILD_ROUTES.docs.otp, () => import("@/docs/otp-input/page")),
-          page(
-            CHILD_ROUTES.docs.cli,
-            () => import("@/components/showcase/CliTabPage"),
-          ),
+          page(CHILD_ROUTES.docs.cli, () => import("@/docs/cli-tabs/page")),
         ],
       },
     ],

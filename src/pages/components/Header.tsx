@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from "react";
 import { motion } from "framer-motion";
 import { Menu, X } from "lucide-react";
-import Chip from "@/components/Chips/chips";
+import { Chip } from "@/components/ui/chip";
 import { Link, useLocation } from "react-router-dom";
 
 import DarkModeToggle from "@/components/DarkMode/dark";
@@ -70,7 +70,7 @@ const Header: React.FC = () => {
                 R<span className="text-red-500 drop-shadow-md">i</span>MX UI
               </span>
             </Link>
-            <Chip color="gray">version 1.0.0 🔥</Chip>
+            <Chip>version 1.0.0 🔥</Chip>
           </motion.div>
 
           {/* Desktop Navigation */}

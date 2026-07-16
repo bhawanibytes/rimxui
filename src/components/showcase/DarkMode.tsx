@@ -1,4 +1,4 @@
-import { CliTabs } from "../CliTabs/CliTab";
+import { CliTabs } from "@/components/ui/cli-tabs";
 import DarkModeToggle from "../DarkMode/dark";
 import PreviewWrapper from "../PreviewWrapper";
 import {

@@ -2,7 +2,7 @@ import Navbarone from "../Navbar/Navbarone";
 import NavbarCenteredLogo from "../Navbar/NavbarCenteredLogo";
 import NavbarGradient from "../Navbar/NavbarGradient";
 import PreviewWrapper from "../PreviewWrapper";
-import { CliTabs } from "../CliTabs/CliTab";
+import { CliTabs } from "@/components/ui/cli-tabs";
 import {
   PreviewPageContainer,
   ShowcaseAPIReference,

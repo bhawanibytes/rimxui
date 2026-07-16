@@ -42,7 +42,7 @@ Who built what in the first version:
 - [Bhawani Singh](https://github.com/bhawanibytes): docs site, install commands, CLI tabs
 - [Kartik Dhawan](https://github.com/kartik-dhawan-dev): Typography, Layout, List, Countdown
 - [Vansh Singh Sura](https://github.com/Vansh-2962): Card, installation guide
-- [Abhishek Sajwan](https://github.com/abhisheksajwan07): Accordion, Chips, OTP input, Morphed button, Skeleton, Dark mode, Chat notification
+- [Abhishek Sajwan](https://github.com/abhisheksajwan07): Accordion, Chip, OTP input, Morphed button, Skeleton, Dark mode, Chat notification
 - [Vinay Rajput](https://github.com/vinayrajput05): Button
 - [Md Arshad](https://github.com/mdArshad10): Input, Textarea, Label, Select, Checkbox, Radio button, Switch
 - [Rohit Rana](https://github.com/rohittrana): Navbar, Sidebar, Breadcrumbs, Pagination

@@ -3,7 +3,7 @@ import { useState } from "react";
 import { Link } from "react-router-dom";
 import { SyntaxHighlighter } from "@/site/highlighter";
 import oneDark from "react-syntax-highlighter/dist/esm/styles/prism/one-dark";
-import { CliTabs } from "../CliTabs/CliTab";
+import { CliTabs } from "@/components/ui/cli-tabs";
 import { ShowcaseHeader } from "../showcase/common";
 
 const Installation = () => {

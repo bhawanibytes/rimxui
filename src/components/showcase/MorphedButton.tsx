@@ -7,7 +7,7 @@ import {
   UserCheck,
 } from "lucide-react";
 import MorphingButton from "../MorphedButton/Morphed";
-import { CliTabs } from "../CliTabs/CliTab";
+import { CliTabs } from "@/components/ui/cli-tabs";
 import PreviewWrapper from "../PreviewWrapper";
 import {
   PreviewPageContainer,

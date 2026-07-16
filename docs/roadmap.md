@@ -36,7 +36,7 @@ Rebuilt by the rules in [components.md](components.md), one group per commit, ea
 
 - [x] Forms, part 1: button, input, textarea, label
 - [x] Forms, part 2: checkbox, radio, switch, select, OTP input
-- [ ] Content: card, accordion, chip, skeleton, breadcrumbs, pagination, CLI tabs
+- [x] Content: card, accordion, chip, skeleton, breadcrumbs, pagination, CLI tabs
 - [ ] Overlays and motion: modal, toast, morphed button, theme toggle
 - [ ] Remove the components that don't stay
 

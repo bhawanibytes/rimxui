@@ -1,6 +1,6 @@
 import { useToast } from "../Toasts/toast";
 import PreviewWrapper from "../PreviewWrapper";
-import { CliTabs } from "../CliTabs/CliTab";
+import { CliTabs } from "@/components/ui/cli-tabs";
 import { Typography } from "../Typography/Typography";
 import {
   PreviewPageContainer,

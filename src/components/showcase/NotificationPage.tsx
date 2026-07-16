@@ -1,6 +1,6 @@
 import { NotificationContainer } from "../ChatNotification/NotificationContainer";
 import { notify } from "../ChatNotification/NotificationManager";
-import { CliTabs } from "../CliTabs/CliTab";
+import { CliTabs } from "@/components/ui/cli-tabs";
 import PreviewWrapper from "../PreviewWrapper";
 import {
   PreviewPageContainer,

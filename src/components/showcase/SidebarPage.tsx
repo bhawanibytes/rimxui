@@ -1,4 +1,4 @@
-import { CliTabs } from "../CliTabs/CliTab.tsx";
+import { CliTabs } from "@/components/ui/cli-tabs";
 import PreviewWrapper from "../PreviewWrapper";
 import {
   SidebarBasic,

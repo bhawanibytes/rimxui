@@ -7,7 +7,7 @@ import {
   Sparkles,
 } from "lucide-react";
 import { Link } from "react-router-dom";
-import { Card, CardContent } from "../../components/Cards/Card";
+import { Card, CardContent } from "@/components/ui/card";
 import { Typography } from "../../components/Typography/Typography";
 import { Button } from "@/components/ui/button";
 import { ROUTES } from "../../routes/routes";

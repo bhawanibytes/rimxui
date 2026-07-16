@@ -6,7 +6,7 @@ import { SyntaxHighlighter } from "@/site/highlighter";
 import oneDark from "react-syntax-highlighter/dist/esm/styles/prism/one-dark";
 import Spotlight from "./Spotlight";
 import { AnimationBalls } from "./AnimationBalls";
-import { CliTabs } from "../../components/CliTabs/CliTab";
+import { CliTabs } from "@/components/ui/cli-tabs";
 
 const usageCode = `import { Button } from "@/components/ui/button";
 

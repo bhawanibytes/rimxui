@@ -12,7 +12,7 @@
 
 ## In progress
 
-- Version 2: the design is chosen and written down in [design.md](design.md). The foundation (step 2) and the docs site (step 3) are done. Of the components (step 4), the ones for forms are rebuilt, the others are still old
+- Version 2: the design is chosen and written down in [design.md](design.md). The foundation (step 2) and the docs site (step 3) are done. Of the components (step 4), the ones for forms and content are rebuilt, the overlays are still old
 
 ## Known problems
 
@@ -29,7 +29,7 @@ Each one is solved by the roadmap step in the last column.
 | The modal ignores Escape, doesn't move the focus and isn't announced as a dialog          | 4    |
 | The theme button on the home page is a button inside a button                             | 6    |
 | The install guide still describes Tailwind 3                                              | 6    |
-| 10 components have the same wrong description in `registry.json`                          | 4    |
+| 9 components have the same wrong description in `registry.json`                           | 4    |
 | 32 ESLint errors, all unneeded backslashes                                                | 4    |
 
 ## Doesn't exist

@@ -40,7 +40,7 @@ With own colour names, every component would need our theme and wouldn't match t
 
 ## Button uses shadcn's names
 
-`default`, `secondary`, `destructive` and `buttonVariants`, not names of our own. Many shadcn components, such as Dialog, import `button.tsx`. If someone replaces that file with ours, they should keep working.
+`default`, `secondary`, `destructive` and `buttonVariants`, not names of our own. Many shadcn components, such as Dialog, import `button.tsx`. If someone replaces that file with ours, they should keep working. Card, Accordion and Skeleton follow the same rule.
 
 ## Input, Textarea and Label have no options of their own
 

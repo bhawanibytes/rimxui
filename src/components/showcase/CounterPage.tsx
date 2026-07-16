@@ -1,4 +1,4 @@
-import { CliTabs } from "../CliTabs/CliTab";
+import { CliTabs } from "@/components/ui/cli-tabs";
 import CountdownTimer from "../Counter/counter";
 import PreviewWrapper from "../PreviewWrapper";
 import { Typography } from "../Typography/Typography";
