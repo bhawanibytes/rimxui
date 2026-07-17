@@ -48,10 +48,10 @@ This needs a project where `npx shadcn@latest init` was run once. The RiMX look 
 | Breadcrumps              | keep, spelled Breadcrumbs           | done    |
 | Pagination               | keep                                | done    |
 | CLI tabs                 | keep                                | done    |
-| Modal                    | keep                                | planned |
-| Toast                    | keep, takes over Chat notification  | planned |
-| Morphed button           | keep                                | planned |
-| Dark mode                | keep, named Theme toggle            | planned |
+| Modal                    | keep                                | done    |
+| Toast                    | keep, takes over Chat notification  | done    |
+| Morphed button           | keep                                | done    |
+| Dark mode                | keep, named Theme toggle            | done    |
 | Prompt box               | new                                 | planned |
 | Chat message             | new                                 | planned |
 | Streaming answer         | new                                 | planned |

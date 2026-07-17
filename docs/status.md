@@ -12,25 +12,24 @@
 
 ## In progress
 
-- Version 2: the design is chosen and written down in [design.md](design.md). The foundation (step 2) and the docs site (step 3) are done. Of the components (step 4), the ones for forms and content are rebuilt, the overlays are still old
+- Version 2: the design is chosen and written down in [design.md](design.md). The foundation (step 2) and the docs site (step 3) are done. Of the components (step 4), all 20 that stay are rebuilt. The old ones that go are still there
 
 ## Known problems
 
 Each one is solved by the roadmap step in the last column.
 
-| Problem                                                                                   | Step |
-| ----------------------------------------------------------------------------------------- | ---- |
-| Old components use colours like `primary-500`, which neither shadcn nor the new theme has | 4    |
-| Components use different blues, greys and corners                                         | 2, 4 |
-| Preview and code of an example are written twice and can differ                           | 4    |
-| Navbars stay white in dark mode                                                           | 4    |
-| About a third of the components don't accept `className`                                  | 4    |
-| Toast and sidebar have no information for screen readers                                  | 4    |
-| The modal ignores Escape, doesn't move the focus and isn't announced as a dialog          | 4    |
-| The theme button on the home page is a button inside a button                             | 6    |
-| The install guide still describes Tailwind 3                                              | 6    |
-| 9 components have the same wrong description in `registry.json`                           | 4    |
-| 32 ESLint errors, all unneeded backslashes                                                | 4    |
+| Problem                                                                                   | Step  |
+| ----------------------------------------------------------------------------------------- | ----- |
+| Old components use colours like `primary-500`, which neither shadcn nor the new theme has | 4     |
+| Components use different blues, greys and corners                                         | 2, 4  |
+| Preview and code of an example are written twice and can differ                           | 4     |
+| Navbars stay white in dark mode                                                           | 4     |
+| About a third of the components don't accept `className`                                  | 4     |
+| The sidebar has no information for screen readers                                         | 4     |
+| A toast appears behind an open modal                                                      | later |
+| The install guide still describes Tailwind 3                                              | 6     |
+| 6 components have the same wrong description in `registry.json`                           | 4     |
+| 32 ESLint errors, all unneeded backslashes                                                | 4     |
 
 ## Doesn't exist
 

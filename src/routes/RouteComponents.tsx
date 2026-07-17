@@ -69,14 +69,8 @@ export const ROUTE_COMPONENTS: RouteObject[] = [
             CHILD_ROUTES.docs.shadows,
             () => import("@/components/showcase/ShadowShowcase"),
           ),
-          page(
-            CHILD_ROUTES.docs.modals,
-            () => import("@/components/showcase/ModalPage"),
-          ),
-          page(
-            CHILD_ROUTES.docs.toasts,
-            () => import("@/components/showcase/ToastPage"),
-          ),
+          page(CHILD_ROUTES.docs.modals, () => import("@/docs/modal/page")),
+          page(CHILD_ROUTES.docs.toasts, () => import("@/docs/toast/page")),
           page(
             CHILD_ROUTES.docs.breadcrumpspage,
             () => import("@/docs/breadcrumbs/page"),
@@ -96,7 +90,7 @@ export const ROUTE_COMPONENTS: RouteObject[] = [
           ),
           page(
             CHILD_ROUTES.docs.darkMode,
-            () => import("@/components/showcase/DarkMode"),
+            () => import("@/docs/theme-toggle/page"),
           ),
           page(
             CHILD_ROUTES.docs.notification,
@@ -120,7 +114,7 @@ export const ROUTE_COMPONENTS: RouteObject[] = [
           page(CHILD_ROUTES.docs.select, () => import("@/docs/select/page")),
           page(
             CHILD_ROUTES.docs.morphed,
-            () => import("@/components/showcase/MorphedButton"),
+            () => import("@/docs/morphed-button/page"),
           ),
           page(CHILD_ROUTES.docs.otp, () => import("@/docs/otp-input/page")),
           page(CHILD_ROUTES.docs.cli, () => import("@/docs/cli-tabs/page")),

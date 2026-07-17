@@ -67,3 +67,11 @@ The site stays on Vite and React Router. A move to Next.js would cost days and w
 ## Install files are generated
 
 `public/registry` is made by `registry:build` after every install and isn't stored in Git. Stored copies could be older than the component itself.
+
+## Toast is a function, not a hook
+
+`toast("Saved")` works anywhere, also outside React, for example where requests are sent. `<Toaster />` shows the messages. Version 1 added its own React root to every page that imported it.
+
+## No theme provider
+
+The class `dark` on `<html>` is the only state. The browser remembers the choice, and no component needs to know it. Version 1 wrapped the whole app for one button.

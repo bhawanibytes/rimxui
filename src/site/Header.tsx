@@ -1,6 +1,6 @@
-import { Contrast, SearchIcon } from "lucide-react";
+import { SearchIcon } from "lucide-react";
 import { Link, NavLink } from "react-router-dom";
-import { useTheme } from "@/components/DarkMode/ThemeProvider";
+import { ThemeToggle } from "@/components/ui/theme-toggle";
 import { ROUTES } from "../routes/routes";
 
 const linkClass = "hover:text-foreground aria-[current=page]:text-foreground";
@@ -8,8 +8,6 @@ const linkClass = "hover:text-foreground aria-[current=page]:text-foreground";
 const shortcut = /Mac|iPhone|iPad/.test(navigator.platform) ? "⌘ K" : "Ctrl K";
 
 export function Header({ onSearch }: { onSearch: () => void }) {
-  const { toggleTheme } = useTheme();
-
   return (
     <header className="sticky top-0 z-20 bg-background/80 backdrop-blur-md">
       <div className="mx-auto flex h-[62px] max-w-[1240px] items-center gap-3 px-4 text-[15px] font-medium md:gap-6 md:px-6">
@@ -48,14 +46,7 @@ export function Header({ onSearch }: { onSearch: () => void }) {
             {shortcut}
           </kbd>
         </button>
-        <button
-          type="button"
-          onClick={toggleTheme}
-          aria-label="Switch between light and dark"
-          className="grid size-9 place-items-center rounded-lg hover:bg-sunk"
-        >
-          <Contrast className="size-[18px]" />
-        </button>
+        <ThemeToggle />
       </div>
     </header>
   );

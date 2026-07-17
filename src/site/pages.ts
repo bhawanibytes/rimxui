@@ -70,9 +70,9 @@ export const pageGroups: { title: string; pages: Page[] }[] = [
       },
       { title: "Morphed button", path: ROUTES.morphedDocs, also: "animation" },
       {
-        title: "Dark mode",
+        title: "Theme toggle",
         path: ROUTES.darkModeDocs,
-        also: "theme toggle light",
+        also: "dark mode light",
       },
     ],
   },

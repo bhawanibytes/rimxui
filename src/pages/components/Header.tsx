@@ -4,7 +4,7 @@ import { Menu, X } from "lucide-react";
 import { Chip } from "@/components/ui/chip";
 import { Link, useLocation } from "react-router-dom";
 
-import DarkModeToggle from "@/components/DarkMode/dark";
+import { ThemeToggle } from "@/components/ui/theme-toggle";
 import { ROUTES } from "@/routes";
 
 const Header: React.FC = () => {
@@ -89,28 +89,12 @@ const Header: React.FC = () => {
                 </Link>
               </motion.div>
             ))}
-            <motion.button
-              // onClick={toggleTheme}
-              className=" rounded-full bg-gray-100 dark:bg-slate-800 hover:bg-gray-200 dark:hover:bg-slate-700 transition-colors"
-              whileHover={{ rotate: 15, scale: 1.1 }}
-              whileTap={{ scale: 0.9 }}
-              aria-label="Toggle theme"
-            >
-              <DarkModeToggle darkIcon="☀️" lightIcon="🌑" />
-            </motion.button>
+            <ThemeToggle variant="secondary" className="rounded-full" />
           </nav>
 
           {/* Mobile Menu Button */}
           <div className="md:hidden flex items-center space-x-4">
-            <motion.button
-              // onClick={toggleTheme}
-              className="p-1 rounded-full bg-gray-100 dark:bg-slate-800 hover:bg-gray-200 dark:hover:bg-slate-700 transition-colors"
-              whileHover={{ scale: 1.1 }}
-              whileTap={{ scale: 0.9 }}
-              aria-label="Toggle theme"
-            >
-              <DarkModeToggle darkIcon="☀️" lightIcon="🌑" />
-            </motion.button>
+            <ThemeToggle variant="secondary" className="rounded-full" />
             <motion.button
               onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
               whileTap={{ scale: 0.9 }}

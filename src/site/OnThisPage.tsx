@@ -7,7 +7,9 @@ export function OnThisPage() {
   const [current, setCurrent] = useState(0);
 
   useEffect(() => {
-    const headings = [...document.querySelectorAll("#content h2[id]")];
+    const headings = [
+      ...document.querySelectorAll("#content h2[id]:not(dialog *)"),
+    ];
     setSections(
       headings.map((heading) => ({
         id: heading.id,

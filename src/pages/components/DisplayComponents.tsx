@@ -7,16 +7,8 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardFooter } from "@/components/ui/card";
 import { Label } from "@/components/ui/label";
 import { Input } from "@/components/ui/input";
-import {
-  Modal,
-  ModalBody,
-  ModalClose,
-  ModalContent,
-  ModalDescription,
-  ModalFooter,
-  ModalTitle,
-  ModalTrigger,
-} from "@/components/Modals/modal";
+import DeleteProject from "@/docs/modal/delete";
+import deleteCode from "@/docs/modal/delete.tsx?raw";
 import { AnimationBalls } from "./AnimationBalls";
 
 const components = [
@@ -102,11 +94,7 @@ const components = [
         </div>
         <div>
           <Label>Password</Label>
-          <Input
-            type="password"
-            placeholder="Password"
-            className="mb-4"
-          />
+          <Input type="password" placeholder="Password" className="mb-4" />
         </div>
 
         <Button>Sign up</Button>
@@ -127,60 +115,9 @@ const components = [
   },
   {
     name: "Modal",
-    description: "Informative Modal messages with various severity levels",
-    demo: (
-      <Modal>
-        <div className="flex justify-center items-center ">
-          <ModalTrigger>
-            <button className="bg-emerald-600 text-white px-4 py-2 rounded-xl shadow-sm">
-              Complete
-            </button>
-          </ModalTrigger>
-        </div>
-        <ModalContent>
-          <ModalBody>
-            <div className="text-center">
-              <span className="text-emerald-500 text-6xl">🎉</span>
-              <ModalTitle className="mt-4">Success!</ModalTitle>
-              <ModalDescription>Your changes have been saved.</ModalDescription>
-            </div>
-          </ModalBody>
-          <ModalFooter>
-            <ModalClose>
-              <button className="w-full px-4 py-2 bg-emerald-600 text-white rounded-sm">
-                OK
-              </button>
-            </ModalClose>
-          </ModalFooter>
-        </ModalContent>
-      </Modal>
-    ),
-    code: `// RiMX UI Alert Examples
-<Modal>
-    <div className="flex justify-center items-center ">
-        <ModalTrigger>
-        <button className="bg-emerald-600 text-white px-4 py-2 rounded-xl shadow-sm">
-            Complete
-        </button>
-        </ModalTrigger>
-    </div>
-    <ModalContent>
-        <ModalBody>
-        <div className="text-center">
-            <span className="text-emerald-500 text-6xl">🎉</span>
-            <ModalTitle className="mt-4">Success!</ModalTitle>
-            <ModalDescription>Your changes have been saved.</ModalDescription>
-        </div>
-        </ModalBody>
-        <ModalFooter>
-        <ModalClose>
-            <button className="w-full px-4 py-2 bg-emerald-600 text-white rounded-sm">
-              OK
-            </button>
-        </ModalClose>
-        </ModalFooter>
-    </ModalContent>
-</Modal>`,
+    description: "Asks for one decision before people go on",
+    demo: <DeleteProject />,
+    code: deleteCode.trim(),
   },
 ];
 

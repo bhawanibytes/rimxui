@@ -70,18 +70,20 @@
     },
     {
       "name": "morphed-button",
-      "type": "registry:component",
-      "dependencies": ["react", "framer-motion"],
-      "title": "morphed-button",
-      "description": "This is the button we used in most of the work",
+      "type": "registry:ui",
+      "title": "Morphed button",
+      "description": "Shows that it is working, and that it worked.",
+      "author": "The RimxUi Team",
+      "dependencies": ["lucide-react"],
+      "registryDependencies": [
+        "https://rimxui.vercel.app/registry/button.json"
+      ],
       "files": [
         {
-          "path": "src/components/MorphedButton/Morphed.tsx",
-          "type": "registry:component",
-          "target": "src/components/ui/Morphed.tsx"
+          "path": "src/components/ui/morphed-button.tsx",
+          "type": "registry:ui"
         }
-      ],
-      "author": "The RimxUi Team"
+      ]
     },
     {
       "name": "countdown",
@@ -143,18 +145,16 @@
     },
     {
       "name": "modal",
-      "type": "registry:component",
-      "dependencies": ["framer-motion", "lucide-react"],
-      "title": "modal",
-      "description": "This is the button we used in most of the work",
+      "type": "registry:ui",
+      "title": "Modal",
+      "description": "Asks for one decision before people go on. Built on the browser's own dialog.",
+      "author": "The RimxUi Team",
       "files": [
         {
-          "path": "src/components/Modals/modal.tsx",
-          "type": "registry:component",
-          "target": "src/components/ui/modal.tsx"
+          "path": "src/components/ui/modal.tsx",
+          "type": "registry:ui"
         }
-      ],
-      "author": "The RimxUI Team "
+      ]
     },
     {
       "name": "navbar",
@@ -196,18 +196,17 @@
     },
     {
       "name": "toast",
-      "type": "registry:component",
-      "dependencies": ["framer-motion", "lucide-react"],
-      "title": "toast",
-      "description": "This is the button we used in most of the work",
+      "type": "registry:ui",
+      "title": "Toast",
+      "description": "Says what just happened, and goes away again.",
+      "author": "The RimxUi Team",
+      "dependencies": ["lucide-react"],
       "files": [
         {
-          "path": "src/components/Toasts/toast.tsx",
-          "type": "registry:component",
-          "target": "src/components/ui/toast.tsx"
+          "path": "src/components/ui/toast.tsx",
+          "type": "registry:ui"
         }
-      ],
-      "author": "The RimxUI Term"
+      ]
     },
     {
       "name": "sidebar",
@@ -308,22 +307,21 @@
       ]
     },
     {
-      "name": "dark-mode",
-      "type": "registry:component",
-      "title": "dark mode",
+      "name": "theme-toggle",
+      "type": "registry:ui",
+      "title": "Theme toggle",
+      "description": "Switches between light and dark, and remembers it.",
+      "author": "The RimxUi Team",
+      "dependencies": ["lucide-react"],
+      "registryDependencies": [
+        "https://rimxui.vercel.app/registry/button.json"
+      ],
       "files": [
         {
-          "path": "src/components/DarkMode/dark.tsx",
-          "type": "registry:component",
-          "target": "src/components/ui/dark.tsx"
-        },
-        {
-          "path": "src/components/DarkMode/ThemeProvider.tsx",
-          "type": "registry:component",
-          "target": "src/components/ui/ThemeProvider.tsx"
+          "path": "src/components/ui/theme-toggle.tsx",
+          "type": "registry:ui"
         }
-      ],
-      "author": "The RimxUi Team"
+      ]
     },
     {
       "name": "notification",
