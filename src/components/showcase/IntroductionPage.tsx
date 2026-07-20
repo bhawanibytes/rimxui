@@ -8,7 +8,6 @@ import {
 } from "lucide-react";
 import { Link } from "react-router-dom";
 import { Card, CardContent } from "@/components/ui/card";
-import { Typography } from "../../components/Typography/Typography";
 import { Button } from "@/components/ui/button";
 import { ROUTES } from "../../routes/routes";
 import { PreviewPageContainer } from "./common";
@@ -51,24 +50,18 @@ const IntroductionPage = () => {
     <PreviewPageContainer>
       {/* Introduction */}
       <section className="mb-12">
-        <Typography
-          type="heading"
-          level={1}
-          size="3xl"
-          weight="bold"
-          className="mb-6"
-        >
+        <h1 className="mb-6 text-3xl font-bold">
           Welcome to{" "}
           <span className="bg-linear-to-b from-zinc-900 to-zinc-500 dark:from-zinc-200 dark:to-zinc-900 bg-clip-text text-transparent font-bold">
             R<span className="text-red-500 drop-shadow-md">i</span>MX UI
           </span>{" "}
-        </Typography>
-        <Typography type="text" variant="secondary" size="lg" className="mb-8">
+        </h1>
+        <p className="mb-8 text-lg text-muted-foreground">
           RiMX UI is a modern React component library built with TypeScript and
           Tailwind CSS. It provides a comprehensive set of accessible,
           customizable components to help you build stunning web applications
           quickly and efficiently.
-        </Typography>
+        </p>
         <div className="flex gap-4">
           <Link to={ROUTES.docs}>
             <Button>Documentation</Button>
@@ -81,15 +74,7 @@ const IntroductionPage = () => {
 
       {/* Key Features */}
       <section className="mb-12">
-        <Typography
-          type="heading"
-          level={2}
-          size="2xl"
-          weight="semibold"
-          className="mb-6"
-        >
-          Key Features
-        </Typography>
+        <h2 className="mb-6 text-2xl font-semibold">Key Features</h2>
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
           {features.map((feature, index) => (
             <Card key={index} className="h-full">
@@ -97,18 +82,8 @@ const IntroductionPage = () => {
                 <div className="w-12 h-12 rounded-lg bg-linear-to-br from-purple-500 to-blue-500 flex items-center justify-center text-white mb-4">
                   {feature.icon}
                 </div>
-                <Typography
-                  type="heading"
-                  level={3}
-                  size="lg"
-                  weight="semibold"
-                  className="mb-2"
-                >
-                  {feature.title}
-                </Typography>
-                <Typography type="text" variant="secondary">
-                  {feature.description}
-                </Typography>
+                <h3 className="mb-2 text-lg font-semibold">{feature.title}</h3>
+                <p className="text-muted-foreground">{feature.description}</p>
               </CardContent>
             </Card>
           ))}
@@ -117,61 +92,23 @@ const IntroductionPage = () => {
 
       {/* Next Steps */}
       <section>
-        <Typography
-          type="heading"
-          level={2}
-          size="2xl"
-          weight="semibold"
-          className="mb-6"
-        >
-          Ready to Get Started?
-        </Typography>
+        <h2 className="mb-6 text-2xl font-semibold">Ready to Get Started?</h2>
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
           <Link to={ROUTES.componentsOverview}>
-            <Card className="h-full hover:border-primary-500 transition-colors hover:shadow-lg">
+            <Card className="h-full hover:border-primary transition-colors hover:shadow-lg">
               <CardContent className="p-6">
                 <div className="flex items-center gap-4 mb-4">
-                  <div className="w-10 h-10 rounded-lg bg-primary-50 dark:bg-primary-900/20 flex items-center justify-center">
-                    <Layers className="w-5 h-5 text-primary-600 dark:text-primary-400" />
+                  <div className="w-10 h-10 rounded-lg bg-primary/12 flex items-center justify-center">
+                    <Layers className="w-5 h-5 text-primary" />
                   </div>
-                  <Typography
-                    type="heading"
-                    level={3}
-                    size="lg"
-                    weight="semibold"
-                    className="mb-2"
-                  >
+                  <h3 className="mb-2 text-lg font-semibold">
                     Browse Components
-                  </Typography>
+                  </h3>
                 </div>
-                <Typography type="text" variant="secondary">
+                <p className="text-muted-foreground">
                   Explore our comprehensive collection of UI components and
                   their usage.
-                </Typography>
-              </CardContent>
-            </Card>
-          </Link>
-          <Link to={ROUTES.designSystemDocs}>
-            <Card className="h-full hover:border-primary-500 transition-colors hover:shadow-lg">
-              <CardContent className="p-6">
-                <div className="flex items-center gap-4 mb-4">
-                  <div className="w-10 h-10 rounded-lg bg-primary-50 dark:bg-primary-900/20 flex items-center justify-center">
-                    <Palette className="w-5 h-5 text-primary-600 dark:text-primary-400" />
-                  </div>
-                  <Typography
-                    type="heading"
-                    level={3}
-                    size="lg"
-                    weight="semibold"
-                    className="mb-2"
-                  >
-                    Design System
-                  </Typography>
-                </div>
-                <Typography type="text" variant="secondary">
-                  Learn about our color system, typography, and design
-                  principles.
-                </Typography>
+                </p>
               </CardContent>
             </Card>
           </Link>

@@ -1,5 +1,3 @@
-import { Typography } from "@/components/Typography";
-
 interface ShowcaseHeaderProps {
   title: string;
   description: string;
@@ -10,11 +8,7 @@ export const ShowcaseHeader: React.FC<ShowcaseHeaderProps> = ({
   title,
 }) => (
   <div className="flex flex-col gap-2">
-    <Typography type="heading" level={1} variant="default" size="2xl">
-      {title}
-    </Typography>
-    <Typography type="text" variant="secondary" size="lg" className="mt-2">
-      {description}
-    </Typography>
+    <h1 className="text-2xl font-semibold">{title}</h1>
+    <p className="mt-2 text-lg text-muted-foreground">{description}</p>
   </div>
 );

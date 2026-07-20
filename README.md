@@ -22,7 +22,7 @@ function App() {
 }
 ```
 
-There are 27 components. Each one has a page in the [docs](https://rimxui.vercel.app/docs/components) with examples and its install command.
+There are 20 components. Each one has a page in the [docs](https://rimxui.vercel.app/docs/components) with examples and its install command.
 
 ## Work on the project
 

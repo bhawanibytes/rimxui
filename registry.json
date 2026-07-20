@@ -86,21 +86,6 @@
       ]
     },
     {
-      "name": "countdown",
-      "type": "registry:component",
-      "dependencies": [],
-      "title": "countdown",
-      "description": "This is the button we used in most of the work",
-      "files": [
-        {
-          "path": "src/components/Counter/counter.tsx",
-          "type": "registry:component",
-          "target": "src/components/ui/counter.tsx"
-        }
-      ],
-      "author": "The RimxUI Term"
-    },
-    {
       "name": "otp-input",
       "type": "registry:ui",
       "title": "OTP input",
@@ -114,36 +99,6 @@
       ]
     },
     {
-      "name": "layout",
-      "type": "registry:component",
-      "dependencies": ["tailwind-merge"],
-      "title": "layout",
-      "description": "This is the button we used in most of the work",
-      "files": [
-        {
-          "path": "src/components/Layout/Layout.tsx",
-          "type": "registry:component",
-          "target": "src/components/Layout.tsx"
-        }
-      ],
-      "author": "The RimxUI Term"
-    },
-    {
-      "name": "list",
-      "type": "registry:component",
-      "dependencies": ["tailwind-merge", "clsx"],
-      "title": "list",
-      "description": "This is the button we used in most of the work",
-      "files": [
-        {
-          "path": "src/components/List/List.tsx",
-          "type": "registry:component",
-          "target": "src/components/List.tsx"
-        }
-      ],
-      "author": "The RimxUI Term"
-    },
-    {
       "name": "modal",
       "type": "registry:ui",
       "title": "Modal",
@@ -155,31 +110,6 @@
           "type": "registry:ui"
         }
       ]
-    },
-    {
-      "name": "navbar",
-      "type": "registry:component",
-      "dependencies": ["lucide-react"],
-      "title": "navbar",
-      "description": "This is the button we used in most of the work",
-      "files": [
-        {
-          "path": "src/components/Navbar/Navbarone.tsx",
-          "type": "registry:component",
-          "target": "src/components/ui/Navbarone.tsx"
-        },
-        {
-          "path": "src/components/Navbar/NavbarCenteredLogo.tsx",
-          "type": "registry:component",
-          "target": "src/components/ui/NavbarCenteredLogo.tsx"
-        },
-        {
-          "path": "src/components/Navbar/NavbarGradient.tsx",
-          "type": "registry:component",
-          "target": "src/components/ui/NavbarGradient.tsx"
-        }
-      ],
-      "author": "The RimxUI Team"
     },
     {
       "name": "radio-button",
@@ -207,36 +137,6 @@
           "type": "registry:ui"
         }
       ]
-    },
-    {
-      "name": "sidebar",
-      "type": "registry:component",
-      "dependencies": ["lucide-react"],
-      "title": "toast",
-      "description": "This is the button we used in most of the work",
-      "files": [
-        {
-          "path": "src/components/Sidebar/Sidebar.tsx",
-          "type": "registry:component",
-          "target": "src/components/ui/Sidebar.tsx"
-        }
-      ],
-      "author": "The RimxUI Term"
-    },
-    {
-      "name": "typography",
-      "type": "registry:component",
-      "dependencies": ["tailwind-merge", "clsx"],
-      "title": "typography",
-      "description": "This is the button we used in most of the work",
-      "files": [
-        {
-          "path": "src/components/Typography/Typography.tsx",
-          "type": "registry:component",
-          "target": "src/components/Typography.tsx"
-        }
-      ],
-      "author": "The RimxUI Term"
     },
     {
       "name": "cli-tabs",
@@ -322,30 +222,6 @@
           "type": "registry:ui"
         }
       ]
-    },
-    {
-      "name": "notification",
-      "type": "registry:component",
-      "title": "Notification with sound",
-      "dependencies": ["lucide-react", "framer-motion"],
-      "files": [
-        {
-          "path": "src/components/ChatNotification/ChatNotification.tsx",
-          "type": "registry:component",
-          "target": "src/components/ui/ChatNotification/ChatNotification.tsx"
-        },
-        {
-          "path": "src/components/ChatNotification/NotificationContainer.tsx",
-          "type": "registry:component",
-          "target": "src/components/ui/ChatNotification/NotificationContainer.tsx"
-        },
-        {
-          "path": "src/components/ChatNotification/NotificationManager.tsx",
-          "type": "registry:component",
-          "target": "src/components/ui/ChatNotification/NotificationManager.tsx"
-        }
-      ],
-      "author": "The RimxUi Team"
     },
     {
       "name": "breadcrumbs",

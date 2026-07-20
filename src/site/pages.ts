@@ -76,21 +76,6 @@ export const pageGroups: { title: string; pages: Page[] }[] = [
       },
     ],
   },
-  {
-    // These pages go in step 4 of the roadmap.
-    title: "Version 1 only",
-    pages: [
-      { title: "Design system", path: ROUTES.designSystemDocs },
-      { title: "Shadows", path: ROUTES.shadowsDocs },
-      { title: "Typography", path: ROUTES.typographyDocs },
-      { title: "Layout", path: ROUTES.layoutDocs },
-      { title: "List", path: ROUTES.listsDocs },
-      { title: "Navbar", path: ROUTES.NavbarPage },
-      { title: "Sidebar", path: ROUTES.SidebarPagePage },
-      { title: "Countdown", path: ROUTES.counterDocs },
-      { title: "Chat notification", path: ROUTES.notificationDocs },
-    ],
-  },
 ];
 
 export const pages = pageGroups.flatMap((group) => group.pages);

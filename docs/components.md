@@ -56,9 +56,9 @@ This needs a project where `npx shadcn@latest init` was run once. The RiMX look 
 | Chat message             | new                                 | planned |
 | Streaming answer         | new                                 | planned |
 | Source list              | new                                 | planned |
-| Layout, List, Typography | remove: Tailwind classes do this    | today   |
-| Navbar, Sidebar          | remove: every project needs its own | today   |
-| Countdown                | remove: rarely needed               | today   |
-| Chat notification        | remove: part of Toast               | today   |
+| Layout, List, Typography | remove: Tailwind classes do this    | removed |
+| Navbar, Sidebar          | remove: every project needs its own | removed |
+| Countdown                | remove: rarely needed               | removed |
+| Chat notification        | remove: part of Toast               | removed |
 
 20 stay and 4 are new, so version 2 has 24.

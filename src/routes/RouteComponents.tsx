@@ -36,39 +36,11 @@ export const ROUTE_COMPONENTS: RouteObject[] = [
             () => import("@/components/showcase/ComponentsPage"),
           ),
           page(
-            CHILD_ROUTES.docs.navbarpage,
-            () => import("@/components/showcase/NavbarPage"),
-          ),
-          page(
-            CHILD_ROUTES.docs.sidebarpage,
-            () => import("@/components/showcase/SidebarPage"),
-          ),
-          page(
             CHILD_ROUTES.docs.paginationpage,
             () => import("@/docs/pagination/page"),
           ),
-          page(
-            CHILD_ROUTES.docs.designSystem,
-            () => import("@/components/showcase/DesignSystemShowcasePage"),
-          ),
-          page(
-            CHILD_ROUTES.docs.typography,
-            () => import("@/components/showcase/TypographyPage"),
-          ),
           page(CHILD_ROUTES.docs.buttons, () => import("@/docs/button/page")),
           page(CHILD_ROUTES.docs.cards, () => import("@/docs/card/page")),
-          page(
-            CHILD_ROUTES.docs.lists,
-            () => import("@/components/showcase/ListPage"),
-          ),
-          page(
-            CHILD_ROUTES.docs.layout,
-            () => import("@/components/showcase/LayoutPage"),
-          ),
-          page(
-            CHILD_ROUTES.docs.shadows,
-            () => import("@/components/showcase/ShadowShowcase"),
-          ),
           page(CHILD_ROUTES.docs.modals, () => import("@/docs/modal/page")),
           page(CHILD_ROUTES.docs.toasts, () => import("@/docs/toast/page")),
           page(
@@ -85,16 +57,8 @@ export const ROUTE_COMPONENTS: RouteObject[] = [
             () => import("@/docs/accordion/page"),
           ),
           page(
-            CHILD_ROUTES.docs.counter,
-            () => import("@/components/showcase/CounterPage"),
-          ),
-          page(
             CHILD_ROUTES.docs.darkMode,
             () => import("@/docs/theme-toggle/page"),
-          ),
-          page(
-            CHILD_ROUTES.docs.notification,
-            () => import("@/components/showcase/NotificationPage"),
           ),
           page(CHILD_ROUTES.docs.label, () => import("@/docs/label/page")),
           page(CHILD_ROUTES.docs.input, () => import("@/docs/input/page")),

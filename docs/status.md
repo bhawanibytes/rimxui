@@ -4,7 +4,7 @@
 
 ## Works
 
-- 27 components that install with one command and build in a new project
+- 20 components that install with one command and build in a new project
 - The RiMX theme, installable with one command
 - A docs page for each, with live examples and code
 - Light and dark mode on the site
@@ -12,24 +12,17 @@
 
 ## In progress
 
-- Version 2: the design is chosen and written down in [design.md](design.md). The foundation (step 2) and the docs site (step 3) are done. Of the components (step 4), all 20 that stay are rebuilt. The old ones that go are still there
+- Version 2: the design is chosen and written down in [design.md](design.md). The foundation (step 2) and the docs site (step 3) are done. The 20 components that stay are rebuilt and the others are gone (step 4). Next: the components for AI apps (step 5)
 
 ## Known problems
 
 Each one is solved by the roadmap step in the last column.
 
-| Problem                                                                                   | Step  |
-| ----------------------------------------------------------------------------------------- | ----- |
-| Old components use colours like `primary-500`, which neither shadcn nor the new theme has | 4     |
-| Components use different blues, greys and corners                                         | 2, 4  |
-| Preview and code of an example are written twice and can differ                           | 4     |
-| Navbars stay white in dark mode                                                           | 4     |
-| About a third of the components don't accept `className`                                  | 4     |
-| The sidebar has no information for screen readers                                         | 4     |
-| A toast appears behind an open modal                                                      | later |
-| The install guide still describes Tailwind 3                                              | 6     |
-| 6 components have the same wrong description in `registry.json`                           | 4     |
-| 32 ESLint errors, all unneeded backslashes                                                | 4     |
+| Problem                                        | Step  |
+| ---------------------------------------------- | ----- |
+| A toast appears behind an open modal           | later |
+| The install guide still describes Tailwind 3   | 6     |
+| 32 ESLint errors, all in the old install guide | 6     |
 
 ## Doesn't exist
 
