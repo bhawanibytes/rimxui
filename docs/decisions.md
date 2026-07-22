@@ -75,3 +75,11 @@ The site stays on Vite and React Router. A move to Next.js would cost days and w
 ## No theme provider
 
 The class `dark` on `<html>` is the only state. The browser remembers the choice, and no component needs to know it. Version 1 wrapped the whole app for one button.
+
+## The AI components know no AI service
+
+They take text and give text back, so they work with any service. The page of the prompt box shows the whole chat with the AI SDK, because most people use it.
+
+## A streaming answer shows whole words
+
+Answers arrive in uneven pieces. The component shows them at an even speed and waits until a word is complete, because half a word at the end of a line can jump to the next one.

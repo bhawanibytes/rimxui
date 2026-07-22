@@ -39,6 +39,22 @@ export const ROUTE_COMPONENTS: RouteObject[] = [
             CHILD_ROUTES.docs.paginationpage,
             () => import("@/docs/pagination/page"),
           ),
+          page(
+            CHILD_ROUTES.docs.promptBox,
+            () => import("@/docs/prompt-box/page"),
+          ),
+          page(
+            CHILD_ROUTES.docs.chatMessage,
+            () => import("@/docs/chat-message/page"),
+          ),
+          page(
+            CHILD_ROUTES.docs.streamingAnswer,
+            () => import("@/docs/streaming-answer/page"),
+          ),
+          page(
+            CHILD_ROUTES.docs.sourceList,
+            () => import("@/docs/source-list/page"),
+          ),
           page(CHILD_ROUTES.docs.buttons, () => import("@/docs/button/page")),
           page(CHILD_ROUTES.docs.cards, () => import("@/docs/card/page")),
           page(CHILD_ROUTES.docs.modals, () => import("@/docs/modal/page")),

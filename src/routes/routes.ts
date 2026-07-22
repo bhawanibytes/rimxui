@@ -1,6 +1,10 @@
 export const CHILD_ROUTES = {
   docs: {
     components: "components",
+    promptBox: "prompt-box",
+    chatMessage: "chat-message",
+    streamingAnswer: "streaming-answer",
+    sourceList: "source-list",
     buttons: "button",
     cards: "card",
     modals: "modal",
@@ -29,6 +33,10 @@ export const ROUTES = {
   docs: "/docs",
   installation: "/docs/installation",
   componentsOverview: `/docs/${CHILD_ROUTES.docs.components}`,
+  promptBoxDocs: `/docs/${CHILD_ROUTES.docs.promptBox}`,
+  chatMessageDocs: `/docs/${CHILD_ROUTES.docs.chatMessage}`,
+  streamingAnswerDocs: `/docs/${CHILD_ROUTES.docs.streamingAnswer}`,
+  sourceListDocs: `/docs/${CHILD_ROUTES.docs.sourceList}`,
   buttonsDocs: `/docs/${CHILD_ROUTES.docs.buttons}`,
   cardsDocs: `/docs/${CHILD_ROUTES.docs.cards}`,
   modalsDocs: `/docs/${CHILD_ROUTES.docs.modals}`,

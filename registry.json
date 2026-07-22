@@ -327,6 +327,60 @@
           "type": "registry:ui"
         }
       ]
+    },
+    {
+      "name": "prompt-box",
+      "type": "registry:ui",
+      "title": "Prompt box",
+      "description": "Where people write to an AI. Grows with the text, and becomes a stop button while the answer arrives.",
+      "author": "The RimxUi Team",
+      "dependencies": ["lucide-react"],
+      "files": [
+        {
+          "path": "src/components/ui/prompt-box.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "chat-message",
+      "type": "registry:ui",
+      "title": "Chat message",
+      "description": "One question or one answer in a chat, with copy.",
+      "author": "The RimxUi Team",
+      "dependencies": ["lucide-react"],
+      "files": [
+        {
+          "path": "src/components/ui/chat-message.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "streaming-answer",
+      "type": "registry:ui",
+      "title": "Streaming answer",
+      "description": "Text that appears while the AI is still writing, evenly and without jumping.",
+      "author": "The RimxUi Team",
+      "files": [
+        {
+          "path": "src/components/ui/streaming-answer.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "source-list",
+      "type": "registry:ui",
+      "title": "Source list",
+      "description": "Shows where an answer comes from, with small numbers for the text.",
+      "author": "The RimxUi Team",
+      "files": [
+        {
+          "path": "src/components/ui/source-list.tsx",
+          "type": "registry:ui"
+        }
+      ]
     }
   ]
 }

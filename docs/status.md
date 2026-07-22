@@ -4,7 +4,7 @@
 
 ## Works
 
-- 20 components that install with one command and build in a new project
+- 24 components that install with one command and build in a new project
 - The RiMX theme, installable with one command
 - A docs page for each, with live examples and code
 - Light and dark mode on the site
@@ -12,7 +12,7 @@
 
 ## In progress
 
-- Version 2: the design is chosen and written down in [design.md](design.md). The foundation (step 2) and the docs site (step 3) are done. The 20 components that stay are rebuilt and the others are gone (step 4). Next: the components for AI apps (step 5)
+- Version 2: the design is chosen and written down in [design.md](design.md). The foundation (step 2) and the docs site (step 3) are done. All 24 components are done, 20 rebuilt and 4 new ones for AI apps (steps 4 and 5). Next: the home page and the guides (step 6)
 
 ## Known problems
 

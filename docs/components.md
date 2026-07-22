@@ -52,10 +52,10 @@ This needs a project where `npx shadcn@latest init` was run once. The RiMX look 
 | Toast                    | keep, takes over Chat notification  | done    |
 | Morphed button           | keep                                | done    |
 | Dark mode                | keep, named Theme toggle            | done    |
-| Prompt box               | new                                 | planned |
-| Chat message             | new                                 | planned |
-| Streaming answer         | new                                 | planned |
-| Source list              | new                                 | planned |
+| Prompt box               | new                                 | done    |
+| Chat message             | new                                 | done    |
+| Streaming answer         | new                                 | done    |
+| Source list              | new                                 | done    |
 | Layout, List, Typography | remove: Tailwind classes do this    | removed |
 | Navbar, Sidebar          | remove: every project needs its own | removed |
 | Countdown                | remove: rarely needed               | removed |

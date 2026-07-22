@@ -42,10 +42,10 @@ Rebuilt by the rules in [components.md](components.md), one group per commit, ea
 
 ## 5. Components for AI apps
 
-- [ ] Prompt box: grows with the text, Enter sends, Stop while an answer is running
-- [ ] Chat message: user and assistant, with copy
-- [ ] Streaming answer: text that appears as it arrives, without jumping
-- [ ] Source list: numbered sources that belong to an answer
+- [x] Prompt box: grows with the text, Enter sends, Stop while an answer is running
+- [x] Chat message: user and assistant, with copy
+- [x] Streaming answer: text that appears as it arrives, without jumping
+- [x] Source list: numbered sources that belong to an answer
 
 ## 6. Home page and guide
 

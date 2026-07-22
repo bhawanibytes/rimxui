@@ -22,6 +22,31 @@ export const pageGroups: { title: string; pages: Page[] }[] = [
     ],
   },
   {
+    title: "AI apps",
+    pages: [
+      {
+        title: "Prompt box",
+        path: ROUTES.promptBoxDocs,
+        also: "ai chat input composer",
+      },
+      {
+        title: "Chat message",
+        path: ROUTES.chatMessageDocs,
+        also: "ai bubble conversation",
+      },
+      {
+        title: "Streaming answer",
+        path: ROUTES.streamingAnswerDocs,
+        also: "ai text typing markdown",
+      },
+      {
+        title: "Source list",
+        path: ROUTES.sourceListDocs,
+        also: "ai citation reference rag",
+      },
+    ],
+  },
+  {
     title: "Forms",
     pages: [
       { title: "Button", path: ROUTES.buttonsDocs },
