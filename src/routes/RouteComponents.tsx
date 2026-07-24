@@ -1,5 +1,5 @@
 import type { ComponentType } from "react";
-import type { RouteObject } from "react-router-dom";
+import { redirect, type RouteObject } from "react-router-dom";
 import { DocsLayout } from "@/site/DocsLayout";
 import { ErrorPage } from "@/site/ErrorPage";
 import { CHILD_ROUTES, ROUTES } from "./routes";
@@ -23,17 +23,13 @@ export const ROUTE_COMPONENTS: RouteObject[] = [
         path: ROUTES.docs,
         Component: DocsLayout,
         children: [
-          page(
-            ROUTES.docs,
-            () => import("@/components/showcase/IntroductionPage"),
-          ),
-          page(
-            ROUTES.installation,
-            () => import("@/components/Installation/Installation"),
-          ),
+          page(ROUTES.docs, () => import("@/docs/get-started/page")),
+          page(ROUTES.theming, () => import("@/docs/theming/page")),
+          // The address in version 1
+          { path: "installation", loader: () => redirect(ROUTES.docs) },
           page(
             ROUTES.componentsOverview,
-            () => import("@/components/showcase/ComponentsPage"),
+            () => import("@/docs/all-components/page"),
           ),
           page(
             CHILD_ROUTES.docs.paginationpage,

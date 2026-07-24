@@ -12,11 +12,15 @@ export const pageGroups: { title: string; pages: Page[] }[] = [
   {
     title: "Start here",
     pages: [
-      { title: "Introduction", path: ROUTES.docs },
       {
-        title: "Installation",
-        path: ROUTES.installation,
-        also: "setup get started",
+        title: "Get started",
+        path: ROUTES.docs,
+        also: "installation setup introduction",
+      },
+      {
+        title: "Theming",
+        path: ROUTES.theming,
+        also: "colours css font dark mode shadcn",
       },
       { title: "All components", path: ROUTES.componentsOverview },
     ],

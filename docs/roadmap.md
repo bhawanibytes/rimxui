@@ -51,9 +51,9 @@ Rebuilt by the rules in [components.md](components.md), one group per commit, ea
 
 - [ ] Home page with the wall of app screens and the four themes
 - [ ] Team section, and a credit on each component page
-- [ ] "Get started" guide: two commands instead of seven steps
-- [ ] "Theming" guide with the theme builder
-- [ ] README for version 2
+- [x] "Get started" guide: two commands instead of seven steps
+- [x] "Theming" guide with the theme builder
+- [x] README for version 2
 
 ## 7. Release
 

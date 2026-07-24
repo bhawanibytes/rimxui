@@ -83,3 +83,7 @@ They take text and give text back, so they work with any service. The page of th
 ## A streaming answer shows whole words
 
 Answers arrive in uneven pieces. The component shows them at an even speed and waits until a word is complete, because half a word at the end of a line can jump to the next one.
+
+## "Get started" only says what was tried
+
+Every command of the guide was run: new projects with Vite and Next.js, and an existing Vite project. That showed two things the first draft had wrong: `shadcn init` doesn't add Tailwind to an existing project, and it brings its own `button.tsx`, so people are asked about replacing it. Run the commands again before a release, because shadcn changes often.

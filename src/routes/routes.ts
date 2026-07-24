@@ -31,7 +31,7 @@ export const CHILD_ROUTES = {
 export const ROUTES = {
   home: "/",
   docs: "/docs",
-  installation: "/docs/installation",
+  theming: "/docs/theming",
   componentsOverview: `/docs/${CHILD_ROUTES.docs.components}`,
   promptBoxDocs: `/docs/${CHILD_ROUTES.docs.promptBox}`,
   chatMessageDocs: `/docs/${CHILD_ROUTES.docs.chatMessage}`,

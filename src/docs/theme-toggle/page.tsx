@@ -1,8 +1,7 @@
 import { Button } from "@/components/ui/button";
 import { ThemeToggle } from "@/components/ui/theme-toggle";
 import source from "@/components/ui/theme-toggle.tsx?raw";
-import { Code } from "@/site/Code";
-import { CopyButton } from "@/site/CopyButton";
+import { CodeBlock } from "@/site/CodeBlock";
 import { Choice } from "@/site/Choice";
 import { DocPage, Section } from "@/site/DocPage";
 import { Example } from "@/site/Example";
@@ -64,16 +63,7 @@ export default function ThemeTogglePage() {
         title="No white flash"
         intro="Put this in the <head> of your page. It sets the theme before anything is drawn."
       >
-        <div className="relative overflow-hidden rounded-2xl border border-hair bg-sunk">
-          <div className="overflow-x-auto px-[18px] py-4">
-            <Code>{headScript}</Code>
-          </div>
-          <CopyButton
-            text={headScript}
-            label="Copy code"
-            className="absolute top-2.5 right-2.5"
-          />
-        </div>
+        <CodeBlock>{headScript}</CodeBlock>
       </Section>
       <Section
         title="Options"

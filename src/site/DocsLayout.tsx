@@ -81,7 +81,13 @@ export function DocsLayout() {
         </main>
       </div>
       <Footer />
-      <ScrollRestoration />
+      <ScrollRestoration
+        // Every page opened by its address has the key "default". Without this,
+        // it would get the scroll position of the page before
+        getKey={({ key, pathname, hash }) =>
+          key === "default" ? pathname + hash : key
+        }
+      />
     </>
   );
 }

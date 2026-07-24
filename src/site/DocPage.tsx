@@ -1,20 +1,20 @@
 import type { ReactNode } from "react";
 import { CodeXml } from "lucide-react";
 import { CopyForAI } from "./CopyForAI";
-import { InstallCommand } from "./InstallCommand";
+import { InstallCommand } from "./Command";
 import { OnThisPage } from "./OnThisPage";
 
 type DocPageProps = {
   title: string;
   lead: string;
-  /** Name in registry.json, which is also the file name. */
-  name: string;
+  /** Name in registry.json, which is also the file name. Guides have none. */
+  name?: string;
   /** Who built the first version. */
   author?: { name: string; github: string };
   children: ReactNode;
 };
 
-/** The page of one component. */
+/** The page of one component, or a guide. */
 export function DocPage({ title, lead, name, author, children }: DocPageProps) {
   return (
     <div className="grid gap-14 lg:grid-cols-[minmax(0,1fr)_148px]">
@@ -25,19 +25,21 @@ export function DocPage({ title, lead, name, author, children }: DocPageProps) {
           </h1>
           <div className="flex gap-1.5">
             <CopyForAI />{" "}
-            <a
-              href={`https://github.com/bhawanibytes/rimxui/blob/main/src/components/ui/${name}.tsx`}
-              className="flex h-8.5 items-center gap-1.5 rounded-lg border px-3 text-sm font-medium hover:bg-sunk"
-            >
-              <CodeXml className="size-4" />
-              Source
-            </a>
+            {name && (
+              <a
+                href={`https://github.com/bhawanibytes/rimxui/blob/main/src/components/ui/${name}.tsx`}
+                className="flex h-8.5 items-center gap-1.5 rounded-lg border px-3 text-sm font-medium hover:bg-sunk"
+              >
+                <CodeXml className="size-4" />
+                Source
+              </a>
+            )}
           </div>
         </div>
         <p className="mt-2 max-w-[38em] text-lg text-muted-foreground">
           {lead}
         </p>
-        <InstallCommand name={name} />
+        {name && <InstallCommand name={name} />}
         {children}
         {author && (
           <p data-skip className="mt-13 text-[15px] text-muted-foreground">

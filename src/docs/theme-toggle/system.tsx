@@ -1,9 +1,12 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { Label } from "@/components/ui/label";
 import { Select } from "@/components/ui/select";
 
 export default function ThemeSetting() {
-  const [theme, setTheme] = useState(localStorage.getItem("theme") ?? "system");
+  const [theme, setTheme] = useState("system");
+
+  // Read it here, because a server has no localStorage
+  useEffect(() => setTheme(localStorage.getItem("theme") ?? "system"), []);
 
   function choose(next: string) {
     setTheme(next);

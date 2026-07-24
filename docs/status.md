@@ -12,17 +12,15 @@
 
 ## In progress
 
-- Version 2: the design is chosen and written down in [design.md](design.md). The foundation (step 2) and the docs site (step 3) are done. All 24 components are done, 20 rebuilt and 4 new ones for AI apps (steps 4 and 5). Next: the home page and the guides (step 6)
+- Version 2: the design is chosen and written down in [design.md](design.md). The foundation (step 2) and the docs site (step 3) are done. All 24 components are done, 20 rebuilt and 4 new ones for AI apps (steps 4 and 5). The guides are done too. Next: the home page (step 6)
 
 ## Known problems
 
 Each one is solved by the roadmap step in the last column.
 
-| Problem                                        | Step  |
-| ---------------------------------------------- | ----- |
-| A toast appears behind an open modal           | later |
-| The install guide still describes Tailwind 3   | 6     |
-| 32 ESLint errors, all in the old install guide | 6     |
+| Problem                              | Step  |
+| ------------------------------------ | ----- |
+| A toast appears behind an open modal | later |
 
 ## Doesn't exist
 

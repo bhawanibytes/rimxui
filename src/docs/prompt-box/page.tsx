@@ -1,7 +1,6 @@
 import { PromptBox } from "@/components/ui/prompt-box";
 import source from "@/components/ui/prompt-box.tsx?raw";
-import { Code } from "@/site/Code";
-import { CopyButton } from "@/site/CopyButton";
+import { CodeBlock } from "@/site/CodeBlock";
 import { Choice } from "@/site/Choice";
 import { DocPage, Section } from "@/site/DocPage";
 import { Example } from "@/site/Example";
@@ -117,16 +116,7 @@ export default function PromptBoxPage() {
         title="With the AI SDK"
         intro="The whole chat, with useChat from @ai-sdk/react."
       >
-        <div className="relative overflow-hidden rounded-2xl border border-hair bg-sunk">
-          <div className="max-h-[420px] overflow-auto px-[18px] py-4">
-            <Code>{aiSdkCode}</Code>
-          </div>
-          <CopyButton
-            text={aiSdkCode}
-            label="Copy code"
-            className="absolute top-2.5 right-2.5"
-          />
-        </div>
+        <CodeBlock>{aiSdkCode}</CodeBlock>
       </Section>
       <Section
         title="Options"

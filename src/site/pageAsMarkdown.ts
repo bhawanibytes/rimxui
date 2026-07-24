@@ -2,7 +2,7 @@
 export function pageAsMarkdown(element: Element) {
   const page = element.closest("article")!;
   const parts = page.querySelectorAll<HTMLElement>(
-    "h1, h2, h3, p, pre, tr, [data-command]",
+    "h1, h2, h3, summary, p, pre, tr, [data-command]",
   );
   return (
     [...parts]
@@ -22,11 +22,12 @@ function partAsMarkdown(part: HTMLElement) {
     case "H2":
       return `## ${text}`;
     case "H3":
+    case "SUMMARY":
       return `### ${text}`;
     case "PRE":
       return `\`\`\`tsx\n${text}\n\`\`\``;
     case "CODE":
-      return `Install: \`${text}\``;
+      return `Run: \`${text}\``;
     case "TR": {
       const cells = [...part.children].map((cell) =>
         (cell as HTMLElement).innerText
