@@ -40,10 +40,10 @@ pnpm dev
 Who built what in the first version:
 
 - [Bhawani Singh](https://github.com/bhawanibytes): docs site, install commands, CLI tabs
-- [Kartik Dhawan](https://github.com/kartik-dhawan-dev): Typography, Layout, List, Countdown
-- [Vansh Singh Sura](https://github.com/Vansh-2962): Card, installation guide
-- [Abhishek Sajwan](https://github.com/abhisheksajwan07): Accordion, Chip, OTP input, Morphed button, Skeleton, Theme toggle, Chat notification
-- [Vinay Rajput](https://github.com/vinayrajput05): Button
-- [Md Arshad](https://github.com/mdArshad10): Input, Textarea, Label, Select, Checkbox, Radio button, Switch
+- [Kartik Dhawan](https://github.com/kartik-dhawan-dev): docs layout, theme, Typography, Layout, List
+- [Abhishek Sajwan](https://github.com/abhisheksajwan07): Accordion, Chip, OTP input, Morphed button, Skeleton, Theme toggle, Chat notification, Countdown
+- [Vansh Singh Sura](https://github.com/Vansh-2962): home page, installation guide, Card
+- [Md Arshad](https://github.com/mdArshad10): Input, Textarea, Label, Select, Checkbox, Radio button, Switch, first install files
 - [Rohit Rana](https://github.com/rohittrana): Navbar, Sidebar, Breadcrumbs, Pagination
 - [Pawan Prajapat](https://github.com/Pawan-Prajapat): Modal, Toast
+- [Vinay Rajput](https://github.com/vinayrajput05): Button

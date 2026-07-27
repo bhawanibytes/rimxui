@@ -49,8 +49,8 @@ Rebuilt by the rules in [components.md](components.md), one group per commit, ea
 
 ## 6. Home page and guide
 
-- [ ] Home page with the wall of app screens and the four themes
-- [ ] Team section, and a credit on each component page
+- [x] Home page with the wall of app screens and the four themes
+- [x] Team section, and a credit on each component page
 - [x] "Get started" guide: two commands instead of seven steps
 - [x] "Theming" guide with the theme builder
 - [x] README for version 2

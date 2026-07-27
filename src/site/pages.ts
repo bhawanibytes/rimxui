@@ -1,6 +1,6 @@
 import { ROUTES } from "../routes/routes";
 
-type Page = {
+export type Page = {
   title: string;
   path: string;
   /** Other words people search for */
@@ -108,3 +108,7 @@ export const pageGroups: { title: string; pages: Page[] }[] = [
 ];
 
 export const pages = pageGroups.flatMap((group) => group.pages);
+
+/** Without the guides. */
+export const componentGroups = pageGroups.slice(1);
+export const components = componentGroups.flatMap((group) => group.pages);

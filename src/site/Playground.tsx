@@ -3,6 +3,7 @@ import { Smartphone } from "lucide-react";
 import { Switch } from "@/components/ui/switch";
 import { Code } from "./Code";
 import { CopyButton } from "./CopyButton";
+import { themes, usePreviewTheme } from "./themes";
 
 /** A list is a choice, its first value is the default. `false` is a switch. */
 type Options = Record<string, readonly string[] | false>;
@@ -145,32 +146,20 @@ export function Playground<const O extends Options>({
   );
 }
 
-const themes = [
-  { id: "iris", look: "rounded bg-[#8475ff]" },
-  { id: "mono", look: "rounded-[3px] bg-[#141416] dark:bg-[#f2f2f4]" },
-  { id: "coral", look: "rounded-full bg-[#ff6f59]" },
-  { id: "moss", look: "rounded-[1px] bg-[#3fc581]" },
-];
-
 /** Changes the theme of all previews. The themes are in themes.css. */
 function ThemePicker() {
-  const [theme, setTheme] = useState(
-    document.documentElement.dataset.theme ?? "iris",
-  );
+  const { theme, choose } = usePreviewTheme();
 
   return (
     <div role="group" aria-label="Theme" className="flex">
-      {themes.map(({ id, look }) => (
+      {themes.map(({ id, name, look }) => (
         <button
           key={id}
           type="button"
-          aria-label={id}
-          title={id}
+          aria-label={name}
+          title={name}
           aria-pressed={theme === id}
-          onClick={() => {
-            document.documentElement.dataset.theme = id;
-            setTheme(id);
-          }}
+          onClick={() => choose(id)}
           className="group grid size-8 place-items-center"
         >
           <span

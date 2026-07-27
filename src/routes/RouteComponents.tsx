@@ -2,6 +2,7 @@ import type { ComponentType } from "react";
 import { redirect, type RouteObject } from "react-router-dom";
 import { DocsLayout } from "@/site/DocsLayout";
 import { ErrorPage } from "@/site/ErrorPage";
+import { SiteLayout } from "@/site/SiteLayout";
 import { CHILD_ROUTES, ROUTES } from "./routes";
 
 /** A page whose code only loads when someone opens it. */
@@ -14,6 +15,7 @@ function page(
 
 export const ROUTE_COMPONENTS: RouteObject[] = [
   {
+    Component: SiteLayout,
     ErrorBoundary: ErrorPage,
     // Shown while the code of the first page loads
     HydrateFallback: () => null,

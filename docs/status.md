@@ -12,7 +12,7 @@
 
 ## In progress
 
-- Version 2: the design is chosen and written down in [design.md](design.md). The foundation (step 2) and the docs site (step 3) are done. All 24 components are done, 20 rebuilt and 4 new ones for AI apps (steps 4 and 5). The guides are done too. Next: the home page (step 6)
+- Version 2: the design is chosen and written down in [design.md](design.md). The foundation (step 2) and the docs site (step 3) are done. All 24 components are done, 20 rebuilt and 4 new ones for AI apps (steps 4 and 5). The home page and the guides are done too (step 6). Next: the release (step 7)
 
 ## Known problems
 

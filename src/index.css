@@ -128,6 +128,13 @@
   scrollbar-width: none;
 }
 
+/* The circle on the home page needs both pictures without their own fading */
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation: none;
+  mix-blend-mode: normal;
+}
+
 /* The colour slider on the page "Theming" */
 .hue {
   appearance: none;
