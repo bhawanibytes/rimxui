@@ -60,7 +60,7 @@ export function MorphedButton({
     >
       <span
         style={{ width }}
-        className="flex justify-center overflow-hidden transition-[width] duration-300 motion-reduce:transition-none"
+        className="flex justify-center overflow-hidden transition-[width] duration-300 ease-out motion-reduce:transition-none"
       >
         <span
           key={state}

@@ -10,7 +10,7 @@ type PaginationProps = React.ComponentProps<"nav"> & {
 };
 
 const itemClass =
-  "grid h-8 min-w-7 cursor-pointer place-items-center rounded-lg px-1 text-sm font-medium tabular-nums outline-hidden transition-colors hover:bg-foreground/8 focus-visible:ring-3 focus-visible:ring-ring/40 disabled:pointer-events-none disabled:opacity-40 @xs:min-w-8 aria-[current=page]:bg-primary aria-[current=page]:text-primary-foreground motion-reduce:transition-none [&_svg]:size-4";
+  "grid h-8 min-w-7 cursor-pointer place-items-center rounded-lg px-1 text-sm font-medium tabular-nums outline-hidden transition hover:bg-foreground/8 active:scale-92 focus-visible:ring-3 focus-visible:ring-ring/40 disabled:pointer-events-none disabled:opacity-40 @xs:min-w-8 aria-[current=page]:bg-primary aria-[current=page]:text-primary-foreground motion-reduce:transition-none [&_svg]:size-4";
 
 export function Pagination({
   page,

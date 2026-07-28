@@ -1,13 +1,17 @@
 import { SearchIcon } from "lucide-react";
-import { Link, NavLink } from "react-router-dom";
+import { Link, useLocation } from "react-router-dom";
 import { ThemeToggle } from "@/components/ui/theme-toggle";
 import { ROUTES } from "../routes/routes";
 
-const linkClass = "hover:text-foreground aria-[current=page]:text-foreground";
+const linkClass = "hover:text-foreground aria-[current]:text-foreground";
 
 const shortcut = /Mac|iPhone|iPad/.test(navigator.platform) ? "⌘ K" : "Ctrl K";
 
 export function Header({ onSearch }: { onSearch: () => void }) {
+  const { pathname } = useLocation();
+  const inComponents = pathname === ROUTES.componentsOverview;
+  const inDocs = pathname.startsWith(ROUTES.docs) && !inComponents;
+
   return (
     <header className="sticky top-0 z-20 bg-background/80 backdrop-blur-md">
       <div className="mx-auto flex h-[62px] max-w-[1240px] items-center gap-3 px-4 text-[15px] font-medium md:gap-6 md:px-6">
@@ -22,12 +26,20 @@ export function Header({ onSearch }: { onSearch: () => void }) {
           aria-label="Main"
           className="mr-auto flex gap-3.5 text-muted-foreground md:gap-[22px]"
         >
-          <NavLink to={ROUTES.docs} end className={linkClass}>
+          <Link
+            to={ROUTES.docs}
+            aria-current={inDocs || undefined}
+            className={linkClass}
+          >
             Docs
-          </NavLink>
-          <NavLink to={ROUTES.componentsOverview} className={linkClass}>
+          </Link>
+          <Link
+            to={ROUTES.componentsOverview}
+            aria-current={inComponents || undefined}
+            className={linkClass}
+          >
             Components
-          </NavLink>
+          </Link>
           <a
             href="https://github.com/bhawanibytes/rimxui"
             className={`max-md:hidden ${linkClass}`}

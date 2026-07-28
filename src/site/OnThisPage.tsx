@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
+import { scrollSmoothly } from "./scrollSmoothly";
 
 /** Lists the sections of the page and marks the one you are reading. */
 export function OnThisPage() {
@@ -40,6 +41,7 @@ export function OnThisPage() {
         <Link
           key={section.id}
           to={`#${section.id}`}
+          onClick={scrollSmoothly}
           aria-current={index === current ? "true" : undefined}
           className="block border-l-2 border-hair py-1 pl-3 text-muted-foreground hover:text-foreground aria-[current=true]:border-foreground aria-[current=true]:text-foreground"
         >

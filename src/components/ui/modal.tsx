@@ -30,10 +30,10 @@ export function Modal({ open, className, children, ...props }: ModalProps) {
         modal.current.close();
       }}
       className={cn(
-        "m-auto max-h-[calc(100dvh-32px)] w-[calc(100%-32px)] max-w-md overscroll-contain rounded-[calc(var(--radius)*1.5+2px)] border bg-popover text-popover-foreground shadow-xl outline-hidden backdrop:bg-black/50",
+        "m-auto max-h-[calc(100dvh-32px)] w-[calc(100%-32px)] max-w-md overscroll-contain rounded-[calc(var(--radius)*1.5+2px)] border bg-popover text-popover-foreground shadow-xl outline-hidden backdrop:bg-black/50 backdrop:backdrop-blur-[3px]",
         // Appears softly. The browser keeps it visible until it has faded out
-        "scale-96 opacity-0 transition-[opacity,scale,display,overlay] transition-discrete duration-200 open:scale-100 open:opacity-100 motion-reduce:transition-none starting:open:scale-96 starting:open:opacity-0",
-        "backdrop:opacity-0 backdrop:transition-opacity backdrop:duration-200 open:backdrop:opacity-100 starting:open:backdrop:opacity-0",
+        "translate-y-2 scale-96 opacity-0 transition-[opacity,translate,scale,display,overlay] transition-discrete duration-200 ease-out open:translate-y-0 open:scale-100 open:opacity-100 motion-reduce:transition-none starting:open:translate-y-2 starting:open:scale-96 starting:open:opacity-0",
+        "backdrop:opacity-0 backdrop:transition-opacity backdrop:duration-200 open:backdrop:opacity-100 motion-reduce:backdrop:transition-none starting:open:backdrop:opacity-0",
         className,
       )}
       {...props}

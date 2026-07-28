@@ -1,4 +1,6 @@
 import { useState } from "react";
+import { flushSync } from "react-dom";
+import { changeInCircle } from "@/components/ui/theme-toggle";
 
 /** The themes of themes.css. `look` draws their colour and corner. */
 export const themes = [
@@ -20,9 +22,12 @@ export function usePreviewTheme() {
 
   return {
     theme,
-    choose(id: string) {
-      document.documentElement.dataset.theme = id;
-      setTheme(id);
+    /** The new theme spreads from the button. */
+    choose(id: string, button: Element) {
+      changeInCircle(button, () => {
+        document.documentElement.dataset.theme = id;
+        flushSync(() => setTheme(id));
+      });
     },
   };
 }

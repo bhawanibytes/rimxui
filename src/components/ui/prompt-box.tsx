@@ -49,7 +49,7 @@ export function PromptBox({
     <form
       onSubmit={submit}
       className={cn(
-        "group w-full rounded-[calc(var(--radius)*1.4)] border border-input bg-background p-2.5 transition-[border-color,box-shadow] has-[textarea:disabled]:opacity-50 has-[textarea:focus-visible]:border-ring has-[textarea:focus-visible]:ring-3 has-[textarea:focus-visible]:ring-ring/30 motion-reduce:transition-none dark:bg-input/30",
+        "group w-full rounded-[calc(var(--radius)*1.4)] border border-input bg-background p-2.5 transition-[border-color,box-shadow] not-has-[textarea:disabled]:hover:border-foreground/30 has-[textarea:disabled]:opacity-50 has-[textarea:focus-visible]:border-ring has-[textarea:focus-visible]:ring-3 has-[textarea:focus-visible]:ring-ring/30 motion-reduce:transition-none dark:bg-input/30",
         className,
       )}
     >
@@ -70,7 +70,7 @@ export function PromptBox({
               aria-label="Attach files"
               disabled={disabled}
               onClick={() => files.current?.click()}
-              className="grid size-8 cursor-pointer place-items-center rounded-lg text-muted-foreground hover:bg-muted hover:text-foreground focus-visible:outline-2 focus-visible:outline-ring disabled:pointer-events-none"
+              className="grid size-8 cursor-pointer place-items-center rounded-lg text-muted-foreground transition hover:bg-muted hover:text-foreground focus-visible:outline-2 focus-visible:outline-ring active:scale-90 disabled:pointer-events-none motion-reduce:transition-none"
             >
               <Paperclip className="size-4" />
             </button>
@@ -90,12 +90,12 @@ export function PromptBox({
           aria-label={busy ? "Stop" : "Send"}
           disabled={disabled}
           className={cn(
-            "ml-auto grid size-8 cursor-pointer place-items-center rounded-lg bg-primary text-primary-foreground transition hover:bg-primary/90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring disabled:pointer-events-none motion-reduce:transition-none",
+            "ml-auto grid size-8 cursor-pointer place-items-center rounded-lg bg-primary text-primary-foreground transition hover:bg-primary/90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring active:scale-90 disabled:pointer-events-none motion-reduce:transition-none",
             !busy && "group-has-[textarea:placeholder-shown]:opacity-45",
           )}
         >
           {busy ? (
-            <Square className="size-3 fill-current" />
+            <Square className="size-3 fill-current transition motion-reduce:transition-none starting:scale-50 starting:opacity-0" />
           ) : (
             <ArrowUp className="size-4" />
           )}

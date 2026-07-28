@@ -11,6 +11,7 @@ import {
 import { Chip } from "@/components/ui/chip";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
+import { Select } from "@/components/ui/select";
 import { Switch } from "@/components/ui/switch";
 import { ROUTES } from "@/routes/routes";
 import { CodeBlock } from "@/site/CodeBlock";
@@ -83,7 +84,7 @@ ${lines(dark)}
               max={359}
               value={hue}
               onChange={(event) => setHue(Number(event.target.value))}
-              className="hue w-full"
+              className="slider w-full bg-[linear-gradient(90deg_in_oklch_longer_hue,oklch(0.7_0.16_0),oklch(0.7_0.16_360))] bg-size-[100%_8px]"
             />
           </label>
           <label className="grid gap-2">
@@ -97,20 +98,19 @@ ${lines(dark)}
               max={20}
               value={corners}
               onChange={(event) => setCorners(Number(event.target.value))}
-              className="w-full accent-foreground"
+              className="slider w-full bg-linear-to-r from-border to-border bg-size-[100%_4px]"
             />
           </label>
           <label className="grid gap-2">
             Font
-            <select
+            <Select
               value={font}
               onChange={(event) => setFont(event.target.value)}
-              className="h-9 rounded-[9px] border bg-background px-2.5"
             >
               {fonts.map((name) => (
                 <option key={name}>{name}</option>
               ))}
-            </select>
+            </Select>
           </label>
         </div>
         <div
@@ -158,7 +158,7 @@ ${lines(dark)}
           The{" "}
           <Link
             to={ROUTES.darkModeDocs}
-            className="text-foreground underline underline-offset-3"
+            className="text-foreground underline decoration-foreground/40 underline-offset-3 hover:decoration-foreground"
           >
             Theme toggle
           </Link>{" "}

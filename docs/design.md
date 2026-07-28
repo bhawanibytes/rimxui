@@ -8,7 +8,8 @@
 - **One family.** One main colour, one set of greys, one corner size with fixed steps, one icon style.
 - **Light and dark are equal.** Both are designed, neither is just inverted.
 - **Readable.** Text contrast of at least 4.5 to 1.
-- **Motion shows what changed.** The panels rise once when the home page opens, and a theme change spreads from the click. Nothing else moves by itself, and nothing moves for people who ask for less motion.
+- **Motion shows what changed.** The panels rise once when the home page opens, new messages rise into place, and a theme change spreads from the button. Nothing else moves by itself, and nothing moves for people who ask for less motion.
+- **Everything answers.** What can be clicked reacts to the mouse, gives in a little when pressed, and changes softly (150 to 300 ms). The copy sign turns into a tick.
 - **Honest text.** Short and plain. No invented reviews, numbers or claims.
 
 ## Site

@@ -47,15 +47,18 @@ export function Search({ ref }: { ref: RefObject<HTMLDialogElement | null> }) {
       ref={ref}
       tabIndex={-1}
       aria-label="Search"
-      onClose={() => {
-        setQuery("");
-        setActive(0);
-      }}
+      onClose={() =>
+        // After it has faded out, so the list doesn't change before that
+        setTimeout(() => {
+          setQuery("");
+          setActive(0);
+        }, 200)
+      }
       onClick={(event) => {
         // A click on the dialog itself is a click next to the box inside it
         if (event.target === ref.current) ref.current.close();
       }}
-      className="mx-auto mt-[12vh] w-[min(560px,calc(100vw-32px))] rounded-2xl border bg-card text-card-foreground outline-none backdrop:bg-black/60 max-md:mt-4"
+      className="mx-auto mt-[12vh] w-[min(560px,calc(100vw-32px))] rounded-2xl border bg-card text-card-foreground outline-none max-md:mt-4 -translate-y-2 scale-98 opacity-0 transition-[opacity,translate,scale,display,overlay] transition-discrete duration-200 ease-out open:translate-y-0 open:scale-100 open:opacity-100 motion-reduce:transition-none starting:open:-translate-y-2 starting:open:scale-98 starting:open:opacity-0 backdrop:bg-black/60 backdrop:opacity-0 backdrop:backdrop-blur-[3px] backdrop:transition-opacity backdrop:duration-200 open:backdrop:opacity-100 motion-reduce:backdrop:transition-none starting:open:backdrop:opacity-0"
     >
       <div className="flex items-center gap-3 border-b px-4">
         <SearchIcon className="size-[18px] shrink-0 text-muted-foreground" />

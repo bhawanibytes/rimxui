@@ -69,6 +69,7 @@ export default function PromptBoxPage() {
             {...props}
             placeholder="Ask about your files"
             onSend={() => {}}
+            onAttach={() => {}}
             className="max-w-md"
           />
         )}
@@ -80,6 +81,7 @@ export default function PromptBoxPage() {
   placeholder="Ask about your files"
   onSend={(text) => ask(text)}
   onStop={stop}
+  onAttach={(files) => upload(files)}
 />`}
         source={source}
       />

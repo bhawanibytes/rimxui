@@ -47,9 +47,13 @@ export function OtpInput({
           key={index}
           aria-hidden
           data-active={index === Math.min(code.length, maxLength - 1)}
-          className="pointer-events-none grid h-12 min-w-0 flex-1 place-items-center rounded-lg border border-input bg-background text-lg font-semibold text-foreground transition-[border-color,box-shadow] peer-focus:data-[active=true]:border-ring peer-focus:data-[active=true]:ring-3 peer-focus:data-[active=true]:ring-ring/30 peer-disabled:opacity-50 peer-aria-invalid:border-destructive motion-reduce:transition-none dark:bg-input/30"
+          className="pointer-events-none grid h-12 min-w-0 flex-1 place-items-center rounded-lg border border-input bg-background text-lg font-semibold text-foreground transition-[border-color,box-shadow] peer-enabled:peer-hover:border-foreground/30 peer-focus:data-[active=true]:border-ring peer-focus:data-[active=true]:ring-3 peer-focus:data-[active=true]:ring-ring/30 peer-disabled:opacity-50 peer-aria-invalid:border-destructive motion-reduce:transition-none dark:bg-input/30 peer-focus:data-[active=true]:empty:after:h-5 peer-focus:data-[active=true]:empty:after:w-0.5 peer-focus:data-[active=true]:empty:after:animate-pulse peer-focus:data-[active=true]:empty:after:rounded-full peer-focus:data-[active=true]:empty:after:bg-foreground motion-reduce:after:animate-none"
         >
-          {code[index]}
+          {code[index] && (
+            <span className="transition motion-reduce:transition-none starting:scale-50 starting:opacity-0">
+              {code[index]}
+            </span>
+          )}
         </span>
       ))}
     </div>

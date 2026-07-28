@@ -46,7 +46,7 @@ export function DocPage({ title, lead, name, author, children }: DocPageProps) {
             First version by{" "}
             <a
               href={`https://github.com/${author.github}`}
-              className="font-medium text-foreground underline decoration-border underline-offset-3"
+              className="font-medium text-foreground underline decoration-border underline-offset-3 hover:decoration-foreground"
             >
               {author.name}
             </a>

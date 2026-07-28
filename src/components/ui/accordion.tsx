@@ -18,7 +18,7 @@ export function AccordionItem({
       className={cn(
         "group",
         // Opens smoothly in browsers that can do it, and at once in the others
-        "[interpolate-size:allow-keywords] [&::details-content]:h-0 [&::details-content]:overflow-y-clip [&::details-content]:transition-[height,content-visibility] [&::details-content]:transition-discrete [&::details-content]:duration-200 open:[&::details-content]:h-auto motion-reduce:[&::details-content]:transition-none",
+        "[interpolate-size:allow-keywords] [&::details-content]:h-0 [&::details-content]:overflow-y-clip [&::details-content]:transition-[height,content-visibility] [&::details-content]:transition-discrete [&::details-content]:duration-250 [&::details-content]:ease-out open:[&::details-content]:h-auto motion-reduce:[&::details-content]:transition-none",
         className,
       )}
       {...props}
@@ -34,13 +34,13 @@ export function AccordionTrigger({
   return (
     <summary
       className={cn(
-        "flex cursor-pointer list-none items-center justify-between gap-3 rounded-lg py-3 text-sm font-semibold outline-hidden focus-visible:ring-3 focus-visible:ring-ring/40 [&::-webkit-details-marker]:hidden",
+        "flex cursor-pointer list-none items-center justify-between gap-3 rounded-lg py-3 text-sm font-semibold outline-hidden focus-visible:ring-3 focus-visible:ring-ring/40 hover:[&>svg]:text-foreground [&::-webkit-details-marker]:hidden",
         className,
       )}
       {...props}
     >
       {children}
-      <ChevronDown className="size-4 shrink-0 text-muted-foreground transition-transform duration-200 group-open:rotate-180 motion-reduce:transition-none" />
+      <ChevronDown className="size-4 shrink-0 text-muted-foreground transition duration-250 ease-out group-open:rotate-180 motion-reduce:transition-none" />
     </summary>
   );
 }

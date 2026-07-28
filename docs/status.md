@@ -16,11 +16,7 @@
 
 ## Known problems
 
-Each one is solved by the roadmap step in the last column.
-
-| Problem                              | Step  |
-| ------------------------------------ | ----- |
-| A toast appears behind an open modal | later |
+- While a modal is open, a toast is visible above it, but its buttons only work after the modal closes. The browser blocks everything outside a modal
 
 ## Doesn't exist
 

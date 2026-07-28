@@ -1,4 +1,4 @@
-import type { RefObject } from "react";
+import { useEffect, useRef, type RefObject } from "react";
 import { ChevronDown } from "lucide-react";
 import {
   Link,
@@ -17,6 +17,18 @@ export function DocsLayout() {
   const loading = useNavigation().state === "loading";
   useTitle(pages[index]?.title);
   const search = useOutletContext<RefObject<HTMLDialogElement>>();
+
+  const menu = useRef<HTMLElement>(null);
+
+  useEffect(() => {
+    // The menu is longer than most screens, so show the part with the open page
+    const link = menu.current?.querySelector<HTMLElement>("[aria-current]");
+    if (!menu.current || !link) return;
+    const { top, bottom } = menu.current.getBoundingClientRect();
+    const place = link.getBoundingClientRect();
+    if (place.top < top || place.bottom > bottom)
+      menu.current.scrollTop += place.top - (top + bottom) / 2;
+  }, [pathname]);
 
   const previous = pages[index - 1];
   const next = index >= 0 ? pages[index + 1] : undefined;
@@ -37,6 +49,7 @@ export function DocsLayout() {
       </button>
       <div className="mx-auto grid max-w-[1240px] gap-9 px-4 pt-5 md:grid-cols-[184px_minmax(0,1fr)] md:px-6 md:pt-[30px] lg:gap-14">
         <nav
+          ref={menu}
           aria-label="Documentation"
           className="hide-scrollbar sticky top-[92px] max-h-[calc(100vh-110px)] self-start overflow-y-auto pl-2.5 text-[14.5px] max-md:hidden"
         >
@@ -45,7 +58,7 @@ export function DocsLayout() {
         <main
           id="content"
           tabIndex={-1}
-          className={`min-w-0 transition-opacity ${loading ? "opacity-50 delay-150" : ""}`}
+          className={`min-w-0 transition-opacity motion-reduce:transition-none ${loading ? "opacity-50 delay-150" : ""}`}
         >
           <Outlet />
           <nav

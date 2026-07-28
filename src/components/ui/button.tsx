@@ -14,7 +14,7 @@ export const buttonVariants = cva(
           "bg-secondary text-secondary-foreground hover:bg-secondary/70",
         ghost: "hover:bg-muted",
         destructive:
-          "bg-destructive text-white inset-shadow-[0_1px_#ffffff38] hover:bg-destructive/90 dark:text-black",
+          "bg-destructive text-white inset-shadow-[0_1px_#ffffff38] hover:bg-destructive/95 dark:text-black",
       },
       size: {
         default: "h-9.5 px-4 text-sm",

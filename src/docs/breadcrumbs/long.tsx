@@ -17,7 +17,7 @@ export default function LongPath() {
               type="button"
               aria-label="Show the whole path"
               onClick={() => setAll(true)}
-              className="cursor-pointer rounded-md px-1.5 hover:bg-muted"
+              className="cursor-pointer rounded-md px-2 py-0.5 transition-colors hover:bg-muted"
             >
               {name}
             </button>

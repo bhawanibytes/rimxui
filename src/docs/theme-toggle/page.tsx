@@ -21,7 +21,7 @@ export default function ThemeTogglePage() {
   return (
     <DocPage
       title="Theme toggle"
-      lead="Switches between light and dark, and remembers it."
+      lead="Switches between light and dark in a growing circle, and remembers it."
       name="theme-toggle"
       author={{ name: "Abhishek Sajwan", github: "abhisheksajwan07" }}
     >
@@ -82,6 +82,10 @@ export default function ThemeTogglePage() {
             text="The name for screen readers, in your language"
           />
         </Table>
+        <p className="mt-4 text-muted-foreground">
+          For your own switch, the file also has changeInCircle(button, change).
+          The second part is your function that changes the theme.
+        </p>
       </Section>
       <Section
         title="Keyboard and screen readers"

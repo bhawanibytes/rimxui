@@ -11,9 +11,9 @@ export function CopyForAI() {
     <button
       type="button"
       onClick={(event) => copy(pageAsMarkdown(event.currentTarget))}
-      className="flex h-8.5 items-center gap-1.5 rounded-lg border px-3 text-sm font-medium hover:bg-sunk"
+      className="flex h-8.5 min-w-[122px] items-center justify-center gap-1.5 rounded-lg border px-3 text-sm font-medium hover:bg-sunk"
     >
-      <Icon className="size-4" />
+      <Icon className={`size-4 ${copied ? "pop-in" : ""}`} />
       <span aria-live="polite">{copied ? "Copied" : "Copy for AI"}</span>
     </button>
   );

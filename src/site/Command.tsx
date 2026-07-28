@@ -1,4 +1,5 @@
 import { useSyncExternalStore } from "react";
+import { Select } from "@/components/ui/select";
 import { CopyButton } from "./CopyButton";
 
 const runners = {
@@ -35,19 +36,19 @@ export function Command({ children }: { children: string }) {
       >
         {command}
       </code>
-      <select
+      <Select
         aria-label="Package manager"
         value={manager}
         onChange={(event) => {
           localStorage.setItem("package-manager", event.target.value);
           listeners.forEach((listener) => listener());
         }}
-        className="h-8 cursor-pointer rounded-lg bg-sunk px-2 text-sm font-medium"
+        className="h-8 w-auto border-0 bg-sunk pr-7 pl-2.5 font-medium md:text-sm dark:bg-sunk"
       >
         {Object.keys(runners).map((name) => (
           <option key={name}>{name}</option>
         ))}
-      </select>
+      </Select>
       <CopyButton text={command} label="Copy command" />
     </div>
   );

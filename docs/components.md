@@ -10,7 +10,8 @@ Every component:
 4. **Works with the keyboard and a screen reader.** Visible focus, a label for every control.
 5. **Fits a 320 px wide screen.**
 6. **Respects "reduce motion".** Motion shows what changed, never decoration.
-7. **Is one file** that a person can read in a few minutes. The same words everywhere: `variant` for the look, `size` for the size.
+7. **Answers.** A hover style, `active:scale-*` for buttons, and a transition for both. Text stays readable while the mouse is over it, also when the element is chosen.
+8. **Is one file** that a person can read in a few minutes. The same words everywhere: `variant` for the look, `size` for the size.
 
 ## Using one
 

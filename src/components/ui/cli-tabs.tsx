@@ -35,7 +35,7 @@ export function CliTabs({ commands, className, ...props }: CliTabsProps) {
             type="button"
             aria-pressed={name === active}
             onClick={() => setActive(name)}
-            className="-mb-px h-10 cursor-pointer border-b-2 border-transparent font-medium text-muted-foreground outline-hidden hover:text-foreground focus-visible:border-ring aria-pressed:border-foreground aria-pressed:text-foreground"
+            className="-mb-px h-10 cursor-pointer border-b-2 border-transparent font-medium text-muted-foreground outline-hidden transition-colors hover:text-foreground focus-visible:border-ring motion-reduce:transition-none aria-pressed:border-foreground aria-pressed:text-foreground"
           >
             {name}
           </button>
@@ -44,9 +44,13 @@ export function CliTabs({ commands, className, ...props }: CliTabsProps) {
           type="button"
           aria-label={copied ? "Copied" : "Copy command"}
           onClick={copy}
-          className="ml-auto grid size-8 shrink-0 cursor-pointer place-items-center rounded-lg text-muted-foreground outline-hidden hover:bg-muted hover:text-foreground focus-visible:ring-3 focus-visible:ring-ring/40"
+          className="ml-auto grid size-8 shrink-0 cursor-pointer place-items-center rounded-lg text-muted-foreground outline-hidden transition hover:bg-muted hover:text-foreground focus-visible:ring-3 active:scale-90 motion-reduce:transition-none focus-visible:ring-ring/40"
         >
-          {copied ? <Check className="size-4" /> : <Copy className="size-4" />}
+          {copied ? (
+            <Check className="size-4 transition motion-reduce:transition-none starting:scale-50 starting:opacity-0" />
+          ) : (
+            <Copy className="size-4" />
+          )}
         </button>
       </div>
       <code className="block px-4 py-3.5 font-mono text-[13px] leading-relaxed wrap-anywhere whitespace-pre-wrap">

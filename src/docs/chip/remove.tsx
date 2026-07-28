@@ -14,7 +14,7 @@ export default function TagList() {
             type="button"
             aria-label={`Remove ${tag}`}
             onClick={() => setTags(tags.filter((name) => name !== tag))}
-            className="-mr-1 cursor-pointer rounded-full p-0.5 opacity-60 hover:opacity-100"
+            className="-mr-2 cursor-pointer rounded-full p-1.25 opacity-60 transition hover:opacity-100 active:scale-90"
           >
             <X />
           </button>

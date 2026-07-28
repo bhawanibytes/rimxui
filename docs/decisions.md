@@ -87,3 +87,11 @@ Answers arrive in uneven pieces. The component shows them at an even speed and w
 ## "Get started" only says what was tried
 
 Every command of the guide was run: new projects with Vite and Next.js, and an existing Vite project. That showed two things the first draft had wrong: `shadcn init` doesn't add Tailwind to an existing project, and it brings its own `button.tsx`, so people are asked about replacing it. Run the commands again before a release, because shadcn changes often.
+
+## A theme change spreads in a circle
+
+`changeInCircle` in `theme-toggle.tsx` uses the View Transitions of the browser. The Theme toggle, the themes on the home page and the ones above each component share it. Older browsers change at once.
+
+## Short names for the install command
+
+shadcn can save the address of a library in `components.json`. After one setup command, `add @rimx/button` is enough. The component pages still show the full address, because it works without any setup.

@@ -1,5 +1,4 @@
 import type { ReactNode } from "react";
-import { flushSync } from "react-dom";
 import { Check, Copy } from "lucide-react";
 import { Link } from "react-router-dom";
 import { ROUTES } from "@/routes/routes";
@@ -42,7 +41,10 @@ export default function HomePage() {
             className="flex h-11.5 max-w-full items-center gap-3 rounded-xl border px-4 font-mono text-[13.5px] font-medium hover:bg-sunk"
           >
             <span className="truncate">npx shadcn add …/button.json</span>
-            <Icon className="size-4 shrink-0 text-muted-foreground" />
+            <Icon
+              key={String(copied)}
+              className={`size-4 shrink-0 text-muted-foreground ${copied ? "pop-in" : ""}`}
+            />
           </button>
         </div>
       </section>
@@ -83,46 +85,23 @@ export default function HomePage() {
   );
 }
 
-/** Changes the theme of the whole wall, in a circle from the button. */
+/** Changes the theme of the whole wall. It stays above the growing circle. */
 function ThemeDock() {
   const { theme, choose } = usePreviewTheme();
-
-  function remix(id: string, button: HTMLElement) {
-    const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
-    if (calm || !document.startViewTransition) return choose(id);
-
-    const box = button.getBoundingClientRect();
-    const at = `${box.x + box.width / 2}px ${box.y + box.height / 2}px`;
-    const change = document.startViewTransition(() =>
-      flushSync(() => choose(id)),
-    );
-    change.ready
-      .then(() =>
-        document.documentElement.animate(
-          { clipPath: [`circle(0 at ${at})`, `circle(150vmax at ${at})`] },
-          {
-            duration: 700,
-            easing: "cubic-bezier(.4,0,.1,1)",
-            pseudoElement: "::view-transition-new(root)",
-          },
-        ),
-      )
-      .catch(() => {}); // a second click ends the first change
-  }
 
   return (
     <div
       role="group"
       aria-label="Theme"
-      className="sticky top-[70px] z-10 mx-auto mb-5 flex w-max max-w-[calc(100%-28px)] gap-1 rounded-[18px] border bg-popover/85 p-1.5 shadow-[0_14px_40px_-10px_#0006] backdrop-blur-lg"
+      className="sticky top-[70px] [view-transition-name:dock] z-10 mx-auto mb-5 flex w-max max-w-[calc(100%-28px)] gap-1 rounded-[18px] border bg-popover/85 p-1.5 shadow-[0_14px_40px_-10px_#0006] backdrop-blur-lg"
     >
       {themes.map(({ id, name, look }) => (
         <button
           key={id}
           type="button"
           aria-pressed={theme === id}
-          onClick={(event) => remix(id, event.currentTarget)}
-          className="flex h-9.5 items-center gap-2 rounded-xl pr-3 pl-2.5 text-sm font-semibold text-muted-foreground transition-colors hover:text-foreground aria-pressed:bg-foreground/8 aria-pressed:text-foreground md:gap-2.5 md:pr-3.5"
+          onClick={(event) => choose(id, event.currentTarget)}
+          className="flex h-10.5 items-center gap-2 rounded-xl pr-3 pl-2.5 text-sm font-semibold text-muted-foreground hover:text-foreground aria-pressed:bg-foreground/8 aria-pressed:text-foreground md:gap-2.5 md:pr-3.5 [@media(min-width:768px)_and_(max-height:780px)]:h-9"
         >
           <span className={`size-5 inset-ring inset-ring-white/20 ${look}`} />
           {name}

@@ -4,7 +4,7 @@ export function Card({ className, ...props }: React.ComponentProps<"div">) {
   return (
     <div
       className={cn(
-        "flex flex-col gap-4 rounded-[calc(var(--radius)*1.5+2px)] border bg-card py-5 text-card-foreground shadow-xs",
+        "flex flex-col gap-4 rounded-[calc(var(--radius)*1.5+2px)] border bg-card py-5 text-card-foreground shadow-[0_1px_2px_#0000000d,0_12px_28px_-16px_#0000002e] dark:inset-shadow-[0_1px_#ffffff0a]",
         className,
       )}
       {...props}

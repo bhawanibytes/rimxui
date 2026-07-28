@@ -28,7 +28,7 @@ export function ChatMessage({
   return (
     <div
       className={cn(
-        "grid gap-1.5 text-sm leading-relaxed",
+        "grid gap-1.5 text-sm leading-relaxed transition-[opacity,translate] duration-300 ease-out motion-reduce:transition-none starting:translate-y-2 starting:opacity-0",
         from === "user" && "justify-items-end",
         className,
       )}
@@ -54,10 +54,10 @@ export function ChatMessage({
             await navigator.clipboard.writeText(copy);
             setCopied(true);
           }}
-          className="-ml-1.5 grid size-7 cursor-pointer place-items-center rounded-md text-muted-foreground hover:bg-muted hover:text-foreground focus-visible:outline-2 focus-visible:outline-ring"
+          className="-ml-1.5 grid size-7 cursor-pointer place-items-center rounded-md text-muted-foreground transition hover:bg-muted hover:text-foreground focus-visible:outline-2 focus-visible:outline-ring active:scale-90 motion-reduce:transition-none"
         >
           {copied ? (
-            <Check className="size-3.5" />
+            <Check className="size-3.5 transition motion-reduce:transition-none starting:scale-50 starting:opacity-0" />
           ) : (
             <Copy className="size-3.5" />
           )}

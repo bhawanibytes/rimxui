@@ -64,13 +64,13 @@ export function Playground<const O extends Options>({
               aria-label="Phone width"
               aria-pressed={phone}
               onClick={() => setPhone(!phone)}
-              className="grid size-8 place-items-center rounded-lg text-muted-foreground hover:text-foreground aria-pressed:bg-muted aria-pressed:text-foreground max-md:hidden"
+              className="grid size-8 place-items-center rounded-lg text-muted-foreground hover:bg-muted hover:text-foreground aria-pressed:bg-muted aria-pressed:text-foreground max-md:hidden"
             >
               <Smartphone className="size-4" />
             </button>
           </div>
           <div
-            className={`preview mx-auto mb-10 grid w-full flex-1 place-items-center px-5 ${phone ? "max-w-[375px] border-x border-dashed" : ""}`}
+            className={`preview mx-auto mb-10 grid w-full flex-1 place-items-center border-x border-dashed px-5 transition-[max-width,border-color] duration-350 ease-out motion-reduce:transition-none ${phone ? "max-w-[375px]" : "max-w-full border-transparent"}`}
           >
             {render(values as Values<O>)}
           </div>
@@ -159,8 +159,8 @@ function ThemePicker() {
           aria-label={name}
           title={name}
           aria-pressed={theme === id}
-          onClick={() => choose(id)}
-          className="group grid size-8 place-items-center"
+          onClick={(event) => choose(id, event.currentTarget)}
+          className="group grid size-8 place-items-center rounded-lg hover:bg-muted"
         >
           <span
             className={`size-[15px] outline-2 outline-offset-2 outline-transparent group-aria-pressed:outline-foreground ${look}`}

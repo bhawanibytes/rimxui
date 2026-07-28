@@ -107,8 +107,21 @@
     @apply border-border;
   }
 
-  button:not(:disabled) {
+  button:not(:disabled),
+  select,
+  [type="range"] {
     cursor: pointer;
+  }
+
+  /* Links and buttons react softly, and buttons give in a little */
+  a,
+  button,
+  select {
+    @apply transition motion-reduce:transition-none;
+  }
+
+  button:active {
+    @apply scale-[0.97];
   }
 
   html {
@@ -124,30 +137,24 @@
   }
 }
 
+/* A sign that takes the place of another one, for example the tick after copying */
+@utility pop-in {
+  @apply transition motion-reduce:transition-none starting:scale-50 starting:opacity-0;
+}
+
 @utility hide-scrollbar {
   scrollbar-width: none;
 }
 
-/* The circle on the home page needs both pictures without their own fading */
-::view-transition-old(root),
-::view-transition-new(root) {
-  animation: none;
-  mix-blend-mode: normal;
-}
-
-/* The colour slider on the page "Theming" */
-.hue {
+/* The sliders on the page "Theming". Their line is a background */
+.slider {
   appearance: none;
   height: 22px;
-  background: linear-gradient(
-      90deg in oklch longer hue,
-      oklch(0.7 0.16 0),
-      oklch(0.7 0.16 360)
-    )
-    center / 100% 8px no-repeat;
+  background-position: center;
+  background-repeat: no-repeat;
 }
 
-.hue::-webkit-slider-thumb {
+.slider::-webkit-slider-thumb {
   appearance: none;
   width: 20px;
   height: 20px;
@@ -155,9 +162,14 @@
   border-radius: 50%;
   background: #fff;
   box-shadow: 0 1px 4px #0005;
+  transition: scale 0.15s;
 }
 
-.hue::-moz-range-thumb {
+.slider:active::-webkit-slider-thumb {
+  scale: 1.15;
+}
+
+.slider::-moz-range-thumb {
   width: 18px;
   height: 18px;
   border: 1px solid #0003;

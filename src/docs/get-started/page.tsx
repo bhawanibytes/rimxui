@@ -87,6 +87,16 @@ export default function GetStartedPage() {
         </Table>
       </Section>
       <Section
+        title="Shorter commands"
+        intro="Give the address a short name once per project. It is saved in components.json."
+      >
+        <Command>{`registry add "@rimx=https://rimxui.vercel.app/registry/{name}.json"`}</Command>
+        <p className="mt-5 text-muted-foreground">
+          From then on, the name is enough, also for several at once:
+        </p>
+        <Command>add @rimx/input @rimx/modal @rimx/toast</Command>
+      </Section>
+      <Section
         title="Want our look too?"
         intro="Components take on the colours your project has. This replaces them with ours."
       >
@@ -95,7 +105,7 @@ export default function GetStartedPage() {
           Or{" "}
           <Link
             to={ROUTES.theming}
-            className="text-foreground underline underline-offset-3"
+            className="text-foreground underline decoration-foreground/40 underline-offset-3 hover:decoration-foreground"
           >
             make your own theme
           </Link>
