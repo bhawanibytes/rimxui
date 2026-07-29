@@ -76,7 +76,7 @@
       "author": "The RimxUi Team",
       "dependencies": ["lucide-react"],
       "registryDependencies": [
-        "https://rimxui.vercel.app/registry/button.json"
+        "https://rimx.bhawanibytes.space/registry/button.json"
       ],
       "files": [
         {
@@ -214,7 +214,7 @@
       "author": "The RimxUi Team",
       "dependencies": ["lucide-react"],
       "registryDependencies": [
-        "https://rimxui.vercel.app/registry/button.json"
+        "https://rimx.bhawanibytes.space/registry/button.json"
       ],
       "files": [
         {

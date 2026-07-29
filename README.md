@@ -2,14 +2,14 @@
 
 React components that you copy into your own project and change as you like, with a prompt box, streaming answers and sources for AI apps. Built with TypeScript and Tailwind CSS 4.
 
-**Docs and live examples:** https://rimxui.vercel.app
+**Docs and live examples:** https://rimx.bhawanibytes.space
 
 ## Add a component
 
-Your project needs Tailwind CSS 4 and shadcn. [Get started](https://rimxui.vercel.app/docs) shows the setup for new and existing projects. Then run:
+Your project needs Tailwind CSS 4 and shadcn. [Get started](https://rimx.bhawanibytes.space/docs) shows the setup for new and existing projects. Then run:
 
 ```bash
-npx shadcn@latest add https://rimxui.vercel.app/registry/button.json
+npx shadcn@latest add https://rimx.bhawanibytes.space/registry/button.json
 ```
 
 The file is copied into your project, and you can use it right away:
@@ -22,7 +22,7 @@ export default function App() {
 }
 ```
 
-There are 24 components. Each one has a page in the [docs](https://rimxui.vercel.app/docs/components) with examples and its install command.
+There are 24 components. Each one has a page in the [docs](https://rimx.bhawanibytes.space/docs/components) with examples and its install command.
 
 ## Work on the project
 

@@ -59,7 +59,7 @@ Rebuilt by the rules in [components.md](components.md), one group per commit, ea
 
 - [ ] All components installed into an empty project, which then builds
 - [ ] Every page checked: light, dark, phone, laptop, keyboard
-- [ ] Vercel "Root Directory" set to the root folder
+- [x] Vercel "Root Directory" set to the root folder
 - [ ] Push, then check the live site
 
 ## Later

@@ -90,7 +90,7 @@ export default function GetStartedPage() {
         title="Shorter commands"
         intro="Give the address a short name once per project. It is saved in components.json."
       >
-        <Command>{`registry add "@rimx=https://rimxui.vercel.app/registry/{name}.json"`}</Command>
+        <Command>{`registry add "@rimx=https://rimx.bhawanibytes.space/registry/{name}.json"`}</Command>
         <p className="mt-5 text-muted-foreground">
           From then on, the name is enough, also for several at once:
         </p>

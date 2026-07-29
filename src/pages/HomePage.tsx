@@ -11,7 +11,7 @@ import { Team } from "./Team";
 import { Wall } from "./Wall";
 
 const command =
-  "npx shadcn@latest add https://rimxui.vercel.app/registry/button.json";
+  "npx shadcn@latest add https://rimx.bhawanibytes.space/registry/button.json";
 
 export default function HomePage() {
   const { copied, copy } = useCopy();
@@ -148,7 +148,7 @@ function Pane({ title, children }: { title: string; children: ReactNode }) {
 }
 
 const terminal = `$ npx shadcn@latest add \\
-  https://rimxui.vercel.app/registry/button.json
+  https://rimx.bhawanibytes.space/registry/button.json
 
 ✔ Created 1 file:
   - src/components/ui/button.tsx`;

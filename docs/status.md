@@ -1,6 +1,6 @@
 # Status
 
-**Stage:** version 1 is live at https://rimxui.vercel.app. Version 2, a full redesign, is being built. The steps are in the [roadmap](roadmap.md).
+**Stage:** version 2 is live at https://rimx.bhawanibytes.space. The old address https://rimxui.vercel.app still works. The steps are in the [roadmap](roadmap.md).
 
 ## Works
 
@@ -9,10 +9,6 @@
 - A docs page for each, with live examples and code
 - Light and dark mode on the site
 - All pages fit on phones
-
-## In progress
-
-- Version 2: the design is chosen and written down in [design.md](design.md). The foundation (step 2) and the docs site (step 3) are done. All 24 components are done, 20 rebuilt and 4 new ones for AI apps (steps 4 and 5). The home page and the guides are done too (step 6). Next: the release (step 7)
 
 ## Known problems
 

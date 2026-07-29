@@ -16,7 +16,7 @@ Every component:
 ## Using one
 
 ```bash
-npx shadcn@latest add https://rimxui.vercel.app/registry/button.json
+npx shadcn@latest add https://rimx.bhawanibytes.space/registry/button.json
 ```
 
 This needs a project where `npx shadcn@latest init` was run once. The RiMX look is optional and installs the same way, with `theme.json`. It replaces the colours of the project.

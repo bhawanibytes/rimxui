@@ -57,6 +57,6 @@ export function Command({ children }: { children: string }) {
 /** Adds something from registry.json. */
 export function InstallCommand({ name }: { name: string }) {
   return (
-    <Command>{`add https://rimxui.vercel.app/registry/${name}.json`}</Command>
+    <Command>{`add https://rimx.bhawanibytes.space/registry/${name}.json`}</Command>
   );
 }
