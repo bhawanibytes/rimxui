@@ -1,3 +1,33 @@
 {
+  "redirects": [
+    { "source": "/docs/buttons", "destination": "/docs/button" },
+    { "source": "/docs/cards", "destination": "/docs/card" },
+    { "source": "/docs/modals", "destination": "/docs/modal" },
+    { "source": "/docs/toasts", "destination": "/docs/toast" },
+    { "source": "/docs/breadcrumps", "destination": "/docs/breadcrumbs" },
+    { "source": "/docs/chips", "destination": "/docs/chip" },
+    { "source": "/docs/darkMode", "destination": "/docs/theme-toggle" },
+    { "source": "/docs/toggle", "destination": "/docs/switch" },
+    { "source": "/docs/morphed", "destination": "/docs/morphed-button" },
+    { "source": "/docs/otp", "destination": "/docs/otp-input" },
+    { "source": "/docs/clitabs", "destination": "/docs/cli-tabs" },
+    {
+      "source": "/registry/breadcrumps.json",
+      "destination": "/registry/breadcrumbs.json"
+    },
+    { "source": "/registry/chips.json", "destination": "/registry/chip.json" },
+    {
+      "source": "/registry/cli-tab.json",
+      "destination": "/registry/cli-tabs.json"
+    },
+    {
+      "source": "/registry/dark-mode.json",
+      "destination": "/registry/theme-toggle.json"
+    },
+    {
+      "source": "/registry/toggle.json",
+      "destination": "/registry/switch.json"
+    }
+  ],
   "rewrites": [{ "source": "/(.*)", "destination": "/" }]
 }
