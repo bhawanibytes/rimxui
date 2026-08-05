@@ -9,13 +9,11 @@ import {
 } from "react-router-dom";
 import { PageLinks } from "./PageLinks";
 import { pages } from "./pages";
-import { useTitle } from "./useTitle";
 
 export function DocsLayout() {
   const { pathname } = useLocation();
   const index = pages.findIndex((page) => page.path === pathname);
   const loading = useNavigation().state === "loading";
-  useTitle(pages[index]?.title);
   const search = useOutletContext<RefObject<HTMLDialogElement>>();
 
   const menu = useRef<HTMLElement>(null);

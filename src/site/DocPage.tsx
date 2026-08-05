@@ -3,6 +3,7 @@ import { CodeXml } from "lucide-react";
 import { CopyForAI } from "./CopyForAI";
 import { InstallCommand } from "./Command";
 import { OnThisPage } from "./OnThisPage";
+import { useMeta } from "./useMeta";
 
 type DocPageProps = {
   title: string;
@@ -16,6 +17,11 @@ type DocPageProps = {
 
 /** The page of one component, or a guide. */
 export function DocPage({ title, lead, name, author, children }: DocPageProps) {
+  useMeta(
+    name ? `${title} React component` : title,
+    name ? `${title} for React and Tailwind CSS. ${lead}` : lead,
+  );
+
   return (
     <div className="grid gap-14 lg:grid-cols-[minmax(0,1fr)_148px]">
       <article className="min-w-0">

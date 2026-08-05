@@ -1,7 +1,13 @@
 import { Gallery } from "@/site/Gallery";
 import { componentGroups, components } from "@/site/pages";
+import { useMeta } from "@/site/useMeta";
 
 export default function AllComponentsPage() {
+  useMeta(
+    "All components",
+    `${components.length} React components made with Tailwind CSS: forms, dialogs, AI chat and more, each with a live example.`,
+  );
+
   return (
     <>
       <h1 className="text-[40px] leading-[1.05] font-semibold tracking-[-0.045em]">
